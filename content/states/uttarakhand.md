@@ -16,9 +16,9 @@ sources:
   - Uttarakhand Real Estate (Regulation and Development) (General) Rules, 2017 | https://highcourtofuttarakhand.gov.in/files/uttarakhand_real_estate_(Regulation_and_Development)_(General)_Rules,_2017.pdf
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
 ---
-## Our home state
+## Our head office state
 
-Uttarakhand is where our practice is based, with our office at 6 Cross Road, Dehradun. We work with promoters, agents and homebuyers in all 13 districts. For our full Uttarakhand practice, see the [home page](/).
+Our head office is in Uttarakhand, at 6 Cross Road, Dehradun. We work with promoters, agents and homebuyers in all 13 districts: Dehradun, Haridwar, Tehri Garhwal, Pauri Garhwal, Uttarkashi, Chamoli, Rudraprayag, Nainital, Udham Singh Nagar, Almora, Pithoragarh, Bageshwar and Champawat. The cities we serve include Dehradun, Haridwar, Roorkee, Rishikesh, Haldwani, Rudrapur and Nainital.
 
 ## The rules
 

@@ -25,6 +25,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://www.mayanktayal.com"
 DIST = os.path.join(ROOT, "dist")
 NEWS_PER_PAGE = 15
+WA_CHANNEL = "https://whatsapp.com/channel/0029VbA0FZIHLHQQsmmNgQ2n"
 TODAY = dt.date.today()
 
 ORG = {
@@ -186,6 +187,7 @@ def aside(topic, related_html=""):
     <button class="kb-btn kb-btn-primary" onclick="openBookingModal('{esc(topic)}')"><i class="fa-solid fa-calendar-check"></i> Get Expert Help</button>
     <a class="kb-btn" href="https://wa.me/919627775675" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
   </div>
+  <div class="kb-box"><h3>RERA updates on WhatsApp</h3><p>Get RERA news, deadline alerts and new guides from across India on our WhatsApp Channel.</p><a class="kb-wa-btn" href="{WA_CHANNEL}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Follow the channel</a></div>
   {related_html}
 </aside>"""
 
@@ -395,10 +397,14 @@ def main():
     tagged_states = sorted({x.get("state") for x in news + guides if x.get("state") and x.get("state") != "all-india" and x.get("state") in state_by_slug},
                            key=lambda s: state_name(s))
 
+    all_states = sorted(states, key=lambda x: x["name"])
+
     def filter_bar(active):
-        links = ['<a href="/knowledge/news/"%s>All</a>' % (' class="on"' if active is None else "")]
-        links += ['<a href="/knowledge/state/%s/"%s>%s</a>' % (s, ' class="on"' if active == s else "", esc(state_name(s))) for s in tagged_states]
-        return '<div class="kb-filter">' + "".join(links) + "</div>"
+        opts = '<option value="/knowledge/news/">All India – all states</option>' + "".join(
+            '<option value="/knowledge/state/%s/"%s>%s</option>' % (s["slug"], " selected" if active == s["slug"] else "", esc(s["name"])) for s in all_states)
+        return ('<div class="kb-statepick"><label for="kbState"><i class="fa-solid fa-map-location-dot"></i> Browse RERA news by state:</label>'
+                '<select id="kbState" onchange="if(this.value)location.href=this.value">' + opts + '</select>'
+                f'<a class="kb-wa-btn" href="{WA_CHANNEL}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Follow on WhatsApp</a></div>')
 
     # news listing with pagination
     pages = max(1, (len(news) + NEWS_PER_PAGE - 1) // NEWS_PER_PAGE)
@@ -430,14 +436,23 @@ def main():
     urls.append(("/knowledge/guides/", guides[0]["date"] if guides else None))
 
     # per-state knowledge pages
-    for s in tagged_states:
+    for s in [x["slug"] for x in all_states]:
         items = [x for x in news if x.get("state") == s]
         gitems = [x for x in guides if x.get("state") == s]
         c_html, c_ld = crumbs([("Home", "/"), ("Knowledge Centre", "/knowledge/"), (state_name(s), None)])
         content = hero(c_html, "Knowledge Centre · " + state_name(s), esc(state_name(s)) + " RERA News &amp; Guides",
                        "Updates and guides about RERA in %s, with links to the official orders and circulars." % esc(state_name(s)))
         extra = f'<div class="kb-cta-row" style="margin-bottom:20px"><a class="kb-btn" href="/rera/{s}/">{esc(state_name(s))} RERA guide &rarr;</a></div>' if s in guide_states else ""
-        content += f'<section class="kb-section"><div class="kb-wrap">{filter_bar(s)}{extra}<div class="kb-grid">{list_cards(items, "news")}{list_cards(gitems, "guides")}</div></div></section>'
+        if not items and not gitems:
+            info = state_by_slug[s]
+            portal = (f'<a class="kb-btn" href="{esc(info["portal"])}" target="_blank" rel="noopener nofollow">Official {esc(info.get("authority_short","RERA"))} portal &#8599;</a>' if info.get("portal") else "")
+            empty = (f'<div class="kb-box"><h3>No {esc(state_name(s))} RERA news yet</h3><p>New orders, circulars and rulings from {esc(state_name(s))} will appear here as they are published. '
+                     f'Meanwhile, read the latest RERA news from across India or ask us about your {esc(state_name(s))} project.</p>'
+                     f'<div class="kb-cta-row"><a class="kb-btn" href="/knowledge/news/">Latest RERA news (All India) &rarr;</a>{portal}'
+                     f'<button class="kb-btn kb-btn-primary" onclick="openBookingModal(\'RERA {esc(state_name(s))}\')">Get Expert Help</button></div></div>')
+        else:
+            empty = ""
+        content += f'<section class="kb-section"><div class="kb-wrap">{filter_bar(s)}{extra}{empty}<div class="kb-grid">{list_cards(items, "news")}{list_cards(gitems, "guides")}</div></div></section>'
         write("knowledge/state/%s/index.html" % s, page("/knowledge/state/%s/" % s, "%s RERA News & Updates | CA Mayank Tayal & Co." % state_name(s),
               "Latest %s RERA news, orders, circulars and guides, with official sources." % state_name(s), content, [c_ld], nav="knowledge", footer_ctx=footer_ctx))
         urls.append(("/knowledge/state/%s/" % s, None))
