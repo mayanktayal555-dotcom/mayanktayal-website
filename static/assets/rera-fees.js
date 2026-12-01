@@ -58,17 +58,107 @@ window.RERA_FEES = {
     interest: {margin:2, text:"SBI highest MCLR + 2%"}
   }
 };
+
+/* ---- more verified state data (rule numbers as notified) ---- */
+Object.assign(window.RERA_FEES, {
+  "haryana": {
+    src: "Haryana Real Estate (Regulation and Development) Rules, 2017 – Rule 3(2) & Schedule I; Rules 9(2), 10(4), 11(2) & Schedule II",
+    url: "https://haryanarera.gov.in",
+    project: {
+      group_housing: {mode:"flat", rate:10, note:"hyper/high potential zone; ₹5 in medium/low potential zones"},
+      mixed:         {mode:"flat", rate:10, note:"hyper/high potential zone; ₹5 in medium/low potential zones"},
+      plotted:       {mode:"flat", rate:10, note:"hyper/high potential zone; ₹5 in medium/low potential zones"},
+      commercial:    {mode:"flat", rate:20, note:"hyper/high potential zone; ₹10 in medium/low potential zones"}
+    },
+    agent: {registration:{individual:25000, other:250000}, renewal:{individual:5000, other:50000}, validity:"5 years", window:"Before expiry of registration"},
+    interest: {margin:2, text:"SBI highest MCLR + 2%"}
+  },
+  "telangana": {
+    src: "Telangana Real Estate (Regulation and Development) Rules, 2017 (G.O.Ms.No.202) – Rules 3(3), 8(2), 9(4), 10(2)",
+    url: "https://rera.telangana.gov.in",
+    project: {
+      group_housing: {mode:"flat", rate:5,  rateAbove:10, cap:500000},
+      mixed:         {mode:"flat", rate:10, rateAbove:15, cap:700000},
+      commercial:    {mode:"flat", rate:20, rateAbove:25, cap:1000000},
+      plotted:       {mode:"flat", rate:5,  cap:200000}
+    },
+    agent: {registration:{individual:10000, other:50000}, renewal:{individual:5000, other:25000}, validity:"5 years", window:"Before expiry of registration"},
+    interest: {margin:2, text:"SBI highest MCLR + 2%"}
+  },
+  "rajasthan": {
+    src: "Rajasthan Real Estate (Regulation and Development) Rules, 2017 – Rules 3(3), 10(2), 11(3), 12(2)",
+    url: "https://rera.rajasthan.gov.in",
+    project: {
+      group_housing: {mode:"flat", rate:5,  rateAbove:10, cap:500000},
+      mixed:         {mode:"flat", rate:10, rateAbove:15, cap:1000000},
+      commercial:    {mode:"flat", rate:20, rateAbove:25, cap:1000000},
+      plotted:       {mode:"flat", rate:5,  cap:200000}
+    },
+    agent: {registration:{individual:10000, other:50000}, renewal:{individual:5000, other:25000}, validity:"5 years", window:"Before expiry of registration"},
+    interest: {margin:2, text:"SBI highest MCLR + 2%"}
+  },
+  "tamil-nadu": {
+    src: "Tamil Nadu Real Estate (Regulation and Development) Rules, 2017 – Rule 3(3) with TNRERA Regulation 5(i); Rules 11(2), 12(3), 13(2)",
+    url: "https://rera.tn.gov.in",
+    project: {
+      group_housing: {mode:"flat", rate:20, note:"per sq m of FSI area; ₹10 where all units are under 60 sq m"},
+      mixed:         {mode:"flat", rate:25, note:"per sq m of FSI area"},
+      commercial:    {mode:"flat", rate:50, note:"per sq m of FSI area"},
+      plotted:       {mode:"flat", rate:5,  note:"per sq m of plottable area"}
+    },
+    agent: {registration:{individual:25000, other:50000}, renewal:{individual:5000, other:50000}, validity:"5 years", window:"Before expiry of registration"},
+    interest: {margin:2, text:"SBI highest MCLR + 2%"}
+  },
+  "west-bengal": {
+    src: "West Bengal Real Estate (Regulation and Development) Rules, 2021 – Rules 3(3), 10(2), 11(3), 12(2)",
+    url: "https://rera.wb.gov.in",
+    project: {
+      group_housing: {mode:"flat", rate:10, rateAbove:20},
+      plotted:       {mode:"flat", rate:10, rateAbove:20},
+      mixed:         {mode:"flat", rate:50, rateAbove:100, note:"commercial/other rate"},
+      commercial:    {mode:"flat", rate:50, rateAbove:100}
+    },
+    agent: {registration:{individual:25000, other:250000}, renewal:{individual:5000, other:50000}, validity:"5 years", window:"Before expiry of registration"},
+    interest: {margin:2, text:"SBI highest MCLR + 2%"}
+  },
+  "delhi": {
+    src: "Delhi RERA Real Estate Agent Guidelines, 2023 (agent fees); project fee: Model Rules structure (indicative)",
+    url: "https://rera.delhi.gov.in",
+    indicativeProject: true,
+    agent: {registration:{individual:10000, other:50000}, renewal:{individual:1000, other:5000}, validity:"5 years (re-validation fee shown)", window:"Within 5 years of registration"},
+    interest: {margin:2, text:"SBI highest MCLR + 2%"}
+  }
+});
+/* Model Rules structure followed by many states – used as an INDICATIVE estimate where a state's own figures are not yet verified */
+window.RERA_MODEL = {
+  src: "Indicative: standard Model Rules rate structure followed by many states. This state's notified figures may differ – we confirm the exact fee before filing.",
+  project: {
+    group_housing: {mode:"flat", rate:5,  rateAbove:10, cap:500000},
+    mixed:         {mode:"flat", rate:10, rateAbove:15, cap:700000},
+    commercial:    {mode:"flat", rate:20, rateAbove:25, cap:1000000},
+    plotted:       {mode:"flat", rate:5,  cap:200000}
+  },
+  agent: {registration:{individual:25000, other:250000}, renewal:{individual:5000, other:50000}, validity:"5 years (typical)", window:"Before expiry of registration"},
+  interest: {margin:2, text:"SBI highest MCLR + 2% (typical)"}
+};
+
+window.reraStateData = function(stateKey){
+  var st = window.RERA_FEES[stateKey], m = window.RERA_MODEL;
+  if (!st) return {project:m.project, agent:m.agent, interest:m.interest, src:m.src, url:null, indicative:true, indicativeAgent:true};
+  return {project: st.project || m.project, agent: st.agent || m.agent, interest: st.interest || m.interest,
+          src: st.src, url: st.url, indicative: !st.project || !!st.indicativeProject, indicativeAgent: !st.agent};
+};
 window.reraProjectFee = function(stateKey, type, area){
-  var st = window.RERA_FEES[stateKey]; if(!st || !st.project || !st.project[type]) return null;
-  var r = st.project[type], fee, rateText;
+  var d = window.reraStateData(stateKey), r = d.project[type]; if(!r) return null;
+  var fee, rateText;
   if (r.mode === "per100") {
     if (area <= 1000) { fee = area * r.rate; rateText = "₹" + r.rate + " / sq. m. (up to 1,000 sq. m.)"; }
-    else { fee = Math.ceil(area / 100) * r.per100; rateText = "₹" + r.per100.toLocaleString("en-IN") + " per 100 sq. m. (above 1,000 sq. m.)"; }
+    else { fee = Math.ceil(area / 100) * r.per100; rateText = "₹" + r.per100.toLocaleString("en-IN") + " per 100 sq. m."; }
   } else {
     var rate = (r.rateAbove && area > 1000) ? r.rateAbove : r.rate;
     fee = area * rate; rateText = "₹" + rate + " / sq. m.";
     if (r.min) fee = Math.max(fee, r.min);
   }
   if (r.cap) fee = Math.min(fee, r.cap);
-  return {fee: fee, rateText: rateText, cap: r.cap || null};
+  return {fee: fee, rateText: rateText, cap: r.cap || null, note: r.note || "", indicative: d.indicative};
 };

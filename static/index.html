@@ -562,6 +562,33 @@
         .offchips { list-style: none; padding: 0; margin: 0 0 24px; display: flex; flex-wrap: wrap; gap: 10px; }
         .offchips li { background: #ffffff; border: 1px solid #bfc842; color: #262626; font-size: 13px; font-weight: 700; padding: 7px 14px; border-radius: 999px; }
         @media (max-width: 640px) { .offbox { padding: 30px 20px; } .offteaser { padding: 56px 0; } .offbox::after { font-size: 90px; } }
+            .calc-tabs { display: none; }
+        @media (max-width: 1023px) {
+            .calc-tabs { display: flex; gap: 6px; padding: 5px; background: #fff; border: 1px solid var(--line); border-radius: 14px; margin: 0 auto 18px; max-width: 520px; }
+            .calc-tabs button { flex: 1; padding: 10px 4px; border-radius: 10px; font-size: 12px; font-weight: 800; color: #5c5c57; }
+            .calc-tabs button.on { background: #bfc842; color: #262626; box-shadow: 0 4px 10px rgba(0,0,0,.12); }
+            #calculators .calc-off { display: none; }
+            #calculators .grid.gap-12 { gap: 0; }
+        }
+        /* lean mobile rhythm */
+        @media (max-width: 640px) {
+            section.py-20 { padding-top: 52px !important; padding-bottom: 52px !important; }
+            section .mb-16 { margin-bottom: 28px !important; }
+            section .mb-12 { margin-bottom: 24px !important; }
+            .why-sec { padding: 52px 0 !important; }
+            .cta-band { padding-top: 44px !important; padding-bottom: 44px !important; }
+            .kb-section { padding-top: 44px !important; padding-bottom: 44px !important; }
+            .why-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+            .why-card { padding: 18px 14px; }
+            .why-card h3 { font-size: 14.5px; line-height: 1.3; margin: 0; }
+            .why-card p, #services ul { display: none; }
+            #across-india .kb-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+            #across-india .kb-card { padding: 16px 14px; }
+            #across-india .kb-card p { display: none; }
+            #across-india .kb-card h3 { font-size: 14px; line-height: 1.3; }
+            footer .h-64 { height: 170px; }
+            .why-ico { width: 42px !important; height: 42px !important; margin-bottom: 10px !important; font-size: 18px !important; }
+        }
     </style>
 <script type="application/ld+json">
 {
@@ -703,7 +730,7 @@
         <div id="mobileMenu" class="hidden nav-burger-menu bg-navy-950 border-b border-slate-800 px-4 pt-2 pb-6 space-y-3 text-sm">
             <a href="#services" onclick="toggleMobileMenu()" class="block py-2 hover:text-gold-400 border-b border-slate-800">Services</a>
             <a href="#calculators" onclick="toggleMobileMenu()" class="block py-2 hover:text-gold-400 border-b border-slate-800">RERA Calculators</a>
-            <a href="#district-finder" onclick="toggleMobileMenu()" class="block py-2 hover:text-gold-400 border-b border-slate-800">RERA by State</a>
+            <a href="/rera/" onclick="toggleMobileMenu()" class="block py-2 hover:text-gold-400 border-b border-slate-800">RERA by State</a>
             <a href="#faqs" onclick="toggleMobileMenu()" class="block py-2 hover:text-gold-400 border-b border-slate-800">RERA FAQs</a>
             <a href="/services/" class="block py-2 hover:text-gold-400 border-b border-slate-800">RERA Services Across India</a>
             <a href="/rera/" class="block py-2 hover:text-gold-400 border-b border-slate-800">RERA by State</a>
@@ -814,17 +841,8 @@
         </div>
     </section>
 
-    <!-- TICKER + TRUST STATS -->
-    <div class="ticker" aria-hidden="true"><div class="ticker-track">
-        <span>RERA Registration</span><span>Quarterly Progress Reports</span><span>Escrow Audits</span><span>Tribunal Appeals</span><span>Title Audits</span><span>Complaint Filing</span><span>Project Extension</span><span>Pan-India Service</span>
-        <span>RERA Registration</span><span>Quarterly Progress Reports</span><span>Escrow Audits</span><span>Tribunal Appeals</span><span>Title Audits</span><span>Complaint Filing</span><span>Project Extension</span><span>Pan-India Service</span>
-    </div></div>
-    <section class="stat-band py-10"><div class="max-w-7xl mx-auto px-4 grid grid-cols-2 lg:grid-cols-4 gap-4">
-        <div class="stat"><b><span data-count="36">36</span></b><small>States &amp; UTs Covered</small></div>
-        <div class="stat"><b>360&deg;</b><small>Registration to Appeal</small></div>
-        <div class="stat"><b>24&times;7</b><small>WhatsApp Support</small></div>
-        <div class="stat"><b>100%</b><small>Compliance Focused</small></div>
-    </div></section>
+
+
 
     <!-- CORE RERA SERVICES GRID (WITH PROMOTERS VS ALLOTTEES TABBING) -->
     <!-- WHY CHOOSE US -->
@@ -1069,10 +1087,15 @@
             </div>
 
 
+            <div class="calc-tabs" role="tablist" aria-label="Choose calculator">
+                <button type="button" class="on" onclick="showCalc('fee',this)">Project Fee</button>
+                <button type="button" onclick="showCalc('agent',this)">Agent Fee</button>
+                <button type="button" onclick="showCalc('delay',this)">Delay Interest</button>
+            </div>
             <div class="grid lg:grid-cols-2 gap-12">
                 
                 <!-- CALCULATOR 1: DEVELOPER REGISTRATION FEE CALCULATOR -->
-                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+                <div data-calc="fee" class="bg-navy-900 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
                     <div class="flex items-center gap-3 mb-6">
                         <div class="w-10 h-10 rounded-lg gold-gradient text-navy-950 flex items-center justify-center font-bold">
                             <i class="fa-solid fa-calculator"></i>
@@ -1117,6 +1140,7 @@
                                 <span>Statutory Approval Timeline:</span>
                                 <span class="font-bold text-gold-400">30 Days (Section 5)</span>
                             </div>
+                            <p id="outFeeNote" class="text-[11px] text-slate-400 leading-snug" style="display:none"></p>
                             <div class="border-t border-slate-800 pt-2 flex justify-between items-center text-sm">
                                 <span class="font-bold text-white">Advisory Support Status:</span>
                                 <span class="text-xs font-semibold text-slate-100 bg-gold-500 px-2 py-0.5 rounded">Fast-Track Eligible</span>
@@ -1124,13 +1148,13 @@
                         </div>
 
                         <button onclick="openBookingModal('Promoter Fee Calculation Inquiry')" class="w-full bg-slate-800 hover:bg-slate-700 border border-slate-700 text-gold-400 font-bold py-3 rounded-lg text-xs transition-all">
-                            Request Complete Statutory Cost Breakup →
+                            Get Your Project Registered →
                         </button>
                     </div>
                 </div>
 
                 <!-- CALCULATOR 2: HOMEBUYER DELAY COMPENSATION ESTIMATOR -->
-                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+                <div data-calc="delay" class="calc-off bg-navy-900 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl">
                     <div class="flex items-center gap-3 mb-6">
                         <div class="w-10 h-10 rounded-lg gold-gradient text-navy-950 flex items-center justify-center font-bold">
                             <i class="fa-solid fa-percent"></i>
@@ -1186,7 +1210,7 @@
                 </div>
 
                 <!-- CALCULATOR 3: AGENT REGISTRATION & RENEWAL FEE -->
-                <div class="bg-navy-900 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl lg:col-span-2 lg:max-w-2xl lg:mx-auto w-full">
+                <div data-calc="agent" class="calc-off bg-navy-900 border border-slate-800 rounded-2xl p-6 sm:p-8 shadow-xl lg:col-span-2 lg:max-w-2xl lg:mx-auto w-full">
                     <div class="flex items-center gap-3 mb-6">
                         <div class="w-10 h-10 rounded-lg gold-gradient text-navy-950 flex items-center justify-center font-bold">
                             <i class="fa-solid fa-handshake"></i>
@@ -1217,6 +1241,7 @@
                             <div class="flex justify-between text-slate-400"><span>Govt. RERA Fee:</span><span id="outAgentFee" class="font-bold text-white">₹25,000</span></div>
                             <div class="flex justify-between text-slate-400"><span>Validity:</span><span id="outAgentValidity" class="font-bold text-gold-400">5 Years</span></div>
                             <div class="flex justify-between text-slate-400"><span>Renewal Filing Window:</span><span id="outAgentWindow" class="font-bold text-gold-400">&mdash;</span></div>
+                            <p id="outAgentNote" class="text-[11px] text-slate-400 leading-snug" style="display:none"></p>
                         </div>
                         <button onclick="openBookingModal('Agent Fee Calculation Inquiry')" class="w-full bg-slate-800 hover:bg-slate-700 border border-slate-700 text-gold-400 font-bold py-3 rounded-lg text-xs transition-all">
                             Get Agent Registration Done by CA Mayank Tayal →
@@ -1229,17 +1254,7 @@
     </section>
 
     <!-- DISTRICT FINDER & LOCAL SEO MATRIX -->
-    <section id="district-finder" class="py-20 bg-slate-900 border-b border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-10">
-                <span class="sec-kicker">RERA Across India</span>
-                <h2 class="sec-title text-3xl font-extrabold text-white sm:text-4xl">RERA Consultant for Every State &amp; Union Territory</h2>
-                <p class="text-slate-400 mt-3 text-sm">MahaRERA, UP RERA, HRERA Gurugram &amp; Panchkula, K-RERA, TG RERA, GujRERA, TNRERA, Delhi RERA, Uttarakhand RERA and every other authority &mdash; registration, quarterly compliance, CA certificates, complaints and appeals under each state's own rules.</p>
-            </div>
-            <div class="state-grid"><a href="/rera/haryana/" class="state-tile"><span>Haryana</span><small>State guide &rarr;</small></a><a href="/rera/" class="state-tile"><span>Himachal Pradesh</span><small>HP RERA</small></a><a href="/rera/" class="state-tile"><span>Punjab</span><small>Punjab RERA</small></a><a href="/rera/" class="state-tile"><span>Rajasthan</span><small>Raj RERA</small></a><a href="/rera/uttar-pradesh/" class="state-tile"><span>Uttar Pradesh</span><small>State guide &rarr;</small></a><a href="/rera/uttarakhand/" class="state-tile"><span>Uttarakhand</span><small>State guide &rarr;</small></a><a href="/rera/" class="state-tile"><span>Goa</span><small>Goa RERA</small></a><a href="/rera/" class="state-tile"><span>Gujarat</span><small>GujRERA</small></a><a href="/rera/maharashtra/" class="state-tile"><span>Maharashtra</span><small>State guide &rarr;</small></a><a href="/rera/" class="state-tile"><span>Andhra Pradesh</span><small>AP RERA</small></a><a href="/rera/" class="state-tile"><span>Karnataka</span><small>K-RERA</small></a><a href="/rera/" class="state-tile"><span>Kerala</span><small>K-RERA (Kerala)</small></a><a href="/rera/" class="state-tile"><span>Tamil Nadu</span><small>TNRERA</small></a><a href="/rera/" class="state-tile"><span>Telangana</span><small>TG RERA</small></a><a href="/rera/" class="state-tile"><span>Bihar</span><small>Bihar RERA</small></a><a href="/rera/" class="state-tile"><span>Jharkhand</span><small>Jharkhand RERA</small></a><a href="/rera/" class="state-tile"><span>Odisha</span><small>ORERA</small></a><a href="/rera/" class="state-tile"><span>West Bengal</span><small>WBRERA</small></a><a href="/rera/" class="state-tile"><span>Arunachal Pradesh</span><small>RERA portal</small></a><a href="/rera/" class="state-tile"><span>Assam</span><small>Assam RERA</small></a><a href="/rera/" class="state-tile"><span>Manipur</span><small>RERA portal</small></a><a href="/rera/" class="state-tile"><span>Meghalaya</span><small>Meghalaya RERA</small></a><a href="/rera/" class="state-tile"><span>Mizoram</span><small>RERA portal</small></a><a href="/rera/" class="state-tile"><span>Nagaland</span><small>RERA portal</small></a><a href="/rera/" class="state-tile"><span>Sikkim</span><small>RERA portal</small></a><a href="/rera/" class="state-tile"><span>Tripura</span><small>Tripura RERA</small></a><a href="/rera/" class="state-tile"><span>Chhattisgarh</span><small>CG RERA</small></a><a href="/rera/" class="state-tile"><span>Madhya Pradesh</span><small>MP RERA</small></a><a href="/rera/" class="state-tile"><span>Andaman &amp; Nicobar Islands</span><small>Served via TN RERA portal</small></a><a href="/rera/" class="state-tile"><span>Chandigarh</span><small>RERA portal</small></a><a href="/rera/" class="state-tile"><span>Dadra &amp; Nagar Haveli and Daman &amp; Diu</span><small>Served via MahaRERA portal</small></a><a href="/rera/" class="state-tile"><span>Delhi</span><small>Delhi RERA</small></a><a href="/rera/" class="state-tile"><span>Jammu &amp; Kashmir</span><small>J&amp;K RERA</small></a><a href="/rera/" class="state-tile"><span>Ladakh</span><small>RERA portal</small></a><a href="/rera/" class="state-tile"><span>Lakshadweep</span><small>Served via Kerala RERA portal</small></a><a href="/rera/" class="state-tile"><span>Puducherry</span><small>Puducherry RERA</small></a></div>
-            <div class="text-center mt-8"><a href="/rera/" class="kb-btn kb-btn-primary">View all state RERA guides &rarr;</a></div>
-        </div>
-    </section>
+    
 
     <!-- FREQUENTLY ASKED QUESTIONS (SEO ACCORDION) -->
     <section id="faqs" class="py-20 bg-navy-950 border-b border-slate-800">
@@ -1328,22 +1343,7 @@
     </section>
 
     <!-- CLIENT REVIEWS & VERIFIED GBP FEEDBACK -->
-    <!-- PROCESS -->
-    <section id="process" class="proc-sec">
-        <div class="wrap">
-            <div class="sec-head">
-                <span class="sec-kicker">How It Works</span>
-                <h2 class="sec-title">From First Call to Full Compliance in Four Steps</h2>
-            </div>
-            <ol class="proc-grid">
-                <li><span class="proc-num">01</span><h3>Enquire</h3><p>Share your situation by call, WhatsApp or the evaluator &mdash; we review your case quickly.</p></li>
-                <li><span class="proc-num">02</span><h3>Plan</h3><p>You receive a clear document checklist, fee guidance and a practical statutory pathway.</p></li>
-                <li><span class="proc-num">03</span><h3>File &amp; Represent</h3><p>We prepare and file applications, complaints or replies, and follow up with the authority.</p></li>
-                <li><span class="proc-num">04</span><h3>Stay Compliant</h3><p>Quarterly updates, renewals and certifications keep your project or agency penalty-free.</p></li>
-            </ol>
-            <div class="proc-cta"><button onclick="openBookingModal('Start Your Case')" class="hero-btn hero-btn-primary"><i class="fa-solid fa-paper-plane"></i><span>Start Your Case</span></button></div>
-        </div>
-    </section>
+
 
     <section id="testimonials" class="py-20 bg-slate-900 border-b border-slate-800">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -1363,24 +1363,20 @@
         </div>
     </section>
 
-    <!-- LINKEDIN FEED -->
-    <section id="linkedin" class="py-20 bg-navy-950 border-b border-slate-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-12">
-                <span class="sec-kicker">Insights from LinkedIn</span>
-                <h2 class="sec-title text-3xl font-extrabold text-white sm:text-4xl">Connect with CA Mayank Tayal on LinkedIn</h2>
-                <p class="text-slate-400 mt-3 text-sm">Follow for practical RERA, compliance and insolvency insights.</p>
-            </div>
-            <div class="li-profile">
-                <div class="li-avatar"><svg viewBox="0 0 100 100" width="64" height="64" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#262626"/><g transform="translate(14 14) scale(.72)"><path d="M7.00,88.00 L35.00,16.00 L50.00,16.00 L50.00,88.00 L35.00,88.00 L35.00,54.57 L22.00,88.00 Z" fill="#fff"/><path d="M50.00,88.00 L78.00,8.00 L93.00,8.00 L93.00,88.00 L78.00,88.00 L78.00,50.86 L65.00,88.00 Z" fill="#BFC842"/></g></svg></div>
-                <div class="li-meta">
-                    <div class="li-name">CA Mayank Tayal</div>
-                    <div class="li-role">CA, IP (IBBI), M.Com &middot; RERA Consultant, India</div>
-                </div>
-                <a data-k="linkedin" target="_blank" rel="noopener" class="li-btn"><i class="fa-brands fa-linkedin-in"></i> Follow on LinkedIn</a>
-            </div>
+
+
+    <!-- ACROSS INDIA -->
+    <section class="kb-section alt" id="across-india"><div class="kb-wrap">
+        <h2 class="kb-h2">Explore RERA Services, State Guides &amp; News</h2>
+        <p class="kb-sub">Detailed service pages, state-wise RERA guides and weekly RERA news from across India.</p>
+        <div class="kb-grid">
+            <a class="kb-card" href="/services/"><i class="fa-solid fa-briefcase kb-ico"></i><h3>RERA Services (All India)</h3><p>Project and agent registration, QPR filing, withdrawal certificates, annual audit, extensions and closure.</p><span class="kb-more">View services &rarr;</span></a>
+            <a class="kb-card" href="/rera/"><i class="fa-solid fa-map-location-dot kb-ico"></i><h3>RERA by State</h3><p>Authorities, portals, deadlines and state-specific rules, from MahaRERA and UP RERA to Haryana and beyond.</p><span class="kb-more">Find your state &rarr;</span></a>
+            <a class="kb-card" href="/knowledge/"><i class="fa-solid fa-newspaper kb-ico"></i><h3>Knowledge Centre</h3><p>Weekly RERA news, orders and circulars from across India, with plain-language guides.</p><span class="kb-more">Read the latest &rarr;</span></a>
+            <a class="kb-card" href="https://whatsapp.com/channel/0029VbA0FZIHLHQQsmmNgQ2n" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp kb-ico"></i><h3>WhatsApp Channel</h3><p>Get RERA news, deadline alerts and new guides on WhatsApp, free.</p><span class="kb-more">Follow the channel &rarr;</span></a>
+            
         </div>
-    </section>
+    </div></section>
 
     <!-- CALL TO ACTION -->
     <section class="cta-band py-16"><div class="max-w-4xl mx-auto px-4 text-center">
@@ -1395,18 +1391,7 @@
 
     <!-- FOOTER WITH GOOGLE MAP EMBED & KEYWORD CLOUD -->
     
-    <!-- ACROSS INDIA -->
-    <section class="kb-section alt" id="across-india"><div class="kb-wrap">
-        <h2 class="kb-h2">Explore RERA Services, State Guides &amp; News</h2>
-        <p class="kb-sub">Detailed service pages, state-wise RERA guides and weekly RERA news from across India.</p>
-        <div class="kb-grid">
-            <a class="kb-card" href="/services/"><i class="fa-solid fa-briefcase kb-ico"></i><h3>RERA Services (All India)</h3><p>Project and agent registration, QPR filing, withdrawal certificates, annual audit, extensions and closure.</p><span class="kb-more">View services &rarr;</span></a>
-            <a class="kb-card" href="/rera/"><i class="fa-solid fa-map-location-dot kb-ico"></i><h3>RERA by State</h3><p>Authorities, portals, deadlines and state-specific rules, from MahaRERA and UP RERA to Haryana and beyond.</p><span class="kb-more">Find your state &rarr;</span></a>
-            <a class="kb-card" href="/knowledge/"><i class="fa-solid fa-newspaper kb-ico"></i><h3>Knowledge Centre</h3><p>Weekly RERA news, orders and circulars from across India, with plain-language guides.</p><span class="kb-more">Read the latest &rarr;</span></a>
-            <a class="kb-card" href="https://whatsapp.com/channel/0029VbA0FZIHLHQQsmmNgQ2n" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp kb-ico"></i><h3>WhatsApp Channel</h3><p>Get RERA news, deadline alerts and new guides on WhatsApp, free.</p><span class="kb-more">Follow the channel &rarr;</span></a>
-            
-        </div>
-    </div></section>
+
 </main>
 
     <footer class="bg-navy-950 text-slate-400 text-xs pt-16 pb-12 border-t border-slate-800">
@@ -1648,26 +1633,29 @@
         // RERA fee norms
         function calcStateKey(){ var s=document.getElementById('calcState'); return s ? s.value : 'uttarakhand'; }
         function calcStateName(){ var s=document.getElementById('calcState'); return s ? s.options[s.selectedIndex].text : 'Uttarakhand'; }
+        function showCalc(k,btn){
+            document.querySelectorAll('[data-calc]').forEach(function(c){ c.classList.toggle('calc-off', c.getAttribute('data-calc')!==k); });
+            document.querySelectorAll('.calc-tabs button').forEach(function(b){ b.classList.toggle('on', b===btn); });
+        }
+        function calcData(){ return window.reraStateData ? window.reraStateData(calcStateKey()) : null; }
         function onCalcStateChange(){
-            var st=(window.RERA_FEES||{})[calcStateKey()], src=document.getElementById('calcSource');
-            if(src){ src.innerHTML = st ? ('Source: <a href="'+st.url+'" target="_blank" rel="noopener nofollow" style="text-decoration:underline">'+st.src+'</a>. Estimates only; confirm before filing.') : ('Fee data for '+calcStateName()+' is being verified from the official rules &mdash; ask us for the exact figure.'); }
+            var d=calcData(), src=document.getElementById('calcSource');
+            if(src && d){ src.innerHTML = d.url ? ('Source: <a href="'+d.url+'" target="_blank" rel="noopener nofollow" style="text-decoration:underline">'+d.src+'</a>. Government fee only; professional fees extra.') : ('<b>Indicative estimate for '+calcStateName()+'</b> &mdash; '+d.src); }
             calculateRegistrationFee(); calculateAgentFee(); calculateDelayPenalty();
         }
+        function setNote(id, txt){ var el=document.getElementById(id); if(!el) return; el.innerHTML=txt||''; el.style.display=txt?'block':'none'; }
         function calculateRegistrationFee() {
             const type = document.getElementById('calcProjectType').value;
             const area = parseFloat(document.getElementById('calcArea').value) || 0;
             const fmt = n => '₹' + Math.round(n).toLocaleString('en-IN');
             const r = window.reraProjectFee ? window.reraProjectFee(calcStateKey(), type, area) : null;
             document.getElementById('calcFeeSub').textContent = calcStateName() + ' RERA Fee Breakdown';
-            if (!r) {
-                document.getElementById('outGovtFee').textContent = 'Ask us';
-                document.getElementById('outRateApplied').textContent = 'As per ' + calcStateName() + ' Rules';
-                document.getElementById('outFeeCap').textContent = '—';
-                return;
-            }
-            document.getElementById('outGovtFee').textContent = fmt(r.fee);
+            if (!r) return;
+            document.getElementById('outGovtFee').textContent = fmt(r.fee) + (r.indicative ? ' *' : '');
             document.getElementById('outRateApplied').textContent = r.rateText;
             document.getElementById('outFeeCap').textContent = r.cap ? fmt(r.cap) : 'No cap';
+            var n=[]; if(r.note) n.push('Rate shown: '+r.note+'.'); if(r.indicative) n.push('* Indicative estimate on the standard rate structure; we confirm the exact '+calcStateName()+' fee before filing.');
+            setNote('outFeeNote', n.join(' '));
         }
 
         // Calculator 2: Homebuyer Delay Penalty
@@ -1677,7 +1665,7 @@
             const current = new Date();
 
             const mclr = parseFloat(document.getElementById('calcMclr').value) || 0;
-            const stI = ((window.RERA_FEES||{})[calcStateKey()]||{}).interest;
+            const stI = (calcData()||{}).interest;
             const margin = (stI && stI.margin != null) ? stI.margin : 2;
             const rate = (mclr + margin) / 100;
             var lbl=document.getElementById('outRateLabel'); if(lbl) lbl.textContent = 'Interest Rate (' + ((stI && stI.margin != null) ? ('SBI MCLR + ' + margin + '%') : 'SBI MCLR + 2%, typical') + '):';
@@ -1705,20 +1693,13 @@
         function calculateAgentFee() {
             const type = document.getElementById('calcAgentType').value;
             const svc = document.getElementById('calcAgentService').value;
-            const st = (window.RERA_FEES||{})[calcStateKey()];
+            const d = calcData(); if(!d) return;
             document.getElementById('calcAgentSub').textContent = calcStateName() + ' Agent Registration & Renewal Fee';
-            if (!st || !st.agent) {
-                document.getElementById('outAgentFee').textContent = 'Ask us';
-                document.getElementById('outAgentValidity').textContent = 'As per state rules';
-                document.getElementById('outAgentWindow').textContent = 'Before expiry';
-                return;
-            }
-            document.getElementById('outAgentFee').textContent = '₹' + st.agent[svc][type].toLocaleString('en-IN');
-            document.getElementById('outAgentValidity').textContent = st.agent.validity;
-            document.getElementById('outAgentWindow').textContent = svc === 'renewal' ? st.agent.window : 'Apply before facilitating any sale';
+            document.getElementById('outAgentFee').textContent = '₹' + d.agent[svc][type].toLocaleString('en-IN') + (d.indicativeAgent ? ' *' : '');
+            document.getElementById('outAgentValidity').textContent = d.agent.validity;
+            document.getElementById('outAgentWindow').textContent = svc === 'renewal' ? d.agent.window : 'Apply before facilitating any sale';
+            setNote('outAgentNote', d.indicativeAgent ? '* Indicative estimate on the standard rate structure; we confirm the exact '+calcStateName()+' fee before filing.' : '');
         }
-
-
 
         // ===== LINKEDIN POSTS =====
 
