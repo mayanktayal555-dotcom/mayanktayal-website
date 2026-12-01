@@ -1,0 +1,62 @@
+<body class="bg-slate-900 text-slate-100 antialiased selection:bg-gold-500 selection:text-slate-100">
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <div class="bg-navy-950 text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-4 flex-wrap justify-center">
+                <span class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-gold-500"></i> HQ: 6 Cross Road, Dehradun | RERA Compliance for Clients Across India</span>
+                <span class="hidden lg:inline-block text-slate-600">|</span>
+                <span class="hidden lg:flex items-center gap-1.5"><i class="fa-solid fa-gavel text-gold-500"></i> CA, IP (IBBI), M.Com &mdash; Chartered Accountant &amp; Insolvency Professional</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="https://wa.me/919627775675" target="_blank" rel="noopener" class="text-gold-400 font-bold hover:text-gold-500 flex items-center gap-1"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                <a href="tel:+919627775675" class="text-gold-400 font-bold hover:text-gold-500 flex items-center gap-1"><i class="fa-solid fa-phone-volume"></i> +91 96277 75675</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="scrollBar"></div>
+    <header class="sticky top-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-slate-800 shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a class='flex items-center gap-3' href='/'>
+                    <div class="mt-logo-wrap"><svg class="mt-logo" width="54" height="54" viewBox="0 0 100 100" role="img" aria-label="Mayank Tayal &amp; Co. logo"><path d="M7.00,88.00 L35.00,16.00 L50.00,16.00 L50.00,88.00 L35.00,88.00 L35.00,54.57 L22.00,88.00 Z" fill="#262626"/><path d="M50.00,88.00 L78.00,8.00 L93.00,8.00 L93.00,88.00 L78.00,88.00 L78.00,50.86 L65.00,88.00 Z" fill="#BFC842"/></svg></div>
+                    <div>
+                        <span class="text-xl font-extrabold text-white tracking-tight block brand-emboss">CA MAYANK TAYAL & CO.</span>
+                        <span class="brand-tag">RERA Advisory | CA, IP (IBBI), M.Com</span>
+                    </div>
+                </a>
+
+                <nav class="nav-desk items-center gap-6 text-sm font-medium">
+                    <a href="/services/" class="hover:text-gold-400 transition-colors{{NAV_services}}">Services</a>
+                    <a href="/rera/" class="hover:text-gold-400 transition-colors{{NAV_states}}">RERA by State</a>
+                    <a href="/knowledge/" class="hover:text-gold-400 transition-colors{{NAV_knowledge}}">Knowledge Centre</a>
+                    <a class='nav-ip' href='/' title='Uttarakhand RERA Practice'>Uttarakhand</a>
+                    <a class='nav-ip' href='/rera-ibc-desk' title='RERA–IBC Desk for Insolvency Professionals'>IP Desk</a>
+                </nav>
+
+                <div class="hidden sm:flex items-center gap-3">
+                    <button onclick="openBookingModal('{{CTA_TOPIC}}')" class="gold-gradient text-navy-950 font-bold px-5 py-2.5 rounded-lg text-sm hover:shadow-lg hover:shadow-gold-500/20 transition-all flex items-center gap-2">
+                        <i class="fa-solid fa-calendar-check"></i> Get Expert Help
+                    </button>
+                </div>
+
+                <button onclick="toggleMobileMenu()" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false" class="nav-burger text-slate-300 hover:text-white text-2xl focus:outline-none">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="hidden nav-burger-menu bg-navy-950 border-b border-slate-800 px-4 pt-2 pb-6 space-y-3 text-sm">
+            <a class='block py-2 border-b border-slate-800' href='/services/'>RERA Services (All India)</a>
+            <a class='block py-2 border-b border-slate-800' href='/rera/'>RERA by State</a>
+            <a class='block py-2 border-b border-slate-800' href='/knowledge/'>Knowledge Centre &amp; News</a>
+            <a class='block py-2 border-b border-slate-800' href='/'>Uttarakhand RERA Practice</a>
+            <a class='block py-2 border-b border-slate-800' href='/rera-ibc-desk'>RERA–IBC Desk for IPs</a>
+            <a class='block py-2 border-b border-slate-800' href='/offshore-accounting-services'>Offshore Accounting</a>
+            <button onclick="toggleMobileMenu(); openBookingModal('{{CTA_TOPIC}}')" class="w-full gold-gradient text-navy-950 font-bold py-3 rounded-lg mt-2 flex items-center justify-center gap-2">
+                <i class="fa-solid fa-calendar-check"></i> Get Expert Help
+            </button>
+        </div>
+    </header>
+    <main id="main">

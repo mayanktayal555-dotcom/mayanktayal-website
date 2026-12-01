@@ -1,0 +1,59 @@
+<!-- Google Ads tag (AW-17874330789) + conversion tracking v3 (9 Nov 2026). Counts the RERA enquiry form (Netlify Forms "enquiry") only after Netlify confirms delivery, and adds the visitor's source (Google Ads / Google Business Profile / other UTM) to the enquiry's Source field. Skipped on the offshore accounting page. -->
+<script>
+if (!/^\/offshore-accounting-services/i.test(location.pathname)) {
+  var gtagLoader = document.createElement('script');
+  gtagLoader.async = true;
+  gtagLoader.src = 'https://www.googletagmanager.com/gtag/js?id=AW-17874330789';
+  document.head.appendChild(gtagLoader);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', 'AW-17874330789');
+  (function () {
+    var LEAD_FORM = 'AW-17874330789/xFy8CJqF-pIdEKXJkstC';
+    var WHATSAPP = 'AW-17874330789/YsajCP_qwKwdEKXJkstC';
+    var PHONE = 'AW-17874330789/SvKZCILrwKwdEKXJkstC';
+    var ATTR_KEY = 'mt_lead_source';
+    try {
+      var q = new URLSearchParams(location.search);
+      var src = '';
+      if (q.get('gclid') || q.get('gbraid') || q.get('wbraid')) src = 'Google Ads';
+      else if (q.get('utm_campaign') === 'gbp_listing') src = 'Google Business Profile';
+      else if (q.get('utm_source')) src = [q.get('utm_source'), q.get('utm_medium'), q.get('utm_campaign')].filter(Boolean).join(' / ');
+      if (src && !sessionStorage.getItem(ATTR_KEY)) sessionStorage.setItem(ATTR_KEY, src);
+    } catch (e) {}
+    function isLeadRequest(url, init) {
+      if (/formsubmit\.co\/ajax/i.test(url)) return true;
+      var body = init && init.body ? String(init.body) : '';
+      return /(^|&)form-name=enquiry(&|$)/.test(body);
+    }
+    var origFetch = window.fetch;
+    if (origFetch) {
+      window.fetch = function (input, init) {
+        var url = typeof input === 'string' ? input : (input && input.url) || '';
+        var lead = isLeadRequest(url, init);
+        if (lead && init && typeof init.body === 'string') {
+          try {
+            var a = sessionStorage.getItem(ATTR_KEY);
+            if (a) { var p = new URLSearchParams(init.body); p.set('Source', (p.get('Source') || '') + ' | via ' + a); init.body = p.toString(); }
+          } catch (e) {}
+        }
+        var res = origFetch.call(this, input, init);
+        if (lead) {
+          res.then(function (r) { if (r && r.ok) { gtag('event', 'conversion', { send_to: LEAD_FORM }); } }).catch(function () {});
+        }
+        return res;
+      };
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var h = a.getAttribute('href') || '';
+      if (/^tel:/i.test(h)) { gtag('event', 'conversion', { send_to: PHONE }); }
+      else if (/wa\.me|api\.whatsapp\.com|whatsapp:/i.test(h)) { gtag('event', 'conversion', { send_to: WHATSAPP }); }
+    }, true);
+  })();
+}
+</script><style>#mt-callnow{position:fixed;left:16px;bottom:24px;z-index:60;display:none;align-items:center;gap:8px;height:56px;padding:0 22px;border-radius:999px;background:#16a34a;color:#fff;font:700 16px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.28)}#mt-callnow:active{transform:scale(.97)}@media (max-width:768px){#mt-callnow{display:inline-flex}}</style>
+<a id="mt-callnow" href="tel:+919627775675" aria-label="Call CA Mayank Tayal now">&#128222; Call Now</a>
+<script>if(/^\/offshore-accounting-services/i.test(location.pathname)){var mtcb=document.getElementById('mt-callnow');if(mtcb)mtcb.remove();}</script>

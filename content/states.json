@@ -1,0 +1,297 @@
+[
+ {
+  "slug": "andhra-pradesh",
+  "name": "Andhra Pradesh",
+  "region": "South",
+  "authority": "Real Estate Regulatory Authority, Andhra Pradesh",
+  "authority_short": "AP RERA",
+  "portal": "https://rera.ap.gov.in/RERA/Views/Home.aspx"
+ },
+ {
+  "slug": "arunachal-pradesh",
+  "name": "Arunachal Pradesh",
+  "region": "North-East",
+  "authority": "Real Estate Regulatory Authority, Arunachal Pradesh",
+  "authority_short": "RERA portal",
+  "portal": "",
+  "note": "Ask us about jurisdiction"
+ },
+ {
+  "slug": "assam",
+  "name": "Assam",
+  "region": "North-East",
+  "authority": "Real Estate Regulatory Authority, Assam",
+  "authority_short": "Assam RERA",
+  "portal": "https://rera.assam.gov.in"
+ },
+ {
+  "slug": "bihar",
+  "name": "Bihar",
+  "region": "East",
+  "authority": "Real Estate Regulatory Authority, Bihar",
+  "authority_short": "Bihar RERA",
+  "portal": "https://rera.bihar.gov.in/"
+ },
+ {
+  "slug": "chhattisgarh",
+  "name": "Chhattisgarh",
+  "region": "Central",
+  "authority": "Real Estate Regulatory Authority, Chhattisgarh",
+  "authority_short": "CG RERA",
+  "portal": "https://rera.cgstate.gov.in"
+ },
+ {
+  "slug": "goa",
+  "name": "Goa",
+  "region": "West",
+  "authority": "Real Estate Regulatory Authority, Goa",
+  "authority_short": "Goa RERA",
+  "portal": "https://rera.goa.gov.in"
+ },
+ {
+  "slug": "gujarat",
+  "name": "Gujarat",
+  "region": "West",
+  "authority": "Real Estate Regulatory Authority, Gujarat",
+  "authority_short": "GujRERA",
+  "portal": "https://gujrera.gujarat.gov.in"
+ },
+ {
+  "slug": "haryana",
+  "name": "Haryana",
+  "region": "North",
+  "authority": "Real Estate Regulatory Authority, Haryana",
+  "authority_short": "HRERA",
+  "portal": "https://haryanarera.gov.in"
+ },
+ {
+  "slug": "himachal-pradesh",
+  "name": "Himachal Pradesh",
+  "region": "North",
+  "authority": "Real Estate Regulatory Authority, Himachal Pradesh",
+  "authority_short": "HP RERA",
+  "portal": "https://hprera.nic.in"
+ },
+ {
+  "slug": "jharkhand",
+  "name": "Jharkhand",
+  "region": "East",
+  "authority": "Real Estate Regulatory Authority, Jharkhand",
+  "authority_short": "Jharkhand RERA",
+  "portal": "https://rera.jharkhand.gov.in"
+ },
+ {
+  "slug": "karnataka",
+  "name": "Karnataka",
+  "region": "South",
+  "authority": "Real Estate Regulatory Authority, Karnataka",
+  "authority_short": "K-RERA",
+  "portal": "https://rera.karnataka.gov.in"
+ },
+ {
+  "slug": "kerala",
+  "name": "Kerala",
+  "region": "South",
+  "authority": "Real Estate Regulatory Authority, Kerala",
+  "authority_short": "K-RERA (Kerala)",
+  "portal": "https://rera.kerala.gov.in"
+ },
+ {
+  "slug": "madhya-pradesh",
+  "name": "Madhya Pradesh",
+  "region": "Central",
+  "authority": "Real Estate Regulatory Authority, Madhya Pradesh",
+  "authority_short": "MP RERA",
+  "portal": "https://rera.mp.gov.in"
+ },
+ {
+  "slug": "maharashtra",
+  "name": "Maharashtra",
+  "region": "West",
+  "authority": "Real Estate Regulatory Authority, Maharashtra",
+  "authority_short": "MahaRERA",
+  "portal": "https://maharera.maharashtra.gov.in"
+ },
+ {
+  "slug": "manipur",
+  "name": "Manipur",
+  "region": "North-East",
+  "authority": "Real Estate Regulatory Authority, Manipur",
+  "authority_short": "RERA portal",
+  "portal": "",
+  "note": "Ask us about jurisdiction"
+ },
+ {
+  "slug": "meghalaya",
+  "name": "Meghalaya",
+  "region": "North-East",
+  "authority": "Real Estate Regulatory Authority, Meghalaya",
+  "authority_short": "Meghalaya RERA",
+  "portal": "https://meghrera.org.in/"
+ },
+ {
+  "slug": "mizoram",
+  "name": "Mizoram",
+  "region": "North-East",
+  "authority": "Real Estate Regulatory Authority, Mizoram",
+  "authority_short": "RERA portal",
+  "portal": "",
+  "note": "Ask us about jurisdiction"
+ },
+ {
+  "slug": "nagaland",
+  "name": "Nagaland",
+  "region": "North-East",
+  "authority": "Real Estate Regulatory Authority, Nagaland",
+  "authority_short": "RERA portal",
+  "portal": "",
+  "note": "Ask us about jurisdiction"
+ },
+ {
+  "slug": "odisha",
+  "name": "Odisha",
+  "region": "East",
+  "authority": "Real Estate Regulatory Authority, Odisha",
+  "authority_short": "ORERA",
+  "portal": "https://rera.odisha.gov.in"
+ },
+ {
+  "slug": "punjab",
+  "name": "Punjab",
+  "region": "North",
+  "authority": "Real Estate Regulatory Authority, Punjab",
+  "authority_short": "Punjab RERA",
+  "portal": "https://rera.punjab.gov.in"
+ },
+ {
+  "slug": "rajasthan",
+  "name": "Rajasthan",
+  "region": "North",
+  "authority": "Real Estate Regulatory Authority, Rajasthan",
+  "authority_short": "Raj RERA",
+  "portal": "https://rera.rajasthan.gov.in"
+ },
+ {
+  "slug": "sikkim",
+  "name": "Sikkim",
+  "region": "North-East",
+  "authority": "Real Estate Regulatory Authority, Sikkim",
+  "authority_short": "RERA portal",
+  "portal": "",
+  "note": "Ask us about jurisdiction"
+ },
+ {
+  "slug": "tamil-nadu",
+  "name": "Tamil Nadu",
+  "region": "South",
+  "authority": "Real Estate Regulatory Authority, Tamil Nadu",
+  "authority_short": "TNRERA",
+  "portal": "https://rera.tn.gov.in"
+ },
+ {
+  "slug": "telangana",
+  "name": "Telangana",
+  "region": "South",
+  "authority": "Real Estate Regulatory Authority, Telangana",
+  "authority_short": "TG RERA",
+  "portal": "https://rera.telangana.gov.in"
+ },
+ {
+  "slug": "tripura",
+  "name": "Tripura",
+  "region": "North-East",
+  "authority": "Real Estate Regulatory Authority, Tripura",
+  "authority_short": "Tripura RERA",
+  "portal": "https://rera.tripura.gov.in"
+ },
+ {
+  "slug": "uttar-pradesh",
+  "name": "Uttar Pradesh",
+  "region": "North",
+  "authority": "Real Estate Regulatory Authority, Uttar Pradesh",
+  "authority_short": "UP RERA",
+  "portal": "https://up-rera.in"
+ },
+ {
+  "slug": "uttarakhand",
+  "name": "Uttarakhand",
+  "region": "North",
+  "authority": "Real Estate Regulatory Authority, Uttarakhand",
+  "authority_short": "UK RERA",
+  "portal": "https://rera.uk.gov.in"
+ },
+ {
+  "slug": "west-bengal",
+  "name": "West Bengal",
+  "region": "East",
+  "authority": "Real Estate Regulatory Authority, West Bengal",
+  "authority_short": "WBRERA",
+  "portal": "https://hira.wb.gov.in"
+ },
+ {
+  "slug": "andaman-nicobar",
+  "name": "Andaman & Nicobar Islands",
+  "region": "Union Territories",
+  "authority": "Real Estate Regulatory Authority, Andaman & Nicobar Islands",
+  "authority_short": "Served via TN RERA portal",
+  "portal": "https://rera.tn.gov.in"
+ },
+ {
+  "slug": "chandigarh",
+  "name": "Chandigarh",
+  "region": "Union Territories",
+  "authority": "Real Estate Regulatory Authority, Chandigarh",
+  "authority_short": "RERA portal",
+  "portal": "",
+  "note": "Ask us about jurisdiction"
+ },
+ {
+  "slug": "dnh-dd",
+  "name": "Dadra & Nagar Haveli and Daman & Diu",
+  "region": "Union Territories",
+  "authority": "Real Estate Regulatory Authority, Dadra & Nagar Haveli and Daman & Diu",
+  "authority_short": "Served via MahaRERA portal",
+  "portal": "https://maharera.maharashtra.gov.in"
+ },
+ {
+  "slug": "delhi",
+  "name": "Delhi",
+  "region": "Union Territories",
+  "authority": "Real Estate Regulatory Authority, Delhi",
+  "authority_short": "Delhi RERA",
+  "portal": "https://rera.delhi.gov.in"
+ },
+ {
+  "slug": "jammu-kashmir",
+  "name": "Jammu & Kashmir",
+  "region": "Union Territories",
+  "authority": "Real Estate Regulatory Authority, Jammu & Kashmir",
+  "authority_short": "J&K RERA",
+  "portal": "https://rera.jk.gov.in"
+ },
+ {
+  "slug": "ladakh",
+  "name": "Ladakh",
+  "region": "Union Territories",
+  "authority": "Real Estate Regulatory Authority, Ladakh",
+  "authority_short": "RERA portal",
+  "portal": "",
+  "note": "Ask us about jurisdiction"
+ },
+ {
+  "slug": "lakshadweep",
+  "name": "Lakshadweep",
+  "region": "Union Territories",
+  "authority": "Real Estate Regulatory Authority, Lakshadweep",
+  "authority_short": "Served via Kerala RERA portal",
+  "portal": "https://rera.kerala.gov.in/"
+ },
+ {
+  "slug": "puducherry",
+  "name": "Puducherry",
+  "region": "Union Territories",
+  "authority": "Real Estate Regulatory Authority, Puducherry",
+  "authority_short": "Puducherry RERA",
+  "portal": "http://prera.py.gov.in"
+ }
+]

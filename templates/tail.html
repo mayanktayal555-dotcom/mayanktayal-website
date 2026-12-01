@@ -1,0 +1,278 @@
+
+
+
+
+    <!-- ONLINE PAYMENT MODAL (Razorpay Checkout) -->
+    <div id="payModal" class="hidden" style="position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.6);padding:16px;overflow-y:auto" onclick="if(event.target===this)closePay()">
+        <div style="max-width:440px;margin:40px auto;background:#fff;border-radius:6px;border-top:8px solid #bfc842;box-shadow:0 20px 50px rgba(0,0,0,.35);padding:22px">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+                <h3 style="font-size:20px;font-weight:800;color:#262626;border-left:6px solid #bfc842;padding-left:10px">Pay Online</h3>
+                <button onclick="closePay()" aria-label="Close" style="font-size:26px;line-height:1;color:#262626;background:none;border:0;cursor:pointer">&times;</button>
+            </div>
+            <p style="font-size:12px;color:#6b6b66;margin-top:8px">Secure payment to CA Mayank Tayal &amp; Co. via Razorpay (UPI, cards, net banking).</p>
+            <label for="payName">Full Name</label><input id="payName" type="text" placeholder="Your name" autocomplete="name">
+            <label for="payPhone">Mobile Number</label><input id="payPhone" type="tel" placeholder="10-digit mobile" autocomplete="tel">
+            <label for="payEmail">Email</label><input id="payEmail" type="email" placeholder="you@example.com" autocomplete="email">
+            <label for="payFor">Payment For</label><input id="payFor" type="text" placeholder="e.g. RERA registration fee">
+            <label for="payAmount">Amount (&#8377;)</label><input id="payAmount" type="number" min="1" step="1" placeholder="Amount in rupees">
+            <p id="payMsg" style="font-size:12px;color:#b00020;margin-top:8px;min-height:16px"></p>
+            <button onclick="startPayment()" class="gold-gradient" style="width:100%;margin-top:6px;padding:13px;border-radius:6px;font-weight:800;font-size:14px;border:0;cursor:pointer">Pay Securely &rarr;</button>
+        </div>
+    </div>
+
+    <!-- POLICY MODAL -->
+    <div id="policyModal" class="hidden" style="position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.6);padding:16px;overflow-y:auto" onclick="if(event.target===this)closePolicy()">
+        <div style="max-width:780px;margin:24px auto;background:#fff;border-radius:6px;border-top:8px solid #bfc842;box-shadow:0 20px 50px rgba(0,0,0,.35)">
+            <div style="display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-bottom:1px solid #d6d6d6">
+                <h3 id="policyTitle" style="font-size:20px;font-weight:800;color:#262626;border-left:6px solid #bfc842;padding-left:10px"></h3>
+                <button onclick="closePolicy()" aria-label="Close" style="font-size:26px;line-height:1;color:#262626;background:none;border:0;cursor:pointer">&times;</button>
+            </div>
+            <div id="policyBody" style="padding:22px;color:#4d4d49;font-size:14px;line-height:1.7;max-height:70vh;overflow-y:auto"></div>
+        </div>
+    </div>
+
+    <!-- CASE EVALUATION & APPOINTMENT MODAL -->
+    <div id="bookingModal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-navy-900 border border-gold-500/40 rounded-2xl max-w-lg w-full p-6 sm:p-8 relative shadow-2xl">
+            <button onclick="closeBookingModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white text-xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="text-center mb-6">
+                <div class="w-12 h-12 rounded-full gold-gradient text-navy-950 font-bold flex items-center justify-center mx-auto mb-3 text-xl">
+                    <i class="fa-solid fa-gavel"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white">Discuss Your Case</h3>
+                <p class="text-xs text-gold-400 mt-1" id="modalSubject">RERA Enquiry</p>
+            </div>
+
+            <form onsubmit="handleLeadSubmit(event)" class="space-y-4 text-xs">
+                <div>
+                    <label class="block font-semibold text-slate-300 mb-1">Full Name *</label>
+                    <input type="text" id="leadName" required placeholder="e.g. Rajesh Kumar" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 text-slate-200 focus:outline-none focus:border-gold-500">
+                </div>
+
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-semibold text-slate-300 mb-1">Phone Number *</label>
+                        <input type="tel" id="leadPhone" required placeholder="+91 9627775675" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 text-slate-200 focus:outline-none focus:border-gold-500">
+                    </div>
+                    <div>
+                        <label class="block font-semibold text-slate-300 mb-1">State / City *</label>
+                        <input type="text" id="leadDistrict" required placeholder="e.g. Noida, Uttar Pradesh" class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 text-slate-200 focus:outline-none focus:border-gold-500">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block font-semibold text-slate-300 mb-1">Case Details / Project Overview</label>
+                    <textarea id="leadDetails" rows="3" placeholder="Briefly describe your project, state and what you need help with..." class="w-full bg-slate-900 border border-slate-700 rounded-lg p-3 text-slate-200 focus:outline-none focus:border-gold-500"></textarea>
+                </div>
+
+                <button type="submit" class="w-full gold-gradient text-navy-950 font-bold py-3.5 rounded-lg text-sm hover:brightness-110 transition-all flex items-center justify-center gap-2 shadow-lg">
+                    <i class="fa-solid fa-paper-plane"></i> Send Enquiry
+                </button>
+            </form>
+        </div>
+    </div>
+
+        <!-- JAVASCRIPT -->
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+// Mobile menu toggle
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobileMenu');
+            menu.classList.toggle('hidden');
+            const b = document.querySelector('[aria-controls=\"mobileMenu\"]'); if (b) b.setAttribute('aria-expanded', String(!menu.classList.contains('hidden')));
+        }
+
+        // ===== POLICIES =====
+        const POLICIES = {"legal": ["Legal &amp; Disclaimer", "<p><b>Last updated:</b> October 2026</p>\n<h4>1. About this website</h4><p>This website is owned and operated by CA Mayank Tayal &amp; Co., 6 Cross Road, Dehradun, Uttarakhand 248001 (“we”, “us”). By using it you agree to the terms below.</p>\n<h4>2. No solicitation or advertisement</h4><p>This website is meant only to share information about our firm and services. It is not an advertisement or solicitation of work. You are accessing it on your own initiative, and nothing here creates a professional relationship between you and us.</p>\n<h4>3. Information only, not advice</h4><p>Content, calculators and the case evaluator on this website give general, indicative information. Fees, interest and timelines shown are estimates and may change as regulations and benchmark rates change. Please do not act on this information without seeking professional advice specific to your situation.</p>\n<h4>4. Professional relationship</h4><p>A professional engagement begins only after we accept your assignment through a written engagement or confirmation. Enquiries sent through this website, WhatsApp, email or phone do not by themselves create one.</p>\n<h4>5. Intellectual property</h4><p>The text, design, logo and other content of this website belong to CA Mayank Tayal &amp; Co. and may not be copied, reproduced or republished without our written permission.</p>\n<h4>6. Third-party links</h4><p>This website links to third-party platforms (such as social media, review and payment services). We do not control and are not responsible for their content or practices.</p>\n<h4>7. Limitation of liability</h4><p>We make reasonable efforts to keep this website accurate, but provide it “as is” without warranties. We are not liable for any loss arising from reliance on its content or from its unavailability.</p>\n<h4>8. Governing law</h4><p>These terms are governed by the laws of India, and the courts at Dehradun, Uttarakhand have jurisdiction.</p>\n<h4>9. Contact</h4><p>Email: mayanktayal555@gmail.com &middot; Phone: +91 96277 75675 &middot; Website: www.mayanktayal.com</p>"], "privacy": ["Privacy Policy", "<p><b>Last updated:</b> October 2026</p>\n<h4>1. Who we are</h4><p>CA Mayank Tayal &amp; Co., 6 Cross Road, Dehradun, Uttarakhand 248001, is responsible for the personal information collected through this website.</p>\n<h4>2. Information we collect</h4><p>Details you choose to share with us, such as your name, phone number, email address, district, the nature of your enquiry, and any message or document you send. We may also collect basic technical data such as browser type and pages visited.</p>\n<h4>3. How we use it</h4><p>To respond to your enquiry, schedule consultations, provide and bill for our services, meet legal and professional obligations, and improve this website. We do not sell your personal information.</p>\n<h4>4. Sharing</h4><p>We share information only with service providers who help us run our business (for example payment, messaging and hosting providers), when required by law or a regulator, or with your consent. Enquiries you send via WhatsApp are handled through WhatsApp and are subject to its own privacy policy.</p>\n<h4>5. Payments</h4><p>Online payments are processed by a third-party payment gateway. We do not store your card, UPI or bank details.</p>\n<h4>6. Confidentiality and security</h4><p>We keep client information confidential in line with professional standards and use reasonable safeguards to protect it. No internet transmission is completely secure, so please avoid sending highly sensitive information until an engagement is in place.</p>\n<h4>7. Retention</h4><p>We keep information for as long as needed for the purposes above and to meet legal and professional record-keeping requirements.</p>\n<h4>8. Cookies and third-party content</h4><p>This website may load fonts, maps and social or review content from third parties, which may set their own cookies.</p>\n<h4>9. Your rights</h4><p>You may ask us to access, correct or delete your personal information, subject to legal and professional requirements, by writing to mayanktayal555@gmail.com.</p>\n<h4>10. Changes</h4><p>We may update this policy from time to time. The latest version will always be on this website.</p>"], "refund": ["Refund &amp; Cancellation Policy", "<p><b>Last updated:</b> October 2026</p>\n<h4>1. Scope</h4><p>This policy applies to fees paid to CA Mayank Tayal &amp; Co. for consultations, registrations, compliance and other professional services.</p>\n<h4>2. Cancellation</h4><p>You may cancel an engagement by writing to us. If work has not started, the amount paid will be refunded after deducting payment gateway charges. If work has started, fees for the work already completed will be retained.</p>\n<h4>3. Statutory and third-party fees</h4><p>Government, authority or other third-party fees paid on your behalf are not refundable by us once paid, unless the relevant authority refunds them.</p>\n<h4>4. Refund timeline</h4><p>Approved refunds are returned to the original payment method within 7 to 10 working days.</p>\n<h4>5. Duplicate or failed payments</h4><p>If you are charged twice or your payment fails but the amount is debited, please write to us with the transaction details and we will resolve it promptly.</p>\n<h4>6. Contact</h4><p>Email: mayanktayal555@gmail.com &middot; Phone: +91 96277 75675</p>"]};
+        function openPolicy(k) {
+            document.getElementById('policyTitle').innerHTML = POLICIES[k][0];
+            document.getElementById('policyBody').innerHTML = POLICIES[k][1];
+            document.getElementById('policyModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        function closePolicy() { document.getElementById('policyModal').classList.add('hidden'); document.body.style.overflow = ''; }
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closePolicy(); });
+
+
+
+        // ===== RAZORPAY CHECKOUT =====
+        const RAZORPAY_KEY_ID = 'rzp_live_SwFfpi4tPtxpyq';   // public Key ID only - never put the Key Secret in this file
+        function openPay() { document.getElementById('payModal').classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+        function closePay() { document.getElementById('payModal').classList.add('hidden'); document.body.style.overflow = ''; }
+        function startPayment() {
+            const g = id => document.getElementById(id).value.trim();
+            const msg = document.getElementById('payMsg');
+            const name = g('payName'), phone = g('payPhone'), email = g('payEmail'), purpose = g('payFor'), amt = parseFloat(g('payAmount'));
+            msg.textContent = '';
+            if (!name || !/^[0-9]{10}$/.test(phone.replace(/\D/g,'').slice(-10)) || !(amt >= 1)) { msg.textContent = 'Please enter your name, a valid 10-digit mobile number and the amount.'; return; }
+            const run = () => {
+                const rzp = new Razorpay({
+                    key: RAZORPAY_KEY_ID,
+                    amount: Math.round(amt * 100),
+                    currency: 'INR',
+                    name: 'CA Mayank Tayal & Co.',
+                    description: purpose || 'Professional fees',
+                    prefill: { name: name, email: email, contact: phone.replace(/\D/g,'').slice(-10) },
+                    notes: { purpose: purpose },
+                    theme: { color: '#bfc842' },
+                    handler: function (r) { closePay(); alert('Payment successful. Reference: ' + r.razorpay_payment_id + '. Thank you!'); }
+                });
+                rzp.on('payment.failed', function () { msg.textContent = 'Payment failed. Please try again.'; });
+                rzp.open();
+            };
+            if (window.Razorpay) { run(); return; }
+            const sc = document.createElement('script');
+            sc.src = 'https://checkout.razorpay.com/v1/checkout.js';
+            sc.onload = run;
+            sc.onerror = () => { msg.textContent = 'Could not load the payment service. Check your connection and try again.'; };
+            document.head.appendChild(sc);
+        }
+        // scroll progress bar
+        window.addEventListener('scroll', () => {
+            const h = document.documentElement; const p = h.scrollTop / ((h.scrollHeight - h.clientHeight) || 1);
+            document.getElementById('scrollBar').style.width = (p * 100) + '%';
+        }, { passive: true });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closePay(); });
+
+
+        // active nav highlight
+        (function activeNav() {
+            if (!('IntersectionObserver' in window)) return;
+            const links = [...document.querySelectorAll('header nav a[href^="#"]')];
+            const map = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+            const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { links.forEach(l => l.classList.remove('nav-active')); const a = map.get(e.target.id); if (a) a.classList.add('nav-active'); } }), { rootMargin: '-45% 0px -50% 0px' });
+            map.forEach((a, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
+        })();
+
+        // ===== SOCIAL LINKS (replace with your real profile URLs) =====
+        const SOCIAL = {
+            instagram: 'https://www.instagram.com/mayanktayal.co/',
+            youtube: 'https://youtube.com/@mayanktayalco',
+            facebook: 'https://www.facebook.com/mayanktayalandco',
+            justdial: 'https://jsdl.in/DT-99AL52RZFET',
+            linkedin: 'https://www.linkedin.com/in/mayank-tayal-395353358',
+            googlereviews: 'https://www.google.com/maps?cid=4418197935240823319'
+        };
+        document.querySelectorAll('[data-k]').forEach(a => { a.href = SOCIAL[a.dataset.k] || '#'; });
+
+        // FAQ Toggle
+        function toggleFaq(id) {
+            const content = document.getElementById(id);
+            const icon = document.getElementById(id + '-icon');
+
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-180');
+            } else {
+                content.classList.add('hidden');
+                icon.classList.remove('rotate-180');
+            }
+        }
+
+        // Modal Controls
+        function openBookingModal(subject) {
+            document.getElementById('modalSubject').textContent = subject || 'Direct Consultation with CA Mayank Tayal';
+            document.getElementById('bookingModal').classList.remove('hidden');
+        }
+
+        function closeBookingModal() {
+            document.getElementById('bookingModal').classList.add('hidden');
+        }
+
+        // Handle Lead Submission: delivers every enquiry to mayanktayal555@gmail.com
+        const LEAD_EMAIL = 'mayanktayal555@gmail.com';
+        async function handleLeadSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('leadName').value.trim();
+            const phone = document.getElementById('leadPhone').value.trim();
+            const district = document.getElementById('leadDistrict').value;
+            const details = document.getElementById('leadDetails').value.trim();
+            const subject = document.getElementById('modalSubject').textContent;
+            const btn = e.target.querySelector('button[type="submit"]');
+            const original = btn.innerHTML;
+            btn.disabled = true; btn.innerHTML = 'Sending...';
+
+            const waText = encodeURIComponent(`Hello CA Mayank Tayal & Co.,\n\nNew RERA enquiry\nName: ${name}\nPhone: ${phone}\nDistrict: ${district}\nTopic: ${subject}\nDetails: ${details}`);
+            const waLink = `https://wa.me/919627775675?text=${waText}`;
+            try {
+                const res = await fetch('/', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: new URLSearchParams(Object.assign({ 'form-name': 'enquiry' }, {
+                        subject: 'New RERA Enquiry - ' + name + ' (' + district + ')',
+                        Name: name, Phone: phone, District: district, Topic: subject, Details: details || '-',
+                        Source: 'www.mayanktayal.com'
+                    })).toString()
+                });
+                if (!res.ok) throw new Error('send failed');
+                if (typeof gtag === 'function') { try { gtag('event', 'conversion', { send_to: 'AW-17874330789/xFy8CJqF-pIdEKXJkstC' }); } catch (_) {} }
+                e.target.reset();
+                closeBookingModal();
+                showLeadThanks(waLink);
+            } catch (err) {
+                // fallback so the enquiry is never lost
+                window.open(waLink, '_blank');
+                closeBookingModal();
+            } finally {
+                btn.disabled = false; btn.innerHTML = original;
+            }
+        }
+        function showLeadThanks(waLink) {
+            let m = document.getElementById('leadThanks');
+            if (!m) {
+                m = document.createElement('div');
+                m.id = 'leadThanks';
+                m.style.cssText = 'position:fixed;inset:0;z-index:110;background:rgba(0,0,0,.6);display:flex;align-items:center;justify-content:center;padding:16px';
+                m.innerHTML = '<div style="max-width:420px;width:100%;background:#fff;border-radius:8px;border-top:8px solid #bfc842;padding:28px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35)"><div style="font-size:44px">&#9989;</div><h3 style="font-size:22px;font-weight:800;color:#262626;margin:8px 0">Thank you!</h3><p style="color:#4d4d49;font-size:14px;line-height:1.6">Your enquiry has been sent to CA Mayank Tayal &amp; Co. We will contact you shortly.</p><div style="display:flex;gap:10px;margin-top:20px;justify-content:center;flex-wrap:wrap"><a id="leadThanksWa" target="_blank" rel="noopener" style="background:#bfc842;color:#262626;padding:11px 18px;border-radius:8px;font-weight:700;font-size:13px;text-decoration:none">Also chat on WhatsApp</a><button onclick="document.getElementById(\'leadThanks\').remove()" style="background:#262626;color:#fff;padding:11px 18px;border-radius:8px;font-weight:700;font-size:13px;border:0;cursor:pointer">Close</button></div></div>';
+                document.body.appendChild(m);
+            }
+            document.getElementById('leadThanksWa').href = waLink;
+        }
+
+        // ===== WOW HERO EFFECTS =====
+        (function heroWow() {
+            const hero = document.querySelector('section.relative.py-16');
+            if (!hero) return;
+            hero.insertAdjacentHTML('afterbegin', '<div class="hero-watermark" aria-hidden="true">RERA</div>');
+            const h1 = hero.querySelector('h1');
+            if (h1) {
+                h1.insertAdjacentHTML('beforebegin', '<div class="cred-chips"><span>CA</span><span>IP (IBBI)</span><span>M.Com</span><span class="chip-live"><i></i> Pan-India IP Advisory</span></div>');
+                [...h1.parentElement.children].forEach((el, i) => { el.classList.add('hero-in'); el.style.animationDelay = (0.1 + i * 0.12) + 's'; });
+            }
+            const card = hero.querySelector('[data-hero-card]') || (hero.querySelector('form') ? hero.querySelector('form').closest('[class*="rounded"]') : null);
+            if (card) {
+                card.classList.add('hero-in', 'tilt-card'); card.style.animationDelay = '0.5s';
+                const wrap = card.parentElement;
+                wrap.addEventListener('mousemove', ev => {
+                    const r = wrap.getBoundingClientRect(); const x = (ev.clientX - r.left) / r.width - .5; const y = (ev.clientY - r.top) / r.height - .5;
+                    card.style.transform = `perspective(900px) rotateY(${x * 6}deg) rotateX(${-y * 6}deg)`;
+                });
+                wrap.addEventListener('mouseleave', () => { card.style.transform = ''; });
+            }
+            hero.addEventListener('mousemove', ev => {
+                const x = (ev.clientX / window.innerWidth - .5) * 30, y = (ev.clientY / window.innerHeight - .5) * 30;
+                hero.style.setProperty('--px', x + 'px'); hero.style.setProperty('--py', y + 'px');
+            });
+        })();
+            </script>
+
+    <script>
+document.addEventListener('DOMContentLoaded',function(){
+  try{
+    var els=document.querySelectorAll('main > section > div, body > section > div, .stat, .cta-band > div');
+    if(!('IntersectionObserver' in window)) return;
+    var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.08});
+    els.forEach(function(el){el.classList.add('reveal');io.observe(el);});
+  }catch(err){}
+});
+</script>
+<script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"a440c1e74c590b5c13f0eccb8f9ddce4"})});</script>
+<form name="enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true">
+<input type="hidden" name="form-name" value="enquiry">
+<input name="bot-field"><input name="subject"><input name="Name"><input name="Phone"><input name="District"><input name="Topic"><textarea name="Details"></textarea><input name="Source">
+</form>
+</body>
+</html>
