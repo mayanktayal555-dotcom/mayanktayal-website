@@ -485,7 +485,7 @@ def main():
 
     # ---------------- sitemap (existing pages + generated)
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for path, freq, pri in [("/", "weekly", "1.0"), ("/rera-ibc-desk.html", "monthly", "0.8"), ("/offshore-accounting-services.html", "monthly", "0.7")]:
+    for path, freq, pri in [("/", "weekly", "1.0"), ("/rera-ibc-desk", "monthly", "0.8"), ("/offshore-accounting-services", "monthly", "0.7")]:
         sm.append("<url><loc>%s%s</loc><changefreq>%s</changefreq><priority>%s</priority></url>" % (SITE, path, freq, pri))
     for path, lastmod in urls:
         sm.append("<url><loc>%s%s</loc>%s</url>" % (SITE, path, ("<lastmod>%s</lastmod>" % lastmod) if lastmod and re.match(r"\d{4}-\d\d-\d\d$", str(lastmod)) else ""))
