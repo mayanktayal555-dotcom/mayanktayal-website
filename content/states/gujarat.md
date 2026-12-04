@@ -7,15 +7,16 @@ last_checked: 2026-12-04
 facts:
   - Authority | Gujarat Real Estate Regulatory Authority (GujRERA)
   - Portal | <a href="https://gujrera.gujarat.gov.in" target="_blank" rel="noopener nofollow">gujrera.gujarat.gov.in</a>
-  - Rules | Gujarat RERA (General) Rules, 2017 (in force 1 May 2017)
+  - Rules | Gujarat RERA (General) Rules, 2017 (in force 1 May 2017), amended 2019
+  - Group housing fee | ₹8 / sq m of carpet area (₹10,000 to ₹10 lakh)
   - Agent fee | ₹10,000 individual / ₹50,000 others
   - Agent validity | 5 years
   - Extension fee | Half the registration fee
 sources:
   - GujRERA official portal | https://gujrera.gujarat.gov.in
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
-  - Gujarat Real Estate (Regulation and Development) (General) Rules, 2017 – full text | https://www.legitquest.com/act/gujarat-real-estate-regulation-and-development-general-rules-2017/d243
-  - Taxmann: registration of real estate projects under Gujarat RERA (Rule 3(3) as amended on 31 Aug 2019) | https://www.taxmann.com/post/blog/registration-of-real-estate-project-under-gujarat-rera?nonamp=1
+  - Gujarat Real Estate (Regulation and Development) (General) Rules, 2017 – Notification No. GH/V/82 of 2017 (UD&UHD) | https://udd.gujarat.gov.in/pdf/RERA/RULES/GH-V-82-2017-MIS-102017-328145-L.pdf
+  - Gujarat RERA (General) (Amendment) Rules, 2019 – Notification No. GH/V/116 of 2019 dated 31 Aug 2019, substituting Rule 3(3) (GujRERA portal copy, archived) | http://web.archive.org/web/20191020113655/https://gujrera.gujarat.gov.in/resources/staticpage/attachments/Change_in_Project_Registration_Free_Registration_Extension_Alteration.pdf
 ---
 ## Who registers with GujRERA
 
@@ -23,7 +24,7 @@ Every project in Gujarat on more than 500 sq m of land, or with more than eight 
 
 ## The rules
 
-RERA in Gujarat runs under the **Gujarat Real Estate (Regulation and Development) (General) Rules, 2017**, which came into force on 1 May 2017, together with GujRERA's own regulations for procedures such as quarterly progress reports. The project fee in Rule 3(3) was substituted by an amendment notified on 31 August 2019. Always confirm the current figures on the portal before paying, because rules and regulations can be amended.
+RERA in Gujarat runs under the **Gujarat Real Estate (Regulation and Development) (General) Rules, 2017**, which came into force on 1 May 2017, together with GujRERA's own regulations for procedures such as quarterly progress reports. The project fee in Rule 3(3) was substituted by the Gujarat Real Estate (Regulation and Development) (General) (Amendment) Rules, 2019 (Notification No. GH/V/116 of 2019, dated 31 August 2019, Urban Development and Urban Housing Department). Always confirm the current figures on the portal before paying, because rules and regulations can be amended.
 
 ## Project registration fee (Rule 3(3), as amended in 2019)
 
@@ -36,7 +37,7 @@ Unlike many states, Gujarat charges the fee for buildings on the **carpet area**
 | Commercial | ₹20 per sq m of carpet area | ₹15,000 | ₹15 lakh |
 | Plotted development | ₹10 per sq m of land | ₹5,000 | ₹5 lakh |
 
-The original 2017 table charged on land area with a higher rate above 1,000 sq m and lower caps. Some older websites still show those rates, so check which version you are reading.
+The original 2017 table charged on land area with a higher rate above 1,000 sq m and lower caps. Some older websites, and some older GujRERA help documents, still show those rates. The 2019 notification is the one in force, so check which version you are reading. Try your figures in the [RERA fee calculator](/#calculators), entering carpet area for building projects and land area for plotted projects.
 
 ## Extension of registration (Rule 7)
 

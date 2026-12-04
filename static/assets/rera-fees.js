@@ -121,6 +121,18 @@ Object.assign(window.RERA_FEES, {
     agent: {registration:{individual:25000, other:250000}, renewal:{individual:5000, other:50000}, validity:"5 years", window:"Before expiry of registration"},
     interest: {margin:2, text:"SBI highest MCLR + 2%"}
   },
+  "gujarat": {
+    src: "Gujarat Real Estate (Regulation and Development) (General) Rules, 2017 – Rule 3(3) as substituted by Notification No. GH/V/116 of 2019 (31 Aug 2019); Rules 10(2), 11(3), 12",
+    url: "https://udd.gujarat.gov.in/pdf/RERA/RULES/GH-V-82-2017-MIS-102017-328145-L.pdf",
+    project: {
+      group_housing: {mode:"flat", rate:8,  min:10000, cap:1000000, note:"₹8 per sq. m. of carpet area proposed (enter carpet area, not plot area), minimum ₹10,000"},
+      mixed:         {mode:"flat", rate:15, min:12000, cap:1200000, note:"₹15 per sq. m. of carpet area proposed (enter carpet area, not plot area), minimum ₹12,000"},
+      commercial:    {mode:"flat", rate:20, min:15000, cap:1500000, note:"₹20 per sq. m. of carpet area proposed (enter carpet area, not plot area), minimum ₹15,000"},
+      plotted:       {mode:"flat", rate:10, min:5000,  cap:500000,  note:"₹10 per sq. m. of land proposed, minimum ₹5,000"}
+    },
+    agent: {registration:{individual:10000, other:50000}, renewal:{individual:5000, other:25000}, validity:"5 years", window:"At least 3 months before expiry"},
+    interest: {margin:null, text:"Rule 16: same rate for promoter and allottee – confirm with us"}
+  },
   "delhi": {
     src: "Delhi RERA Real Estate Agent Guidelines, 2023 (agent fees); project fee: Model Rules structure (indicative)",
     url: "https://rera.delhi.gov.in",
