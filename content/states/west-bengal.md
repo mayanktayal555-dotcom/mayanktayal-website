@@ -49,5 +49,8 @@ As in every state, 70% of what buyers pay must go into a separate account for th
 ### Our project was registered under HIRA. Is that still valid?
 Projects registered under HIRA were brought under WBRERA. Check that your project appears on the WBRERA portal and that its details and validity are current.
 
+### What is the difference between HIRA and RERA?
+HIRA was West Bengal's own housing law. In May 2021 the Supreme Court held it repugnant to the central RERA Act and struck it down, so today only RERA applies in West Bengal, through the West Bengal Real Estate (Regulation and Development) Rules, 2021 and WBRERA. Promoters and agents should file only on the WBRERA portal.
+
 ### Is a mixed-use project charged at the commercial rate?
 The Rules set one rate for residential projects and a higher one for commercial and other projects. For a project with both, confirm with us how the authority will apply the rates before you pay.

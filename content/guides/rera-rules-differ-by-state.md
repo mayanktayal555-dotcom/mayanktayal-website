@@ -36,3 +36,8 @@ The Real Estate (Regulation and Development) Act, 2016 applies across India, but
 3. Keep one compliance calendar per project per state.
 
 Our [RERA by State](/rera/) section and [news updates](/knowledge/news/) track these changes. We take up work in every state.
+
+## Frequently asked questions
+
+### Is RERA applicable all over India?
+Yes. The Real Estate (Regulation and Development) Act, 2016 is a central law that applies in every state and union territory. As originally enacted it did not extend to Jammu and Kashmir; after the 2019 reorganisation, Jammu and Kashmir has its own authority (JKRERA, rera.jk.gov.in). What differs is the state's rules and regulations, so check your state's fees, forms and deadlines before filing.

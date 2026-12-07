@@ -6,10 +6,14 @@ Question-type searches found in Google Search Console and what was done with the
 |---|---|---|---|---|
 | 2026-12-04 | which professionals can help with rera compliance in india? | 3 | 3.3 | Guide published: /knowledge/guides/which-professionals-help-with-rera-compliance/ |
 | 2026-12-04 | (one non-RERA question) | 1 | 8.0 | Skipped (not a RERA topic) |
+| 2026-12-07 | is rera applicable all over india | 1 | 7.0 | FAQ added to guide rera-rules-differ-by-state |
+| 2026-12-07 | difference between hira and rera | 1 | 45.0 | FAQ added to /rera/west-bengal/ |
+| 2026-12-07 | rera registration fees for individuals | 1 | 4.0 | Noted; covered by state fee tables and home-page calculator |
+| 2026-12-07 | llp kya h (and other non-RERA queries) | 1 | 8.0 | Skipped (not a RERA topic) |
 
 ## India-wide question topics (OpenSEO keyword research, India)
 
-Seeds used so far: rera (2026-12-04)
+Seeds used so far: rera (2026-12-04), rera registration (2026-12-07)
 
 | Date | Search (India) | Monthly searches | Difficulty | Status |
 |---|---|---|---|---|
@@ -18,3 +22,8 @@ Seeds used so far: rera (2026-12-04)
 | 2026-12-04 | what is rera / what is rera act / rera full form | 3,600 / 3,600 / 40,500 | 13–24 | Queued: guide "What is RERA? The Act explained simply" |
 | 2026-12-04 | rera complaint | 1,600 | 0 | Covered by /services/complaints-appeals/ — add FAQ "How to file a RERA complaint" |
 | 2026-12-04 | rera appellate tribunal | 2,400 | 5 | Covered by guide rera-appeals-appellate-tribunal-pre-deposit |
+| 2026-12-07 | what is rera registration / is rera registration compulsory / documents required for rera registration | 390 / 70 / 90 | 0 / 48 / 27 | Queued: guide "What is RERA registration, when is it compulsory and what documents are needed" (check overlap with /services/project-registration/) |
+| 2026-12-07 | rera registration number / rera registration number check | 1,600 / 720 | 48 / 32 | Add to queued guide "What RERA approved means and how to check a project's RERA number" |
+| 2026-12-07 | rera agent registration / rera agent registration fees / rera broker registration | 1,300 / 210 / 480 | 0 / 0 / 0 | Covered by /services/agent-registration/ (consider an India-wide agent fee table later) |
+| 2026-12-07 | rera registration fees | 390 | 0 | Covered by state guides and home-page fee calculator |
+| 2026-12-07 | rera case status | 1,600 | 21 | Queued (lower priority): guide "How to track a RERA complaint and case status" |
