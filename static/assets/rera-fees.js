@@ -134,11 +134,28 @@ Object.assign(window.RERA_FEES, {
     interest: {margin:null, text:"Rule 16: same rate for promoter and allottee – confirm with us"}
   },
   "delhi": {
-    src: "Delhi RERA Real Estate Agent Guidelines, 2023 (agent fees); project fee: Model Rules structure (indicative)",
+    src: "NCT of Delhi Real Estate (Regulation and Development) (General) Rules, 2016 (G.S.R. 1085(E), 24.11.2016) – Rules 3(3), 8(2), 9(4), 10, 15",
     url: "https://rera.delhi.gov.in",
-    indicativeProject: true,
-    agent: {registration:{individual:10000, other:50000}, renewal:{individual:1000, other:5000}, validity:"5 years (re-validation fee shown)", window:"Within 5 years of registration"},
-    interest: {margin:2, text:"SBI highest MCLR + 2%"}
+    project: {
+      group_housing: {mode:"flat", rate:5,  rateAbove:10, cap:500000},
+      mixed:         {mode:"flat", rate:10, rateAbove:15, cap:700000},
+      commercial:    {mode:"flat", rate:20, rateAbove:25, cap:1000000},
+      plotted:       {mode:"flat", rate:5,  cap:200000}
+    },
+    agent: {registration:{individual:10000, other:50000}, renewal:{individual:5000, other:25000}, validity:"5 years", window:"At least 3 months before expiry"},
+    interest: {margin:2, text:"SBI highest MCLR + 2% (Rule 15)"}
+  },
+  "bihar": {
+    src: "Bihar Real Estate (Regulation and Development) Rules, 2017 – Rules 3(3), 9(2), 10(4), 11, 17",
+    url: "https://rera.bihar.gov.in/resources/staticpage/Bihar_RERA_Rules_2017.pdf",
+    project: {
+      group_housing: {mode:"flat", rate:5,  rateAbove:10, cap:500000},
+      mixed:         {mode:"flat", rate:10, rateAbove:15, cap:700000},
+      commercial:    {mode:"flat", rate:20, rateAbove:25, cap:1000000},
+      plotted:       {mode:"flat", rate:5,  cap:200000}
+    },
+    agent: {registration:{individual:10000, other:50000}, renewal:{individual:5000, other:25000}, validity:"5 years", window:"At least 3 months before expiry"},
+    interest: {margin:null, text:"Rule 17: SBI lending rate + 2% – confirm with us"}
   }
 });
 /* Model Rules structure followed by many states – used as an INDICATIVE estimate where a state's own figures are not yet verified */
