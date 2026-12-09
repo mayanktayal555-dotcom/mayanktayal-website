@@ -35,7 +35,20 @@ The report adds that arrest warrants can be considered against individual, propr
 
 ## Who is affected
 
-The report says an analysis of 299 certificates found that 20 principal defaulters account for about ₹69 crore. The Greater Mohali Area Development Authority (GMADA), a public development authority, also has 19 certificates worth about ₹6.6 crore and has been asked to pay within 15 days.
+The report says an analysis of 299 certificates found that 20 principal defaulters account for about ₹69 crore (₹68.96 crore).
+
+According to The Tribune's report, the largest amounts pending include:
+
+| Developer / body (as named in the report) | Amount pending | Recovery certificates |
+|---|---|---|
+| ATS Estates Pvt Ltd | ₹12.38 crore | 36 |
+| Omaxe Chandigarh Extension Developers (now Omaxe New Chandigarh Developers) | ₹9.01 crore | 36 |
+| Greater Mohali Area Development Authority (GMADA) | ₹6.62 crore | 19 |
+| Parkwood Developers | ₹5.66 crore | Not stated |
+| Sukhm Infrastructure and Aeropolis Infrastructure (combined) | ₹3.33 crore | 22 |
+| Bajwa Developers | ₹3.09 crore | Not stated |
+
+The report adds that Radiant Buildcon faces recovery proceedings over a ₹10 crore penalty, and that GMADA's Chief Administrator has been directed to pay within 15 days.
 
 ## Practical takeaway
 
