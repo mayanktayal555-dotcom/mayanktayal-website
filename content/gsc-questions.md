@@ -17,10 +17,10 @@ Seeds used so far: rera (2026-12-04), rera registration (2026-12-07)
 
 | Date | Search (India) | Monthly searches | Difficulty | Status |
 |---|---|---|---|---|
-| 2026-12-04 | rera approved means / what is rera approved | 3,600 / 1,900 | 0 | Queued: guide "What RERA approved means and how to check a project's RERA number" |
+| 2026-12-04 | rera approved means / what is rera approved | 3,600 / 1,900 | 0 | Queued: guide "What RERA approved means and how to check a project's RERA number" (short FAQ added to home page 2026-12-10) |
 | 2026-12-04 | rera number check | 4,400 | 48 | Queued with the guide above |
 | 2026-12-04 | what is rera / what is rera act / rera full form | 3,600 / 3,600 / 40,500 | 13–24 | Queued: guide "What is RERA? The Act explained simply" |
-| 2026-12-04 | rera complaint | 1,600 | 0 | Covered by /services/complaints-appeals/ — add FAQ "How to file a RERA complaint" |
+| 2026-12-04 | rera complaint | 1,600 | 0 | Done 2026-12-10: FAQ "How do I file a RERA complaint?" added to /services/complaints-appeals/ and the home page |
 | 2026-12-04 | rera appellate tribunal | 2,400 | 5 | Covered by guide rera-appeals-appellate-tribunal-pre-deposit |
 | 2026-12-07 | what is rera registration / is rera registration compulsory / documents required for rera registration | 390 / 70 / 90 | 0 / 48 / 27 | Queued: guide "What is RERA registration, when is it compulsory and what documents are needed" (check overlap with /services/project-registration/) |
 | 2026-12-07 | rera registration number / rera registration number check | 1,600 / 720 | 48 / 32 | Add to queued guide "What RERA approved means and how to check a project's RERA number" |
