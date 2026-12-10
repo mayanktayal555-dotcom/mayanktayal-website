@@ -4,3 +4,5 @@
 
 [build.environment]
   PYTHON_VERSION = "3.11"
+  # Skip the build when a commit only changes internal logs (saves deploy credits)
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)content/index-queue.txt' ':(exclude)content/index-done.txt' ':(exclude)content/gsc-questions.md'"
