@@ -6,7 +6,7 @@ icon: fa-gavel
 seo_title: RERA Complaints, Appeals and Execution Support | CA Mayank Tayal & Co.
 description: Support for homebuyers and promoters in RERA complaints, replies, appeals to the Appellate Tribunal and execution of orders, with the financial working that delay-interest and refund cases need.
 summary: Complaint drafting, replies, delay-interest and refund calculations, appeals to the Real Estate Appellate Tribunal and execution of orders, for homebuyers and promoters.
-updated: 2026-12-01
+updated: 2026-12-10
 ---
 ## How RERA disputes work
 
@@ -24,6 +24,9 @@ updated: 2026-12-01
 - Execution of orders when the other side does not pay
 
 ## Frequently asked questions
+
+### How do I file a RERA complaint?
+Online, on the RERA portal of the state where the project is located, using the complaint form and fee prescribed by that state's rules. Attach the agreement for sale, payment receipts and correspondence, and set out the relief you want: refund, delay interest, possession or compliance. Compensation claims go to the adjudicating officer. We prepare the complaint and the interest calculation that usually decides the case.
 
 ### Can a promoter file a complaint against an allottee?
 Yes. Section 31 lets any aggrieved person file a complaint, and Section 19 places obligations on allottees too, such as making payments on time.
