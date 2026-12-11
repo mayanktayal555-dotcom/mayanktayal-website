@@ -10,20 +10,27 @@ Question-type searches found in Google Search Console and what was done with the
 | 2026-12-07 | difference between hira and rera | 1 | 45.0 | FAQ added to /rera/west-bengal/ |
 | 2026-12-07 | rera registration fees for individuals | 1 | 4.0 | Noted; covered by state fee tables and home-page calculator |
 | 2026-12-07 | llp kya h (and other non-RERA queries) | 1 | 8.0 | Skipped (not a RERA topic) |
+| 2026-12-11 | अहमदाबाद में अपना घर बना रही हूँ, पहला कदम क्या लूँ? (building own house in Ahmedabad – first step?) | 1 | 9.0 | FAQ added to /rera/gujarat/ ("Do I need RERA registration to build my own house…") |
+| 2026-12-11 | real estate agent license price / real estate license fee | 2 / 1 | 7.5 / 9.0 | FAQ "How much does a RERA agent licence cost?" added to /services/agent-registration/ |
+| 2026-12-11 | rera andaman and nicobar islands / rera union territory of dadra & nagar haveli / rera jammu & kashmir | 1 / 3 / 1 | 18–39 | Topic searches with no page before: new state guides published today for all three |
+| 2026-12-11 | rera approval cost / rera certificate cost / rera registration cost / rera charges | 3 / 1 / 1 / 1 | 8–49 | Covered by state fee tables and home-page calculator (now 7 more states with verified fees) |
+| 2026-12-11 | how much capital needed / what about cmas / as a developer (fragments) | 1–3 | 2–3 | Skipped (too vague / not a RERA topic) |
 
 ## India-wide question topics (OpenSEO keyword research, India)
 
 Seeds used so far: rera (2026-12-04), rera registration (2026-12-07)
 
+2026-12-11 (Friday): no India-wide research (Monday only). OpenSEO credits remaining: 358.
+
 | Date | Search (India) | Monthly searches | Difficulty | Status |
 |---|---|---|---|---|
-| 2026-12-04 | rera approved means / what is rera approved | 3,600 / 1,900 | 0 | Queued: guide "What RERA approved means and how to check a project's RERA number" (short FAQ added to home page 2026-12-10) |
-| 2026-12-04 | rera number check | 4,400 | 48 | Queued with the guide above |
+| 2026-12-04 | rera approved means / what is rera approved | 3,600 / 1,900 | 0 | Done 2026-12-11: guide published /knowledge/guides/what-rera-approved-means-how-to-check-rera-number/ (short FAQ added to home page 2026-12-10) |
+| 2026-12-04 | rera number check | 4,400 | 48 | Done 2026-12-11 with the guide above |
 | 2026-12-04 | what is rera / what is rera act / rera full form | 3,600 / 3,600 / 40,500 | 13–24 | Queued: guide "What is RERA? The Act explained simply" |
 | 2026-12-04 | rera complaint | 1,600 | 0 | Done 2026-12-10: FAQ "How do I file a RERA complaint?" added to /services/complaints-appeals/ and the home page |
 | 2026-12-04 | rera appellate tribunal | 2,400 | 5 | Covered by guide rera-appeals-appellate-tribunal-pre-deposit |
 | 2026-12-07 | what is rera registration / is rera registration compulsory / documents required for rera registration | 390 / 70 / 90 | 0 / 48 / 27 | Queued: guide "What is RERA registration, when is it compulsory and what documents are needed" (check overlap with /services/project-registration/) |
-| 2026-12-07 | rera registration number / rera registration number check | 1,600 / 720 | 48 / 32 | Add to queued guide "What RERA approved means and how to check a project's RERA number" |
+| 2026-12-07 | rera registration number / rera registration number check | 1,600 / 720 | 48 / 32 | Done 2026-12-11: covered in guide /knowledge/guides/what-rera-approved-means-how-to-check-rera-number/ |
 | 2026-12-07 | rera agent registration / rera agent registration fees / rera broker registration | 1,300 / 210 / 480 | 0 / 0 / 0 | Covered by /services/agent-registration/ (consider an India-wide agent fee table later) |
 | 2026-12-07 | rera registration fees | 390 | 0 | Covered by state guides and home-page fee calculator |
 | 2026-12-07 | rera case status | 1,600 | 21 | Queued (lower priority): guide "How to track a RERA complaint and case status" |

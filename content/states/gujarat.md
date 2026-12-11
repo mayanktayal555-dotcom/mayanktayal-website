@@ -3,7 +3,7 @@ title: Gujarat RERA Guide: GujRERA Registration Fees, Agent Fees and Compliance
 seo_title: Gujarat RERA (GujRERA) Registration Fee & Agent Fee Guide (Ahmedabad, Surat) | CA Mayank Tayal & Co.
 description: Gujarat RERA guide: GujRERA under the 2017 General Rules, project fees on carpet area after the 2019 amendment, agent fees of ₹10,000 or ₹50,000, extension at half the fee, refunds and the promoter track record.
 summary: How RERA works in Gujarat: GujRERA project fees charged on carpet area with minimums and caps, agent fees of ₹10,000 or ₹50,000 for five years, extension at half the registration fee, and the new promoter track record on the portal.
-last_checked: 2026-12-04
+last_checked: 2026-12-11
 facts:
   - Authority | Gujarat Real Estate Regulatory Authority (GujRERA)
   - Portal | <a href="https://gujrera.gujarat.gov.in" target="_blank" rel="noopener nofollow">gujrera.gujarat.gov.in</a>
@@ -77,6 +77,9 @@ For group housing, mixed and commercial projects, on the carpet area proposed to
 
 ### What does an extension of registration cost in Gujarat?
 Half of the registration fee, which the Authority can waive for force majeure.
+
+### Do I need RERA registration to build my own house in Ahmedabad or elsewhere in Gujarat?
+No. RERA registration applies to a real estate project developed for sale: under Section 3 of the RERA Act, a project on more than 500 sq m of land or with more than eight apartments must be registered before units are advertised or sold. A house you build on your own plot for your own use is not sold to buyers, so GujRERA registration is not needed. You still need building permission from the local development authority or municipal corporation. If you later build several units for sale, check the Section 3 limits again.
 
 ### Do you handle Gujarat work from Dehradun?
 Yes. We handle registrations, quarterly progress reports, CA certificates and annual audits for projects across India, including Gujarat, with filings made online on the GujRERA portal.

@@ -6,7 +6,7 @@ icon: fa-id-card
 seo_title: RERA Agent Registration & Renewal in Any State | CA Mayank Tayal & Co.
 description: RERA registration and renewal for real estate agents, brokers and channel partners in every Indian state: eligibility, documents, filing and ongoing agent compliance.
 summary: Registration and renewal for individual agents, firms and companies who facilitate the sale of RERA projects, including documents, filing and compliance after registration.
-updated: 2026-12-01
+updated: 2026-12-11
 ---
 ## Who must register as a RERA agent
 
@@ -49,3 +49,6 @@ No. Delhi, Uttar Pradesh and Haryana each have their own authority, so you need 
 
 ### Can an agent take a booking for a project that is not registered?
 No. Facilitating the sale of an unregistered project is a breach of Section 10 and can lead to penalty and cancellation of the agent's registration.
+
+### How much does a RERA agent licence cost?
+The government fee is set by each state's RERA Rules, so it differs from state to state. Many states charge ₹10,000 for an individual and ₹50,000 for a firm or company (for example Delhi, Bihar and the Union Territories under the 2016 General Rules), while Uttar Pradesh and Uttarakhand charge ₹25,000 and ₹2,50,000, and Goa charges ₹10,000 and ₹1,00,000. Renewal fees are usually lower. See the fee tables in our [state guides](/rera/) or the [RERA fee calculator](/#calculators) for your state.
