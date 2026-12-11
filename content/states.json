@@ -78,7 +78,7 @@
   "region": "East",
   "authority": "Real Estate Regulatory Authority, Jharkhand",
   "authority_short": "Jharkhand RERA",
-  "portal": "https://rera.jharkhand.gov.in"
+  "portal": "https://jharera.jharkhand.gov.in"
  },
  {
   "slug": "karnataka",
@@ -142,7 +142,7 @@
   "slug": "nagaland",
   "name": "Nagaland",
   "region": "North-East",
-  "authority": "Real Estate Regulatory Authority, Nagaland",
+  "authority": "Not yet established (see guide)",
   "authority_short": "RERA portal",
   "portal": "",
   "note": "Ask us about jurisdiction"
@@ -175,7 +175,7 @@
   "slug": "sikkim",
   "name": "Sikkim",
   "region": "North-East",
-  "authority": "Real Estate Regulatory Authority, Sikkim",
+  "authority": "Not yet established (see guide)",
   "authority_short": "RERA portal",
   "portal": "",
   "note": "Ask us about jurisdiction"
@@ -240,10 +240,9 @@
   "slug": "chandigarh",
   "name": "Chandigarh",
   "region": "Union Territories",
-  "authority": "Real Estate Regulatory Authority, Chandigarh",
-  "authority_short": "RERA portal",
-  "portal": "",
-  "note": "Ask us about jurisdiction"
+  "authority": "Real Estate Regulatory Authority, NCT of Delhi (for Chandigarh)",
+  "authority_short": "Delhi RERA",
+  "portal": "https://rera.delhi.gov.in"
  },
  {
   "slug": "dnh-dd",
@@ -273,7 +272,7 @@
   "slug": "ladakh",
   "name": "Ladakh",
   "region": "Union Territories",
-  "authority": "Real Estate Regulatory Authority, Ladakh",
+  "authority": "No functioning authority listed (see guide)",
   "authority_short": "RERA portal",
   "portal": "",
   "note": "Ask us about jurisdiction"

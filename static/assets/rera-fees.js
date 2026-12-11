@@ -156,6 +156,90 @@ Object.assign(window.RERA_FEES, {
     },
     agent: {registration:{individual:10000, other:50000}, renewal:{individual:5000, other:25000}, validity:"5 years", window:"At least 3 months before expiry"},
     interest: {margin:null, text:"Rule 17: SBI lending rate + 2% – confirm with us"}
+  },
+  "goa": {
+    src: "Goa Real Estate (Regulation and Development) (Registration of Projects, Agents, Rates of Interest and Disclosures on Website) Rules, 2017 – Rules 3(5), 11(3), 13, 18",
+    url: "https://rera.goa.gov.in/Rules",
+    project: {
+      group_housing: {mode:"flat", rate:10, min:50000, cap:1000000},
+      mixed:         {mode:"flat", rate:10, min:50000, cap:1000000},
+      commercial:    {mode:"flat", rate:10, min:50000, cap:1000000},
+      plotted:       {mode:"flat", rate:10, min:50000, cap:1000000}
+    },
+    agent: {registration:{individual:10000, other:100000}, renewal:{individual:10000, other:100000}, validity:"5 years", window:"At least 60 days before expiry"},
+    interest: {margin:2, text:"SBI highest MCLR + 2% (Rule 18)"}
+  },
+  "meghalaya": {
+    src: "Meghalaya Real Estate (Regulation and Development) (General) Rules, 2020 – Rules 3(3), 8(2), 10, 15",
+    url: "https://megpns.gov.in/gazette/2020/02/27-02-20-IIA.pdf",
+    project: {
+      group_housing: {mode:"flat", rate:5,  rateAbove:10, cap:500000},
+      mixed:         {mode:"flat", rate:10, rateAbove:15, cap:700000},
+      commercial:    {mode:"flat", rate:20, rateAbove:25, cap:1000000},
+      plotted:       {mode:"flat", rate:5,  cap:200000}
+    },
+    agent: {registration:{individual:10000, other:50000}, renewal:{individual:5000, other:25000}, validity:"5 years", window:"At least 3 months before expiry"},
+    interest: {margin:2, text:"SBI highest MCLR + 2% (Rule 15)"}
+  },
+  "tripura": {
+    src: "Tripura Real Estate (Regulation and Development) (General) Rules, 2017 as amended in 2019 – Rules 3(3), 8(2), 10(2), 15",
+    url: "https://rera.tripura.gov.in/sites/default/files/2025-08/Tripura%20Real%20Estate%20%28Regulation%20and%20Development%29%28General%29%20Rules%2C%202017_0_compressed_0.pdf",
+    project: {
+      group_housing: {mode:"flat", rate:5,  rateAbove:10, min:20000, cap:500000},
+      mixed:         {mode:"flat", rate:10, rateAbove:15, min:20000, cap:700000},
+      commercial:    {mode:"flat", rate:20, rateAbove:25, min:20000, cap:1000000},
+      plotted:       {mode:"flat", rate:5,  min:20000, cap:200000}
+    },
+    agent: {registration:{individual:10000, other:50000}, renewal:{individual:5000, other:25000}, validity:"5 years", window:"At least 3 months before expiry"},
+    interest: {margin:2, text:"SBI highest MCLR + 2% (Rule 15)"}
+  },
+  "lakshadweep": {
+    src: "Lakshadweep Real Estate (Regulation and Development) (General) Rules, 2016 – Rules 3(3), 8(2), 9(4), 10, 15",
+    url: "https://mohua.gov.in/upload/uploadfiles/files/5Lakshadweep_General_Rules_2016.pdf",
+    project: {
+      group_housing: {mode:"flat", rate:5,  rateAbove:10, cap:500000},
+      mixed:         {mode:"flat", rate:10, rateAbove:15, cap:700000},
+      commercial:    {mode:"flat", rate:20, rateAbove:25, cap:1000000},
+      plotted:       {mode:"flat", rate:5,  cap:200000}
+    },
+    agent: {registration:{individual:10000, other:50000}, renewal:{individual:5000, other:25000}, validity:"5 years", window:"At least 3 months before expiry"},
+    interest: {margin:2, text:"SBI highest MCLR + 2% (Rule 15)"}
+  },
+  "dnh-dd": {
+    src: "Daman and Diu / Dadra and Nagar Haveli Real Estate (Regulation and Development) (General) Rules, 2016 – Rules 3(3), 8(2), 9(4), 10, 15",
+    url: "https://future.indiankanoon.org/doc/31586395/",
+    project: {
+      group_housing: {mode:"flat", rate:5,  rateAbove:10, cap:500000},
+      mixed:         {mode:"flat", rate:10, rateAbove:15, cap:700000},
+      commercial:    {mode:"flat", rate:20, rateAbove:25, cap:1000000},
+      plotted:       {mode:"flat", rate:5,  cap:200000}
+    },
+    agent: {registration:{individual:10000, other:50000}, renewal:{individual:5000, other:25000}, validity:"5 years", window:"At least 3 months before expiry"},
+    interest: {margin:2, text:"SBI highest MCLR + 2% (Rule 15)"}
+  },
+  "puducherry": {
+    src: "Puducherry Real Estate (Regulation and Development) (General) Rules, 2017 – Rules 3(3), 8(2), 10(2), 15 (fee on total plinth area; rate band set by land area)",
+    url: "https://styandptg.py.gov.in/2017/July/EXTRAORDINARYPART-II/1/45-PART-II%20No%2045%20dated%2020-7-2017.pdf",
+    project: {
+      group_housing: {mode:"flat", rate:5,  rateAbove:10, cap:500000,  note:"fee on total plinth area; rate band set by land area – confirm with us"},
+      mixed:         {mode:"flat", rate:10, rateAbove:15, cap:750000,  note:"fee on total plinth area; rate band set by land area – confirm with us"},
+      commercial:    {mode:"flat", rate:20, rateAbove:25, cap:1250000, note:"fee on total plinth area; rate band set by land area – confirm with us"},
+      plotted:       {mode:"flat", rate:5,  cap:200000}
+    },
+    agent: {registration:{individual:10000, other:50000}, renewal:{individual:5000, other:25000}, validity:"5 years", window:"At least 3 months before expiry"},
+    interest: {margin:2, text:"SBI highest MCLR + 2% (Rule 15)"}
+  },
+  "jharkhand": {
+    src: "Jharkhand Real Estate (Regulation and Development) Rules, 2017 – Rules 3(3), 10(2), 12(2), 17",
+    url: "https://www.casemine.com/act/in/5f5f11159fca195c05ccdef3",
+    project: {
+      group_housing: {mode:"flat", rate:5,  rateAbove:10, cap:500000},
+      mixed:         {mode:"flat", rate:10, rateAbove:15, cap:700000},
+      commercial:    {mode:"flat", rate:20, rateAbove:25, cap:1000000},
+      plotted:       {mode:"flat", rate:5,  cap:200000}
+    },
+    agent: {registration:{individual:25000, other:250000}, renewal:{individual:5000, other:50000}, validity:"10 years (renewal 5 years)", window:"At least 3 months before expiry"},
+    interest: {margin:2, text:"SBI highest MCLR + 2% (Rule 17)"}
   }
 });
 /* Model Rules structure followed by many states – used as an INDICATIVE estimate where a state's own figures are not yet verified */
