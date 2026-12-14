@@ -6,7 +6,7 @@ icon: fa-gavel
 seo_title: RERA Complaints, Appeals and Execution Support | CA Mayank Tayal & Co.
 description: Support for homebuyers and promoters in RERA complaints, replies, appeals to the Appellate Tribunal and execution of orders, with the financial working that delay-interest and refund cases need.
 summary: Complaint drafting, replies, delay-interest and refund calculations, appeals to the Real Estate Appellate Tribunal and execution of orders, for homebuyers and promoters.
-updated: 2026-12-10
+updated: 2026-12-14
 ---
 ## How RERA disputes work
 
@@ -33,3 +33,9 @@ Yes. Section 31 lets any aggrieved person file a complaint, and Section 19 place
 
 ### What interest rate applies on delay?
 The rate is set by each state's rules, usually linked to the SBI MCLR plus a margin. We calculate it month by month for your case.
+
+### Is there a standard format for a RERA complaint?
+Each state prescribes its own complaint form in its RERA rules. Many states use Form M for complaints to the Authority under Section 31 and Form N for compensation claims before the adjudicating officer under Section 71, though names and fees differ by state. Whatever the form, set out the project and registration number, the dates and amounts paid, the promoter's default and the exact relief claimed, and attach the agreement for sale and receipts.
+
+### How do I check the status of my RERA complaint?
+Use the complaint or case number on the RERA portal of the state where you filed. Most authorities publish hearing dates, daily orders and the final order online, and the order becomes the basis for any appeal under Section 44 or for execution if the other side does not comply. Keep a note of each hearing date, because complaints can be dismissed if a party repeatedly fails to appear.

@@ -15,10 +15,15 @@ Question-type searches found in Google Search Console and what was done with the
 | 2026-12-11 | rera andaman and nicobar islands / rera union territory of dadra & nagar haveli / rera jammu & kashmir | 1 / 3 / 1 | 18–39 | Topic searches with no page before: new state guides published today for all three |
 | 2026-12-11 | rera approval cost / rera certificate cost / rera registration cost / rera charges | 3 / 1 / 1 / 1 | 8–49 | Covered by state fee tables and home-page calculator (now 7 more states with verified fees) |
 | 2026-12-11 | how much capital needed / what about cmas / as a developer (fragments) | 1–3 | 2–3 | Skipped (too vague / not a RERA topic) |
+| 2026-12-14 | what is rera form 5 | 1 | 21.0 | FAQ "What is RERA Form 5?" added to /services/annual-audit/ |
+| 2026-12-14 | 70 30 rule / project account rules / rera designated account | 1 / 1 / 2 | 1–68 | Covered by guide rera-separate-account-70-percent-rule |
+| 2026-12-14 | rera appeal / rera appeal tribunal | 11 / 1 | 7–7.5 | Covered by appeals guide; news on P&H HC net pre-deposit published today |
+| 2026-12-14 | delhi rera office / rera telangana office address / rera headquarters | 1–3 | 6–44 | Noted (contact/navigational); portals linked in state guides |
+| 2026-12-14 | evvalavu selavu aagum / as a builder / for plotting (fragments) | 1 | 2–5 | Skipped (too vague) |
 
 ## India-wide question topics (OpenSEO keyword research, India)
 
-Seeds used so far: rera (2026-12-04), rera registration (2026-12-07)
+Seeds used so far: rera (2026-12-04), rera registration (2026-12-07), rera complaint (2026-12-14)
 
 2026-12-11 (Friday): no India-wide research (Monday only). OpenSEO credits remaining: 358.
 
@@ -34,3 +39,9 @@ Seeds used so far: rera (2026-12-04), rera registration (2026-12-07)
 | 2026-12-07 | rera agent registration / rera agent registration fees / rera broker registration | 1,300 / 210 / 480 | 0 / 0 / 0 | Covered by /services/agent-registration/ (consider an India-wide agent fee table later) |
 | 2026-12-07 | rera registration fees | 390 | 0 | Covered by state guides and home-page fee calculator |
 | 2026-12-07 | rera case status | 1,600 | 21 | Queued (lower priority): guide "How to track a RERA complaint and case status" |
+| 2026-12-14 | rera complaint status / up rera complaint status | 880 / 1,000 | 2 / 0 | FAQ "How do I check the status of my RERA complaint?" added to /services/complaints-appeals/; merged into queued guide below |
+| 2026-12-14 | rera complaint format / rera complaint sample / rera complaint draft | 720 / 390 / 210 | 0 / 0 / 24 | FAQ "Is there a standard format for a RERA complaint?" added to /services/complaints-appeals/ |
+| 2026-12-14 | rera complaint online / how to complaint in rera against builder / rera complaint fees / rera complaint for delay in possession | 390 / 140 / 30 / 20 | 0 / – / – / – | Queued (STRONG, Friday topic guide): "How to file a RERA complaint: form, fees, documents and tracking status" (absorbs the queued "rera case status" guide) |
+| 2026-12-14 | rera maharashtra complaint / maharera complaint / up rera complaint | 480 / 480 / 210 | 2 / 2 / 0 | Queued: state-specific complaint FAQs for /rera/maharashtra/ and /rera/uttar-pradesh/ |
+
+2026-12-14 (Monday): OpenSEO credits before research 358; one seed (rera complaint) used.
