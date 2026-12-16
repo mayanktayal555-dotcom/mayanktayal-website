@@ -3,7 +3,7 @@ title: Delhi RERA Guide: Registration Fees, Agent Fees and Compliance
 seo_title: Delhi RERA Registration Fee & Agent Fee Guide (NCT of Delhi) | CA Mayank Tayal & Co.
 description: Delhi RERA guide: the NCT of Delhi (General) Rules, 2016, project fees by category with caps, agent fees of ₹10,000 or ₹50,000, renewal, extension at half the fee, interest at SBI MCLR + 2% and recent Tribunal rulings.
 summary: How RERA works in Delhi: rules made by the Central Government for the NCT, project fees of ₹5 to ₹25 per sq m of land with caps, agent fees of ₹10,000 or ₹50,000 for five years, extension at half the fee and a 45-day refund rule.
-last_checked: 2026-12-09
+last_checked: 2026-12-16
 facts:
   - Authority | Real Estate Regulatory Authority, NCT of Delhi
   - Portal | <a href="https://rera.delhi.gov.in" target="_blank" rel="noopener nofollow">rera.delhi.gov.in</a>
@@ -19,10 +19,11 @@ sources:
   - G.S.R. 553(E) dated 1 July 2026 amending Rule 32 (Gazette of India) | https://egazette.gov.in/WriteReadData/2026/274055.pdf
   - ThePrint (23 Jan 2026): Appellate Tribunal sets aside penalty on DDA | https://theprint.in/judiciary/when-watchdog-itself-overshoots-deadline-spotlight-on-rera-as-tribunal-overturns-rs-10l-fine-on-dda/2834719
   - Bar & Bench (2 Sep 2026): Delhi High Court on Tribunal vacancies | https://www.barandbench.com/news/expedite-process-to-fill-rera-tribunal-vacancies-delhi-high-court-directs-delhi-government
+  - LiveLaw Business (25 Nov 2026): cooperative societies building flats for members are promoters (Delhi RERA) | https://www.livelawbiz.com/rera/cooperative-housing-societies-building-flats-for-members-are-promoters-under-rera-delhi-rera-559954
 ---
 ## Who registers with Delhi RERA
 
-Every real estate project in the National Capital Territory of Delhi on more than 500 sq m of land, or with more than eight apartments, must be registered with the **Real Estate Regulatory Authority, NCT of Delhi** before it is advertised or sold. This includes projects of public agencies: the Delhi Development Authority's housing schemes are registered like any private project. Real estate agents who deal in registered projects need their own registration. Applications are made on [rera.delhi.gov.in](https://rera.delhi.gov.in).
+Every real estate project in the National Capital Territory of Delhi on more than 500 sq m of land, or with more than eight apartments, must be registered with the **Real Estate Regulatory Authority, NCT of Delhi** before it is advertised or sold. This includes projects of public agencies: the Delhi Development Authority's housing schemes are registered like any private project. Agents dealing in registered projects need their own registration.
 
 Projects in Gurugram, Noida or Ghaziabad fall under Haryana or UP RERA, not Delhi. See our [Haryana](/rera/haryana/) and [Uttar Pradesh](/rera/uttar-pradesh/) guides.
 
@@ -72,6 +73,7 @@ Delhi RERA has issued directions to promoters to file quarterly progress reports
 ## Recent rulings
 
 - **Deemed registration (January 2026):** the Appellate Tribunal set aside a ₹10 lakh penalty Delhi RERA had imposed on DDA. It held that under Section 5 the Authority must grant or reject an application within 30 days; if it does not, registration is deemed granted and the registration number and login must be issued.
+- **Cooperative societies (October 2026):** in *Mrs. Damyant Jit Kaur v. M/s Delhi Heights Multi State CGHS Limited*, Delhi RERA held that a cooperative society building flats for its members can be a promoter under Section 2(zk), whatever law it is registered under. It ordered a refund of about ₹23.85 lakh with interest within 45 days.
 - **Tribunal vacancies (September 2026):** the Delhi High Court directed the Delhi Government to speed up filling vacancies in the Appellate Tribunal. Appeals may take longer while posts are vacant. Read about appeals in our [guide to RERA appeals and pre-deposit](/knowledge/guides/rera-appeals-appellate-tribunal-pre-deposit/).
 
 ## Frequently asked questions
@@ -84,6 +86,9 @@ Delhi RERA has issued directions to promoters to file quarterly progress reports
 
 ### Does a DDA project need RERA registration?
 Yes. Public agencies that develop and sell projects are promoters under the Act and register like any other promoter.
+
+### Is a cooperative group housing society outside RERA?
+Not necessarily. Delhi RERA held in October 2026 that a society which builds flats for its members can be a promoter under the Act, so its members can bring complaints to the Authority. A society whose project crosses the 500 sq m or eight-apartment threshold should check whether it must register.
 
 ### Do you handle Delhi work from Dehradun?
 Yes. Filings are made online, and we take up registrations, quarterly updates, CA certificates and audits for Delhi projects.

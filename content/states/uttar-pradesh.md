@@ -3,7 +3,7 @@ title: UP RERA Guide: Registration, QPR and Compliance in Uttar Pradesh
 seo_title: UP RERA Registration, QPR & Compliance Guide (Noida, Lucknow) | CA Mayank Tayal & Co.
 description: Practical UP RERA guide: consolidated General Regulations, QPR with digitally signed REG-1, REG-2 and REG-3 certificates, late fees, three project bank accounts, agent training and IFMS.
 summary: How RERA works in Uttar Pradesh after the 2026 consolidation of UP RERA's regulations: digitally signed quarterly certificates, late fees, the three-account structure, agent training and IFMS.
-last_checked: 2026-12-01
+last_checked: 2026-12-16
 facts:
   - Authority | Uttar Pradesh Real Estate Regulatory Authority (UP RERA)
   - Portal | <a href="https://up-rera.in" target="_blank" rel="noopener nofollow">up-rera.in</a>
@@ -17,10 +17,13 @@ sources:
   - Outlook Money (20 Aug 2026): UP RERA consolidates 12 amendments | https://www.outlookmoney.com/invest/up-rera-brings-12-amendments-under-one-consolidated-regulatory-framework
   - The Realty Today (7 Sep 2026): digitally signed project certificates from the September 2026 quarter | https://therealtytoday.com/news/news/up-rera-makes-digital-project-certificates-mandatory-from-september-2026-what-does-this-mean-for-developers-and-homebuyers/
   - Outlook Money (15 Oct 2026): UP RERA extends QPR deadline to 21 October | https://www.outlookmoney.com/invest/up-rera-extends-qpr-deadline-to-october-21-what-homebuyers-should-know
+  - Realty N More (19 Oct 2026): UP RERA extends QPR deadline to 31 October | https://realtynmore.com/up-rera-extends-deadline-for-filing-quarterly/
+  - The Lucknow Tribune (30 Oct 2026): file QPRs by 31 October | https://thelucknowtribune.com/up-rera-issues-strict-directive-to-promoters-submit-qpr-by-october-31-failure-to-do-so-may-invite-action/
+  - Outlook Money (26 Aug 2026): UP RERA grants four-month extension to eligible projects | https://www.outlookmoney.com/invest/up-rera-grants-four-month-extension-to-eligible-real-estate-projects
 ---
 ## Overview
 
-UP RERA regulates projects across Uttar Pradesh, including the large markets of Noida, Greater Noida, Ghaziabad and Lucknow. In 2026 it consolidated its **General Regulations, 2019** with all amendments up to the 12th amendment (notified 13 July 2026) and moved quarterly reporting to digitally signed certificates. Promoters who last checked the rules a year ago should check again.
+UP RERA regulates projects across Uttar Pradesh, including the large markets of Noida, Greater Noida, Ghaziabad and Lucknow. In 2026 it consolidated its **General Regulations, 2019** with all amendments up to the 12th amendment (notified 13 July 2026), granted a four-month extension to delayed projects and moved quarterly reporting to digitally signed certificates. See our news reports on the [consolidated regulations](/knowledge/news/2026-08-20-up-rera-consolidated-regulations/) and the [digitally signed certificates](/knowledge/news/2026-09-07-up-rera-digitally-signed-certificates/). Promoters who last checked the rules a year ago should check again.
 
 ## Quarterly progress reports with digital certificates
 
@@ -32,7 +35,11 @@ From the quarter ending **30 September 2026**, three certificates accompany each
 | REG-2 | Project engineer |
 | REG-3 | Project Chartered Accountant |
 
-The professionals submit their certificates on the portal, and the promoter files the QPR after that. For the first quarter under the new system (July–September 2026), UP RERA extended the deadline to **21 October 2026**. Promoters must also disclose their architects, engineers and Chartered Accountants, and their customer relationship manager, on the portal.
+The professionals submit their certificates on the portal, and the promoter files the QPR after that. For the first quarter under the new system (July–September 2026), UP RERA extended the deadline to 21 October 2026 ([our report](/knowledge/news/2026-10-15-up-rera-qpr-deadline-extended/)) and then, on 18 October, to **31 October 2026**. Promoters must also disclose their architects, engineers and Chartered Accountants, and their customer relationship manager, on the portal.
+
+## 2026 change: four-month extension for delayed projects
+
+In August 2026 UP RERA acted on the Housing Ministry's advisory on the West Asia conflict and extended registration validity by four months for projects whose original or revised completion date falls between **28 February 2026 and 31 October 2026**. Projects that already have a completion or occupancy certificate are excluded. As reported, the four months run from the last date of the project's current registration validity. Check that the revised date shows on your project page, and keep QPRs and the annual audit current, as pending compliance can still attract late fees.
 
 ## Late fees under the consolidated regulations
 
@@ -60,6 +67,9 @@ We act as the project Chartered Accountant for REG-3 certificates and annual aud
 
 ### Can the promoter's own staff upload REG-3?
 No. Under the new system the Chartered Accountant digitally signs and submits the certificate on the portal. The promoter files the QPR after the professionals have submitted their certificates.
+
+### Does our UP project get the four-month extension?
+It does if its original or revised completion date falls between 28 February and 31 October 2026 and it does not yet have a completion or occupancy certificate. Check the project's validity date on the portal after the extension. If your project falls outside the window, apply for an extension under Section 6 in the normal way.
 
 ### Our project missed several QPRs. Is it too late?
 File all pending quarters with certificates as soon as possible. Late fees add up per QPR, and a long default invites stronger action.

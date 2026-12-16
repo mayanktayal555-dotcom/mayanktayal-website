@@ -1,9 +1,9 @@
 ---
 title: Uttarakhand RERA Guide: Registration, Fees, Agents and Quarterly Updates
 seo_title: Uttarakhand RERA Registration, Fees & Compliance Guide | CA Mayank Tayal & Co.
-description: Uttarakhand RERA guide from Dehradun: registration fees under the 2017 Rules, agent fees and validity, the 15-day quarterly update, interest rate, refunds and forms A to N.
+description: Uttarakhand RERA guide from Dehradun: registration fees under the 2017 Rules, agent fees and validity, the 15-day quarterly update, interest, refunds, forms A to N and the 2026 bank account disclosure decisions.
 summary: How RERA works in Uttarakhand under the Uttarakhand Real Estate (Regulation and Development) (General) Rules, 2017: fees, agent registration, quarterly updates, interest and the prescribed forms.
-last_checked: 2026-12-01
+last_checked: 2026-12-16
 facts:
   - Authority | Uttarakhand Real Estate Regulatory Authority
   - Portal | <a href="https://rera.uk.gov.in" target="_blank" rel="noopener nofollow">rera.uk.gov.in</a>
@@ -15,6 +15,9 @@ sources:
   - Uttarakhand RERA official portal | https://rera.uk.gov.in
   - Uttarakhand Real Estate (Regulation and Development) (General) Rules, 2017 | https://highcourtofuttarakhand.gov.in/files/uttarakhand_real_estate_(Regulation_and_Development)_(General)_Rules,_2017.pdf
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
+  - Amar Ujala (8 May 2026): RERA decisions on publishing project bank account details | https://www.amarujala.com/dehradun/dehradun-rera-strict-on-builder-bank-details-must-be-published-in-newspapers-before-project-commencement-2026-05-08
+  - Whispering Uttarakhand (4 June 2026): Housing Secretary review on map approvals and the RERA portal | https://whisperinguttarakhand.com/dr-r-rajesh-kumar-ias-secretary-housing-signals-tough-action-against-illegal-construction-map-approval-system-to-be-integrated-with-rera-portals/
+  - Valley of Uttarakhand (11 June 2026): RERA review meeting and registration figures | https://valleyofuttarakhand.com/2026/06/11/realestateregulation/
 ---
 ## Our head office state
 
@@ -38,7 +41,7 @@ Extension of registration costs twice the registration fee (Rule 6(2)), with no 
 ## Real estate agents
 
 - Registration fee: ₹25,000 for an individual, ₹2,50,000 for others (Rule 8(2))
-- Validity of first registration: as per Rule 9(4)
+- Validity of first registration: eight years (Rule 9(4))
 - Renewal: apply at least three months before expiry (Rule 10(1)); fee ₹5,000 for an individual and ₹50,000 for others; renewal valid for five years
 
 ## Quarterly updates and the separate account
@@ -51,6 +54,14 @@ Extension of registration costs twice the registration fee (Rule 6(2)), with no 
 
 Interest payable by the promoter or allottee is **SBI's highest MCLR plus 2%** (Rule 15). Refunds with interest and compensation are payable within **45 days** of falling due (Rule 16).
 
+## 2026 update: bank account disclosure and closer oversight
+
+At its 36th meeting on 7 May 2026, chaired by Naresh C. Mathpal, the authority decided that once a project is registered the promoter must publish the project's bank account details in one national and one state-level newspaper, and print the account numbers on brochures and advertisements. Extensions of the project period and amendments to registration are also to be published in newspapers. The meeting gave in-principle approval to a reserve fund fed from part of buyers' payments, which promoters could not draw on until five years after completion without the authority's permission. The percentage has not yet been fixed.
+
+In June 2026 a review chaired by Housing Secretary Dr R. Rajesh Kumar proposed linking map approvals for projects outside planned areas with the RERA portal. These were proposals, with no start date announced.
+
+What to do now: promoters should budget for the newspaper notices and keep advertisements consistent with the registered account. Buyers should pay only into the account shown on the portal and in the published notice. Check the portal for the formal order before relying on the detail.
+
 ## Prescribed forms
 
 Form A (registration application), B (promoter's affidavit), C (registration certificate), E (extension application), G (agent application), J (agent renewal), L (appeal to the Appellate Tribunal), M (complaint to the Authority) and N (application to the adjudicating officer), among others.
@@ -59,6 +70,9 @@ Form A (registration application), B (promoter's affidavit), C (registration cer
 
 ### Do you take Uttarakhand work outside Dehradun?
 Yes, across all 13 districts, including Haridwar, Roorkee, Rishikesh, Haldwani, Rudrapur and Nainital.
+
+### Which projects must register with Uttarakhand RERA?
+A project must be registered before it is advertised, booked or sold if the land exceeds 500 sq m or the project has more than eight units. Under Section 5 of the Act the authority must grant or reject a project application within 30 days. Selling or advertising an unregistered project can attract penalties, so register first and market afterwards.
 
 ### How is delay interest calculated in Uttarakhand?
 At SBI's highest MCLR plus 2% for each month of delay, under Rule 15. We prepare month-by-month calculations for complaints and settlements.
