@@ -71,3 +71,6 @@ Since 1 January 2025 a late quarterly update costs ₹25,000 per update, and the
 
 ### Is a mixed-use project charged at the commercial rate?
 The Rules set one rate for residential projects and a higher one for commercial and other projects. For a project with both, confirm with us how the authority will apply the rates before you pay.
+
+### How does a real estate agent register with WBRERA?
+Agents apply online on the WBRERA portal, since offline applications are no longer accepted. The fee is ₹25,000 for an individual and ₹2,50,000 for a firm, company or other entity, and registration is valid for five years. An agent must not facilitate the sale of any project in West Bengal that requires registration unless both the project and the agent are registered.

@@ -3,7 +3,7 @@ title: Tripura RERA Guide: Registration Fees, Agent Fees and Compliance
 seo_title: Tripura RERA Registration Fee & Agent Fee Guide (Agartala) | CA Mayank Tayal & Co.
 description: Tripura RERA guide: project fees by category with a ₹20,000 minimum and caps under Rule 3(3) of the 2017 Rules, agent fees of ₹10,000 or ₹50,000, extension fees and the 2025 late-extension penalty, the three-account rule, interest and refunds.
 summary: How RERA works in Tripura: project fees of ₹5 to ₹25 per sq m of land with a ₹20,000 minimum, agent fees of ₹10,000 or ₹50,000 for five years, half or full fee for extensions plus a penalty for late applications since July 2025, and a 45-day refund rule.
-last_checked: 2026-12-11
+last_checked: 2026-12-16
 facts:
   - Authority | Tripura Real Estate Regulatory Authority (T-RERA), Agartala
   - Portal | <a href="https://rera.tripura.gov.in" target="_blank" rel="noopener nofollow">rera.tripura.gov.in</a>
@@ -11,8 +11,9 @@ facts:
   - Group housing fee | ₹5 / ₹10 per sq m of land, min ₹20,000, max ₹5 lakh
   - Agent fee | ₹10,000 individual / ₹50,000 others
   - Interest | SBI highest MCLR + 2% (Rule 15)
-  - Appeals | Appellate Tribunal for Tripura (shown as an interim arrangement in the April 2024 MoHUA tracker)
+  - Appeals | Interim tribunal arrangement quashed by the Tripura High Court in December 2026; new Appellate Tribunal to be constituted
 sources:
+  - LiveLaw (14 Dec 2026): Tripura High Court quashes notification making TERC the RERA Appellate Tribunal | https://www.livelaw.in/high-court/tripura-high-court/tripura-high-court-quashes-notification-empowering-electricity-regulatory-commission-to-act-as-rera-appellate-tribunal-562385
   - Tripura RERA official portal | https://rera.tripura.gov.in
   - Tripura Real Estate (Regulation and Development) (General) Rules, 2017 (official PDF) | https://rera.tripura.gov.in/sites/default/files/2025-08/Tripura%20Real%20Estate%20%28Regulation%20and%20Development%29%28General%29%20Rules%2C%202017_0_compressed_0.pdf
   - Tripura (General) (Amendment) Rules, 2019 – minimum fee of ₹20,000 (Urban Development Department) | https://udd.tripura.gov.in/sites/default/files/2024-05/RERA%20Notification.pdf
@@ -34,7 +35,7 @@ In a notification of 24 June 2025 the Authority reminded promoters that units ma
 - The **Tripura Real Estate (Regulation and Development) (General) Rules, 2017** were notified by the Urban Development Department on 27 October 2017 and published in the Tripura Gazette on 9 November 2017.
 - The **(Amendment) Rules, 2019**, notified on 22 November 2019, added a **minimum fee of ₹20,000** to each project category.
 
-The MoHUA status tracker of April 2024 shows Tripura with notified rules, a regular Authority, an interim Appellate Tribunal and a working portal.
+The MoHUA status tracker of April 2024 shows Tripura with notified rules, a regular Authority, an interim Appellate Tribunal and a working portal. In December 2026 the Tripura High Court quashed the 2018 notification under which the Tripura Electricity Regulatory Commission acted as the Appellate Tribunal, and directed the State to constitute a new tribunal under Section 46 within two months. Until then, appeals may be delayed; see our [news report](/knowledge/news/2026-12-16-tripura-hc-quashes-terc-rera-appellate-tribunal/).
 
 ## Project registration fee (Rule 3(3))
 

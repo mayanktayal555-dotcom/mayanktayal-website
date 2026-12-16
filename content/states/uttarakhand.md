@@ -76,3 +76,6 @@ A project must be registered before it is advertised, booked or sold if the land
 
 ### How is delay interest calculated in Uttarakhand?
 At SBI's highest MCLR plus 2% for each month of delay, under Rule 15. We prepare month-by-month calculations for complaints and settlements.
+
+### How do I file a RERA complaint in Uttarakhand?
+A complaint against a promoter, allottee or agent under Section 31 is made to the Authority in Form M of the 2017 Rules; a claim for compensation goes to the adjudicating officer in Form N. Attach the agreement for sale, payment receipts and correspondence, and set out clearly the relief you want, such as possession, refund or delay interest. Check the portal for the current filing method and fee before you apply.

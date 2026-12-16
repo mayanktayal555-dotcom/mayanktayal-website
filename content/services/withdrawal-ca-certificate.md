@@ -6,7 +6,7 @@ icon: fa-file-signature
 seo_title: RERA Form 3 CA Certificate for Withdrawal | CA Mayank Tayal & Co.
 description: Chartered Accountant's certificate for withdrawing money from the RERA separate project account (commonly Form 3), certified in proportion to completion, in every state.
 summary: The Chartered Accountant's certificate that promoters need before withdrawing money from the separate RERA project account, issued in proportion to the percentage of work completed.
-updated: 2026-12-01
+updated: 2026-12-16
 ---
 ## Why this certificate exists
 
@@ -47,3 +47,6 @@ Every time money is withdrawn from the separate account. Some states also requir
 
 ### Does the 70% rule apply to the whole collection?
 It applies to amounts realised from allottees for that project. GST and some other charges are treated differently in different states, so the calculation should follow your state's rules and authority circulars.
+
+### What is RERA Form 3 and what format does it follow?
+In states that number the withdrawal certificates, Form 3 is the Chartered Accountant's certificate. It shows the estimated and incurred cost of land and construction, the amount collected from allottees and the amount that may be withdrawn from the separate account in proportion to completion. Maharashtra's Form 3 is the best-known version, but there is no single all-India format: each state prescribes its own through its rules or authority circulars. Always use the latest format on your state authority's portal.

@@ -45,3 +45,15 @@ Seeds used so far: rera (2026-12-04), rera registration (2026-12-07), rera compl
 | 2026-12-14 | rera maharashtra complaint / maharera complaint / up rera complaint | 480 / 480 / 210 | 2 / 2 / 0 | Queued: state-specific complaint FAQs for /rera/maharashtra/ and /rera/uttar-pradesh/ |
 
 2026-12-14 (Monday): OpenSEO credits before research 358; one seed (rera complaint) used.
+
+### 2026-12-16 (Wednesday) – own Search Console, last 28 days (16 Nov–13 Dec), 140 queries
+
+| Date checked | Query | Impressions | Avg position | Action |
+|---|---|---|---|---|
+| 2026-12-16 | rera form 3 format | 1 | 61.0 | FAQ "What is RERA Form 3 and what format does it follow?" added to /services/withdrawal-ca-certificate/ |
+| 2026-12-16 | rera complaint filing uttarakhand | 1 | 94.0 | FAQ "How do I file a RERA complaint in Uttarakhand?" added to /rera/uttarakhand/ |
+| 2026-12-16 | wbrera agent registration / wb rera registration / rera registration fees in west bengal | 2 / 2 / 1 | 31–98 | FAQ "How does a real estate agent register with WBRERA?" added to /rera/west-bengal/ (wbrera: 433 impressions, pos 9.7) |
+| 2026-12-16 | gujarat rera agent registration / tg rera agent registration / uttarakhand rera agent registration | 1–2 | 70–80 | Noted: queue India-wide agent registration fee table (all states) – candidate topic guide |
+| 2026-12-16 | rera act west bengal pdf / west bengal rera rules | 2 / 1 | 7–10.5 | Covered by /rera/west-bengal/ (rules and official sources linked) |
+| 2026-12-16 | rera office dehradun / rera office bhopal / rera telangana office address | 1–6 | 8–44 | Noted (navigational); portals linked in state guides |
+| 2026-12-16 | other queries (already logged, Dehradun CA/lawyer searches, non-RERA) | – | – | No new question-type searches; skipped |
