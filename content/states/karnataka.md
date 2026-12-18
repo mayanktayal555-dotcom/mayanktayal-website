@@ -3,7 +3,7 @@ title: Karnataka RERA Guide: K-RERA Registration Fees, Agent Fees and Compliance
 seo_title: Karnataka RERA (K-RERA) Registration Fee & Agent Fee Guide | CA Mayank Tayal & Co.
 description: Karnataka RERA guide: K-RERA project registration fees by category and land area, agent registration and renewal fees, the separate account and quarterly compliance.
 summary: How RERA works in Karnataka: K-RERA project fees by category with caps, agent fees of ₹25,000 or ₹2,00,000, and ongoing compliance for Bengaluru and the rest of the state.
-last_checked: 2026-12-14
+last_checked: 2026-12-18
 facts:
   - Authority | Real Estate Regulatory Authority, Karnataka (K-RERA)
   - Portal | <a href="https://rera.karnataka.gov.in" target="_blank" rel="noopener nofollow">rera.karnataka.gov.in</a>
@@ -62,6 +62,9 @@ On 31 July 2026 the Ministry of Housing and Urban Affairs advised state authorit
 The extension does not change quarterly updates, the annual audit or the rules on the separate account. A project that needs more time beyond the four months still has to apply for an extension in the usual way before its registration expires.
 
 ## Frequently asked questions
+
+### How does a real estate agent register with K-RERA?
+An agent applies online on the K-RERA portal before facilitating any sale in a registered project in Karnataka. The registration fee is ₹25,000 for an individual and ₹2,00,000 for a firm, company or other entity, and the registration runs for five years. Keep the PAN, address proof, photographs and, for a firm or company, its constitution documents ready, and apply for renewal before the five years end.
 
 ### Is the fee calculated on built-up area or land area?
 On the land area of the project, at the rate for its category, subject to the cap.

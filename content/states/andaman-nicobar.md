@@ -3,7 +3,7 @@ title: Andaman and Nicobar RERA Guide: Which Authority and Rules Apply
 seo_title: Andaman & Nicobar Islands RERA Guide: Authority, Rules and Fees | CA Mayank Tayal & Co.
 description: Andaman and Nicobar RERA guide: the UT's 2016 General Rules made by the Centre, the Tamil Nadu RERA link shown by MoHUA, project fees of ₹5 to ₹25 per sq m with caps, agent fees of ₹10,000 or ₹50,000, extension, interest and refunds.
 summary: How RERA works in the Andaman and Nicobar Islands: rules made by the Central Government in 2016, a regulator reached through the Tamil Nadu RERA website according to the MoHUA list, project fees by category with caps and agent fees of ₹10,000 or ₹50,000.
-last_checked: 2026-12-11
+last_checked: 2026-12-18
 facts:
   - Authority | Real Estate Regulatory Authority for the Andaman and Nicobar Islands (MoHUA lists the Tamil Nadu RERA website for this UT)
   - Portal | <a href="https://rera.tn.gov.in" target="_blank" rel="noopener nofollow">rera.tn.gov.in</a> (as linked by MoHUA)
@@ -11,6 +11,8 @@ facts:
   - Group housing fee | ₹5 / ₹10 per sq m of land, max ₹5 lakh
   - Agent fee | ₹10,000 individual / ₹50,000 others (Rule 8(2))
   - Appeals | Appellate Tribunal for the UT (shown as permanent in the MoHUA status tracker)
+  - 2026 amendment | G.S.R. 554(E), July 2026: Rule 33(1) penalty row for Section 68 offences omitted
+  - Grievance nodal officer | Secretary (Urban Development), A&N Administration (order of 3 July 2025)
 sources:
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
   - MoHUA RERA Status Tracker (8 April 2024) | https://mohua.gov.in/upload/uploadfiles/files/RERA-Status-Tracker-08-04-2024.pdf
@@ -21,6 +23,9 @@ sources:
   - A&N (General) Rules, 2016 – Rule 10(1) agent renewal (Indian Kanoon) | https://future.indiankanoon.org/doc/73752527/
   - SCC Online: General Rules notified for five Union Territories | https://www.scconline.com/blog/post/2016/11/08/the-real-estate-regulation-and-development-general-rules-2016-notified/
   - Daman and Diu (General) Rules, 2016 – identical template, renewal fee (Indian Kanoon) | https://future.indiankanoon.org/doc/31586395/
+  - TeamLease RegTech: A&N Islands Real Estate (General) Amendment Rules, 2026 (G.S.R. 554(E)) | https://teamleaseregtech.com/updates/article/57576/andaman-and-nicobar-islands-real-estate-regulation-and-development-gen
+  - Gazette of India: matching Daman and Diu Amendment Rules, 2026 (G.S.R. 557(E), same MoHUA batch) | https://egazette.gov.in/WriteReadData/2026/274059.pdf
+  - A&N Administration order (3 July 2025): Secretary (UD) designated State Nodal Officer for RERA grievances | https://andamannicobar.gov.in/admin-pannel/orderupload/1-307-Order%20No.%201631.pdf
   - Housing.com: Andaman and Nicobar RERA | https://housing.com/news/all-about-andaman-and-nicobar-rera/
 ---
 ## Who registers under RERA in the Andaman and Nicobar Islands
@@ -65,6 +70,14 @@ An extension is applied for within **three months before** the registration expi
 
 See our [agent registration](/services/agent-registration/) service.
 
+## The 2026 amendment
+
+After the Jan Vishwas (Amendment of Provisions) Act, 2026 changed Section 68 of the RERA Act, MoHUA amended the Union Territory rules. The **Andaman and Nicobar Islands Real Estate (Regulation and Development) (General) Amendment Rules, 2026** (G.S.R. 554(E)) took effect in July 2026. They omit the row in the Rule 33(1) table that fixed a sum of **10% of the estimated cost** of the plot, apartment or building for offences punishable with imprisonment under Section 68. The identical Daman and Diu amendment, published in the Gazette on 3 July 2026, shows the same wording.
+
+## Grievances through CPGRAMS
+
+By an order dated **3 July 2025**, the Andaman and Nicobar Administration designated the **Secretary (Urban Development)** as State Nodal Officer for redressal of RERA grievances. The officer handles homebuyer complaints received directly or through MoHUA and the CPGRAMS portal, coordinates with other departments and reports disposal status to MoHUA. This is an administrative channel; a formal complaint for refund, interest or compensation is still filed with the Authority under Section 31.
+
 ## Interest and refunds
 
 The UT rules fix interest at **State Bank of India's highest marginal cost of lending rate plus 2%**, payable at the same rate by promoter or allottee, and require refunds with interest and compensation within **45 days** of becoming due.
@@ -83,6 +96,9 @@ No. The fee is set by Rule 3(3) of the Andaman and Nicobar Islands General Rules
 
 ### Are the rules for the islands the same as Delhi's?
 The fee structure is the same, because both sets of rules were made by the Central Government in 2016 on a common model, but they are separate notifications for separate territories.
+
+### What changed in the island rules in 2026?
+The General Amendment Rules, 2026 (G.S.R. 554(E)) removed the Rule 33(1) entry that set 10% of the estimated cost of the unit for offences punishable with imprisonment under Section 68. Registration and agent fees were not changed.
 
 ### Do you handle Andaman and Nicobar work from Dehradun?
 Yes. Filings are made online or by post, and we take up registrations, quarterly updates, CA certificates and audits for island projects.

@@ -3,7 +3,7 @@ title: UP RERA Guide: Registration, QPR and Compliance in Uttar Pradesh
 seo_title: UP RERA Registration, QPR & Compliance Guide (Noida, Lucknow) | CA Mayank Tayal & Co.
 description: Practical UP RERA guide: consolidated General Regulations, QPR with digitally signed REG-1, REG-2 and REG-3 certificates, late fees, three project bank accounts, agent training and IFMS.
 summary: How RERA works in Uttar Pradesh after the 2026 consolidation of UP RERA's regulations: digitally signed quarterly certificates, late fees, the three-account structure, agent training and IFMS.
-last_checked: 2026-12-16
+last_checked: 2026-12-18
 facts:
   - Authority | Uttar Pradesh Real Estate Regulatory Authority (UP RERA)
   - Portal | <a href="https://up-rera.in" target="_blank" rel="noopener nofollow">up-rera.in</a>
@@ -13,6 +13,7 @@ facts:
   - Annual audit late fee | ₹25,000 per financial year
 sources:
   - UP RERA official portal | https://up-rera.in
+  - Uttar Pradesh Real Estate (Regulation and Development) Rules, 2016 – Rules 33 and 34 (UP RERA website) | https://www.up-rera.in/pdf/rera.pdf
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
   - Outlook Money (20 Aug 2026): UP RERA consolidates 12 amendments | https://www.outlookmoney.com/invest/up-rera-brings-12-amendments-under-one-consolidated-regulatory-framework
   - The Realty Today (7 Sep 2026): digitally signed project certificates from the September 2026 quarter | https://therealtytoday.com/news/news/up-rera-makes-digital-project-certificates-mandatory-from-september-2026-what-does-this-mean-for-developers-and-homebuyers/
@@ -73,3 +74,6 @@ It does if its original or revised completion date falls between 28 February and
 
 ### Our project missed several QPRs. Is it too late?
 File all pending quarters with certificates as soon as possible. Late fees add up per QPR, and a long default invites stronger action.
+
+### How do I file a complaint with UP RERA?
+A complaint against a promoter, allottee or agent under Section 31 of the RERA Act is filed with UP RERA in Form M with a fee of ₹1,000 under Rule 33(1) of the UP Rules, 2016. A claim for compensation goes to the adjudicating officer in Form N, also with a fee of ₹1,000 under Rule 34(1). Attach the allotment letter or agreement for sale, payment receipts and correspondence, and state the relief you want. See our [guide to filing a RERA complaint](/knowledge/guides/how-to-file-rera-complaint-form-fees-status/).

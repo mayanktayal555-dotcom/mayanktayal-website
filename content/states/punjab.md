@@ -3,7 +3,7 @@ title: Punjab RERA Guide: Zone-wise Registration Fees, Agents and Compliance
 seo_title: Punjab RERA Registration Fee & Agent Guide (Mohali, Ludhiana) | CA Mayank Tayal & Co.
 description: Punjab RERA guide: the 2017 Rules and their amendments, zone-wise project fees on total project land area, extension at half the zone rate, agent registration, interest, refunds and recovery of RERA dues in Mohali, Ludhiana, Jalandhar and Amritsar.
 summary: How RERA works in Punjab: project fees charged by zone and project category on the total project land area, extension at half the zone rate, five-year agent registration, SBI MCLR + 2% interest and how RERA dues are recovered as land revenue.
-last_checked: 2026-12-09
+last_checked: 2026-12-18
 facts:
   - Authority | Real Estate Regulatory Authority, Punjab
   - Portal | <a href="https://rera.punjab.gov.in" target="_blank" rel="noopener nofollow">rera.punjab.gov.in</a>
@@ -11,12 +11,15 @@ facts:
   - Project fee | Zone-wise rate per unit of total project land area (Schedule)
   - Extension fee | Half the zone rate; nil for force majeure
   - Interest | SBI highest MCLR + 2% (Rule 16)
+  - Late fee (from 1 Oct 2026) | ₹500/day for a late quarterly return, ₹1,000/day for a late Form-5, up to 30 days (Circular 1 of 2026)
 sources:
   - Punjab RERA official portal | https://rera.punjab.gov.in
   - Punjab RERA – Acts, rules and regulations (list of amendments) | https://rera.punjab.gov.in/RERA-acts-rules-regulations.html
   - Punjab State Real Estate (Regulation and Development) (First Amendment) Rules, 2020 – G.S.R. 79 dated 25 Sep 2020 (official gazette copy) | https://rera.punjab.gov.in/pdf/act-rules/20201016_RERA_Punjab_RegulationsRules.pdf
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
   - The Tribune (19 Jan 2026): Punjab RERA orders recovery from GMADA | https://www.tribuneindia.com/news/chandigarh/punjab-rera-attaches-gmada-assets-orders-recovery-of-rs-25-89-lakh-over-delay-in-plot-possession/
+  - Punjab RERA – Circulars, orders and public notices | https://rera.punjab.gov.in/reraindex/PublicNotice/CircularPublicNoticeInfo
+  - Punjab RERA Circular 1 of 2026 (Memo No. RERA/Pb./Fin./2026/12243, 27 Jul 2026), copy of the signed circular | https://corpseed-main.s3.ap-south-1.amazonaws.com/corpseed/697555.pdf
 ---
 ## Who registers with Punjab RERA
 
@@ -71,6 +74,17 @@ See our [agent registration](/services/agent-registration/) service.
 - The audited annual report (Form 5) is uploaded on the portal. For FY 2024-25 the Authority set 30 September 2025 as the last date to avoid penalty.
 - From 1 July 2025, promoters must give the status of the required NOCs along with revision and extension applications.
 
+### Late fee for quarterly returns and Form-5 (from 1 October 2026)
+
+**Circular 1 of 2026** (Memo No. RERA/Pb./Fin./2026/12243, dated 27 July 2026), issued under Regulation 33 of the Punjab RERA (General) Regulations, 2017, sets a late fee for promoters who miss filing deadlines:
+
+| Filing | Late fee | Limit |
+|---|---|---|
+| Quarterly return | ₹500 per day of delay | Up to 30 days |
+| Audited annual statement of accounts (Form-5) | ₹1,000 per day of delay | Up to 30 days |
+
+No fee is payable if the filing is made on time. If the delay goes beyond 30 days, the promoter still pays the late fee and may also face proceedings under the Act, Rules and Regulations. The circular applies from 1 October 2026.
+
 Our [annual audit](/services/annual-audit/), [withdrawal certificate](/services/withdrawal-ca-certificate/) and [quarterly update](/services/quarterly-updates/) services cover these.
 
 ## Frequently asked questions
@@ -83,6 +97,9 @@ No. The Schedule charges on the total area of the project land.
 
 ### What does a Punjab RERA extension cost?
 Half the registration rate for the zone, on the total project land area, and nothing if the extension is due to force majeure.
+
+### What is the late fee for a delayed quarterly return in Punjab?
+Under Circular 1 of 2026, from 1 October 2026 a late quarterly return costs ₹500 for each day of delay and a late Form-5 costs ₹1,000 a day, each counted for up to 30 days. A longer delay can also lead to proceedings under the Act.
 
 ### Do you handle Punjab work from Dehradun?
 Yes. Filings are online, and we take up registrations, extensions, CA certificates and audits for projects across Punjab.

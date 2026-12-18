@@ -3,7 +3,7 @@ title: Kerala RERA Guide: K-RERA Registration Fees, Agents and Compliance
 seo_title: Kerala RERA (K-RERA) Registration Fee & Agent Guide (Kochi, Thiruvananthapuram) | CA Mayank Tayal & Co.
 description: Kerala RERA guide: the Kerala RERA Rules, 2018, project fees on floor area or plot area under Rule 3, agent registration, extension at half the fee for up to one year, SBI PLR-based interest, 45-day refunds and recent K-RERA notices.
 summary: How RERA works in Kerala: K-RERA charges project fees per sq m of total floor area (or plot area for plotted projects), with different rates for new, ongoing and commercial projects, extensions capped at one year, and online filing of complaints from 2026.
-last_checked: 2026-12-09
+last_checked: 2026-12-18
 facts:
   - Authority | Kerala Real Estate Regulatory Authority (K-RERA)
   - Portal | <a href="https://rera.kerala.gov.in" target="_blank" rel="noopener nofollow">rera.kerala.gov.in</a>
@@ -19,6 +19,7 @@ sources:
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
   - TeamLease RegTech: K-RERA online e-filing of complaints (31 Jul 2026) | https://teamleaseregtech.com/updates/article/58792/k-rera-introduced-online-e-filing-of-complaints-through-its-web-portal
   - TeamLease RegTech: K-RERA temporary suspension of online agent applications (1 Aug 2026) | https://teamleaseregtech.com/updates/article/58791/k-rera-notified-regarding-the-temporary-suspension-of-online-real-esta
+  - K-RERA order No. KRERA/1114/2026-TA2 (26 Oct 2026) – agent document and compliance requirements (copy) | https://uncomplycate.com/wp-content/uploads/2026/10/Kerala_Revision-of-Agent-Registration-Requirements.pdf
 ---
 ## Who registers with K-RERA
 
@@ -55,6 +56,8 @@ Projects that are likely to overrun by more than a year need planning well befor
 - Registration fee for an individual: **₹25,000**. The fee for a firm, company or other entity is set by the rules; check the current figure on the portal.
 - Registration is valid for **five years**, and renewal is applied for in Form J at least three months before expiry.
 - From 1 August 2026 K-RERA has been reported to have **temporarily suspended online applications** for new agent registrations and extensions while its system is changed to follow central directions. Check the portal for resumption before planning an application.
+- **Order of 26 October 2026 (KRERA/1114/2026-TA2):** an agent application, new or renewal, is complete only when all of these are uploaded: Form G, proof of the enterprise's registration, bye-laws or MoA/AoA as applicable, photographs, an authenticated PAN copy, income tax returns for the three preceding years (or a declaration of exemption), authenticated business address proof, a notarised affidavit-cum-undertaking on ₹200 stamp paper, and a police clearance certificate.
+- Every registered agent must now file an **annual compliance statement** for each financial year ending 31 March by 31 May, on the portal. Agents already registered had 30 days from the order to file the affidavit, the police clearance certificate and this statement.
 
 See our [agent registration](/services/agent-registration/) service.
 
@@ -68,6 +71,7 @@ See our [agent registration](/services/agent-registration/) service.
 - **Masking of Aadhaar and PAN (January 2026):** promoters, agents and allottees must upload documents with Aadhaar and PAN numbers masked.
 - **Online complaints (July 2026):** complaints in Form M and Form N can now be filed and paid for online, with physical copies still required after the defect check.
 - **Agent applications (August 2026):** online agent registration and extension applications were temporarily suspended, as noted above.
+- **Agent documents (October 2026):** in October 2026 the Authority listed the documents every agent application needs and added a police clearance certificate and an annual compliance statement due by 31 May, as noted above.
 
 ## The separate account and CA certificates
 
@@ -80,6 +84,9 @@ Only for plotted projects. Buildings are charged on total floor area as per the 
 
 ### How long can a Kerala registration be extended?
 Up to one year in total, at half the registration fee, unless the Authority waives it for force majeure.
+
+### Do registered agents in Kerala have to file anything every year?
+Yes. Under K-RERA's order of 26 October 2026, each registered agent files an annual compliance statement on the portal by 31 May for the financial year ended 31 March.
 
 ### Does K-RERA cover Lakshadweep?
 The Ministry of Housing and Urban Affairs lists the K-RERA portal as the RERA link for Lakshadweep.

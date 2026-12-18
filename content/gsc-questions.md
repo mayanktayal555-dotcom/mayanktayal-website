@@ -41,8 +41,8 @@ Seeds used so far: rera (2026-12-04), rera registration (2026-12-07), rera compl
 | 2026-12-07 | rera case status | 1,600 | 21 | Queued (lower priority): guide "How to track a RERA complaint and case status" |
 | 2026-12-14 | rera complaint status / up rera complaint status | 880 / 1,000 | 2 / 0 | FAQ "How do I check the status of my RERA complaint?" added to /services/complaints-appeals/; merged into queued guide below |
 | 2026-12-14 | rera complaint format / rera complaint sample / rera complaint draft | 720 / 390 / 210 | 0 / 0 / 24 | FAQ "Is there a standard format for a RERA complaint?" added to /services/complaints-appeals/ |
-| 2026-12-14 | rera complaint online / how to complaint in rera against builder / rera complaint fees / rera complaint for delay in possession | 390 / 140 / 30 / 20 | 0 / – / – / – | Queued (STRONG, Friday topic guide): "How to file a RERA complaint: form, fees, documents and tracking status" (absorbs the queued "rera case status" guide) |
-| 2026-12-14 | rera maharashtra complaint / maharera complaint / up rera complaint | 480 / 480 / 210 | 2 / 2 / 0 | Queued: state-specific complaint FAQs for /rera/maharashtra/ and /rera/uttar-pradesh/ |
+| 2026-12-14 | rera complaint online / how to complaint in rera against builder / rera complaint fees / rera complaint for delay in possession | 390 / 140 / 30 / 20 | 0 / – / – / – | Done 2026-12-18: guide published /knowledge/guides/how-to-file-rera-complaint-form-fees-status/ (was queued as STRONG Friday topic guide): "How to file a RERA complaint: form, fees, documents and tracking status" (absorbs the queued "rera case status" guide) |
+| 2026-12-14 | rera maharashtra complaint / maharera complaint / up rera complaint | 480 / 480 / 210 | 2 / 2 / 0 | UP done 2026-12-18 (FAQ "How do I file a complaint with UP RERA?" on /rera/uttar-pradesh/); Maharashtra still queued (complaint fee not yet verified) |
 
 2026-12-14 (Monday): OpenSEO credits before research 358; one seed (rera complaint) used.
 
@@ -57,3 +57,17 @@ Seeds used so far: rera (2026-12-04), rera registration (2026-12-07), rera compl
 | 2026-12-16 | rera act west bengal pdf / west bengal rera rules | 2 / 1 | 7–10.5 | Covered by /rera/west-bengal/ (rules and official sources linked) |
 | 2026-12-16 | rera office dehradun / rera office bhopal / rera telangana office address | 1–6 | 8–44 | Noted (navigational); portals linked in state guides |
 | 2026-12-16 | other queries (already logged, Dehradun CA/lawyer searches, non-RERA) | – | – | No new question-type searches; skipped |
+
+### 2026-12-18 (Friday) – own Search Console, last 28 days (18 Nov–15 Dec), 149 queries
+
+| Date checked | Query | Impressions | Avg position | Action |
+|---|---|---|---|---|
+| 2026-12-18 | rera agent registration karnataka | 1 | 5.0 | FAQ "How does a real estate agent register with K-RERA?" added to /rera/karnataka/ |
+| 2026-12-18 | (queued) up rera complaint / rera complaint status | – | – | FAQ "How do I file a complaint with UP RERA?" added to /rera/uttar-pradesh/ |
+| 2026-12-18 | rera applicability in gujarat | 1 | 9.0 | Covered by existing /rera/gujarat/ text and FAQ (Section 3 limits) |
+| 2026-12-18 | kerala real estate regulatory authority act / k rera / rera trivandrum | 1–2 | 19–33 | Covered by /rera/kerala/ (refreshed today) |
+| 2026-12-18 | mp rera / rera mp (68 and 43 impressions, pos 7–9.5) | 111 | 7.4–9.5 | Navigational; /rera/madhya-pradesh/ refreshed today |
+| 2026-12-18 | escrow | 3 | 6.7 | Too vague; covered by guide rera-separate-account-70-percent-rule |
+| 2026-12-18 | other queries (already logged, local CA/lawyer searches, non-RERA) | – | – | Skipped |
+
+2026-12-18 (Friday): no India-wide research (Monday only). OpenSEO credits remaining: 296.

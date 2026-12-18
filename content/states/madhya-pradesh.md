@@ -3,7 +3,7 @@ title: Madhya Pradesh RERA Guide: Registration Fees, Agent Fees and Compliance
 seo_title: MP RERA Registration Fee & Agent Fee Guide (Bhopal, Indore) | CA Mayank Tayal & Co.
 description: Madhya Pradesh RERA guide: project fees of ₹10 and ₹20 per sq m on carpet area or FAR-based plot area, higher rates for ongoing projects, agent fees of ₹10,000 or ₹50,000, and compliance for Bhopal, Indore, Gwalior and Jabalpur.
 summary: How RERA works in Madhya Pradesh: project fees worked out on carpet area (or plot area × FAR) rather than gross land area, separate rates for new and ongoing projects, agent fees of ₹10,000 or ₹50,000, and the CA certificates every registered project needs.
-last_checked: 2026-12-09
+last_checked: 2026-12-18
 facts:
   - Authority | Real Estate Regulatory Authority, Madhya Pradesh (Bhu-Sampada Viniyamak Pradhikaran)
   - Portal | <a href="https://www.rera.mp.gov.in" target="_blank" rel="noopener nofollow">rera.mp.gov.in</a>
@@ -19,6 +19,8 @@ sources:
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
   - S&R Associates RERA roundup, Issue 3 of 2026 (MP RERA v. Shri Ji Builders) | https://www.snrlaw.in/wp-content/uploads/2026/09/SR-Periodic-Roundup-RERA-Issue-3-of-2026.pdf
   - LiveLaw (6 Feb 2026): MP High Court on Technical Member in the Appellate Tribunal | https://www.livelawbiz.com/amp/rera/technical-member-mandatory-madhya-pradesh-high-court-sets-aside-reat-order-522773
+  - LiveLaw (23 Jun 2026): MP High Court in Writ Appeal No. 2857 of 2024 (Shri Ji Builders and Developers) | https://www.livelawbiz.com/rera/rera-cannot-demand-25-year-old-cooperative-society-records-for-project-registration-mp-high-court-538672
+  - PIB (7 Dec 2026): MP RERA Chairman discusses presence-less property registration with DoLR | https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346692&reg=1&lang=1
 ---
 ## Who registers with MP RERA
 
@@ -62,7 +64,12 @@ The interest rate on delayed possession and refunds, the time limit for paying a
 ## Recent court rulings
 
 - **Technical Member required (6 February 2026):** in *MP RERA v. Briddhi Real Estate Pvt Ltd*, the Madhya Pradesh High Court set aside an order of the MP Real Estate Appellate Tribunal passed without a Technical Member, holding that Section 45 of the Act requires one, and sent the appeal back.
-- **Registration role (2026):** in *MP RERA v. Shri Ji Builders and Developers*, a Division Bench described the Authority's role at registration as regulatory and facilitative rather than adjudicatory, and directed registration of the project once title papers were verified.
+- **Registration role (2026):** in *M.P. Real Estate Regulatory Authority, Bhopal v. Shri Ji Builders and Developers* (Writ Appeal No. 2857 of 2024, reported in June 2026), a Division Bench dismissed the Authority's appeal. It held that the Authority cannot rule on old title disputes when deciding a registration application, and that registered sale deeds were enough even though 1999-era cooperative society records were missing. A missing income tax return was treated as a defect the promoter could cure.
+
+## Recent developments
+
+- **Presence-less registration of first sales (7 December 2026):** according to a Press Information Bureau release, the MP RERA Chairman met the Department of Land Resources to discuss whether Maharashtra's model of registering the first sale of RERA-registered units without the parties attending the sub-registrar's office could be adopted in Madhya Pradesh. No decision has been announced, and nothing has changed yet for promoters or buyers.
+- **Fees:** we found no notification changing the project or agent registration fees in 2026. The rates above are those in the Authority's current instructions.
 
 ## Frequently asked questions
 
