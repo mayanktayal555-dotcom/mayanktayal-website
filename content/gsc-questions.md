@@ -71,3 +71,17 @@ Seeds used so far: rera (2026-12-04), rera registration (2026-12-07), rera compl
 | 2026-12-18 | other queries (already logged, local CA/lawyer searches, non-RERA) | – | – | Skipped |
 
 2026-12-18 (Friday): no India-wide research (Monday only). OpenSEO credits remaining: 296.
+
+### 2026-12-24 (Thursday, run by hand; Mon 21 and Wed 23 runs did not take place) – own Search Console, last 28 days (24 Nov–21 Dec), 185 queries
+
+| Date checked | Query | Impressions | Avg position | Action |
+|---|---|---|---|---|
+| 2026-12-24 | (news-led) UP RERA approvals tied to homebuyer dues | – | – | FAQ "Can a promoter with unpaid homebuyer dues get a new UP RERA registration?" added to /rera/uttar-pradesh/ |
+| 2026-12-24 | kerala real estate regulatory authority / kerala real estate regulatory authority act | 1–2 | – | FAQ "Does an older Kerala project with an occupancy certificate need RERA registration?" added to /rera/kerala/ (Kerala HC ruling) |
+| 2026-12-24 | rera registration fees for individuals / individual rera registration fees / real estate license cost (and variants) | 1–2 | 5.5–7 | Already answered (agent fee FAQ on /services/agent-registration/) |
+| 2026-12-24 | difference between hira and rera / is rera applicable all over india | 1 / 1 | 45 / 7 | Already answered 2026-12-07 |
+| 2026-12-24 | rera registration tamil nadu / tamil nadu rera / rera registration in up | 1 | 4–37 | Navigational; covered by state guides |
+| 2026-12-24 | अहमदाबाद में अपना घर बना रही हूँ, पहला कदम क्या लूँ? | 1 | 9 | Skipped (self-build house, not a RERA topic) |
+| 2026-12-24 | other queries (local CA/lawyer searches, non-RERA) | – | – | Skipped |
+
+2026-12-24 (Thursday): no India-wide research (Monday only; the Monday 21 Dec run did not take place, so no seed was used this week). Queue for 25 Dec Friday guide unchanged: strongest queued topic is "What is RERA? The Act explained simply".

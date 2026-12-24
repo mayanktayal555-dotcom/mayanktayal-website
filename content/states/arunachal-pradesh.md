@@ -3,7 +3,7 @@ title: Arunachal Pradesh RERA Guide: Authority Status, Rules and Registration
 seo_title: Arunachal Pradesh RERA Guide: Interim Authority and Rules | CA Mayank Tayal & Co.
 description: Arunachal Pradesh RERA guide: rules notified, an interim Real Estate Regulatory Authority, no appellate tribunal or web portal yet according to MoHUA, what that means for promoters and agents in Itanagar and how to register a project.
 summary: How RERA works in Arunachal Pradesh: the state has notified rules and an interim Authority, but as of December 2026 MoHUA still shows no RERA website, and the Appellate Tribunal has been listed as under process, so applications have to be made directly to the interim Authority rather than online.
-last_checked: 2026-12-11
+last_checked: 2026-12-24
 facts:
   - Authority | Interim Real Estate Regulatory Authority, Arunachal Pradesh (designated by the State under Section 20)
   - Portal | None of its own (see below)
@@ -19,6 +19,7 @@ sources:
   - Supreme Court order, Pioneer Urban Land and Infrastructure Ltd v Union of India (11 August 2023) | https://livelaw.in/pdf_upload/44474201934546021order11-aug-2023-486927.pdf
   - Telangana Today (17 August 2023): Supreme Court notices to states yet to establish RERA | https://telanganatoday.com/supreme-court-sends-notices-to-states-yet-to-establish-rera
   - Housing.com: Arunachal Pradesh RERA | https://housing.com/news/arunachal-pradesh-rera
+  - DD News (31 July 2026): MoHUA advises State RERAs to grant a four-month extension | https://ddnews.gov.in/en/govt-advises-state-reras-to-grant-4-month-extension-for-real-estate-projects-hit-by-west-asia-crisis/
 ---
 ## Does RERA apply in Arunachal Pradesh?
 
@@ -50,7 +51,9 @@ The fee for registering a project is set by the state's rules. Most states, and 
 
 ## Extension of registration
 
-A promoter who cannot finish within the declared period can seek an extension of registration under the Act, on an application and fee set by the state's rules. See our [registration extension](/services/registration-extension/) service.
+A promoter who cannot finish within the declared period can seek an extension of registration under the Act, on an application and fee set by the state's rules.
+
+On 31 July 2026 the Ministry of Housing and Urban Affairs advised all State RERAs to give registered projects hit by the West Asia disruption four extra months where the completion date falls on or after 28 February 2026, preferably through one common order rather than individual applications. Several state authorities have issued such orders. We have not found a published order of the Arunachal Pradesh interim Authority adopting the advisory, so a promoter here should ask the Authority in writing before relying on it. See our [registration extension](/services/registration-extension/) service.
 
 ## Real estate agents
 
@@ -71,6 +74,9 @@ No. The registration duty comes from Section 3 of the Act and applies once the s
 
 ### Does Assam RERA handle Arunachal Pradesh projects?
 We have not found any order assigning Arunachal Pradesh projects to Assam or another state's authority. The state has its own interim Authority.
+
+### Does the 2026 four-month RERA extension apply in Arunachal Pradesh?
+The Ministry's July 2026 advisory went to all State RERAs, but it is a recommendation, and each authority has to issue its own order. We have not found such an order from the Arunachal Pradesh interim Authority, so confirm the position with it before treating a project's deadline as extended.
 
 ### What fees apply?
 They are set by the Arunachal Pradesh rules. We confirm them with the interim Authority before filing, as the official text is not published online.

@@ -3,7 +3,7 @@ title: Kerala RERA Guide: K-RERA Registration Fees, Agents and Compliance
 seo_title: Kerala RERA (K-RERA) Registration Fee & Agent Guide (Kochi, Thiruvananthapuram) | CA Mayank Tayal & Co.
 description: Kerala RERA guide: the Kerala RERA Rules, 2018, project fees on floor area or plot area under Rule 3, agent registration, extension at half the fee for up to one year, SBI PLR-based interest, 45-day refunds and recent K-RERA notices.
 summary: How RERA works in Kerala: K-RERA charges project fees per sq m of total floor area (or plot area for plotted projects), with different rates for new, ongoing and commercial projects, extensions capped at one year, and online filing of complaints from 2026.
-last_checked: 2026-12-18
+last_checked: 2026-12-24
 facts:
   - Authority | Kerala Real Estate Regulatory Authority (K-RERA)
   - Portal | <a href="https://rera.kerala.gov.in" target="_blank" rel="noopener nofollow">rera.kerala.gov.in</a>
@@ -20,6 +20,7 @@ sources:
   - TeamLease RegTech: K-RERA online e-filing of complaints (31 Jul 2026) | https://teamleaseregtech.com/updates/article/58792/k-rera-introduced-online-e-filing-of-complaints-through-its-web-portal
   - TeamLease RegTech: K-RERA temporary suspension of online agent applications (1 Aug 2026) | https://teamleaseregtech.com/updates/article/58791/k-rera-notified-regarding-the-temporary-suspension-of-online-real-esta
   - K-RERA order No. KRERA/1114/2026-TA2 (26 Oct 2026) – agent document and compliance requirements (copy) | https://uncomplycate.com/wp-content/uploads/2026/10/Kerala_Revision-of-Agent-Registration-Requirements.pdf
+  - Kerala High Court, M.S.A. No. 1 of 2024, Olive Cressida Apartment Owner's Association v. Olive Builders (judgment PDF via LiveLaw) | https://www.livelawbiz.com/pdf_upload/2026/12/17/2094000000120247-718038.pdf
 ---
 ## Who registers with K-RERA
 
@@ -90,6 +91,9 @@ Yes. Under K-RERA's order of 26 October 2026, each registered agent files an ann
 
 ### Does K-RERA cover Lakshadweep?
 The Ministry of Housing and Urban Affairs lists the K-RERA portal as the RERA link for Lakshadweep.
+
+### Does an older Kerala project with an occupancy certificate need RERA registration?
+Not if the occupancy certificate was issued before 1 May 2017. In December 2026 the Kerala High Court held, in Olive Cressida Apartment Owner's Association v. Olive Builders & Ors., that an occupancy certificate under Rule 22(3) of the Kerala Municipality Building Rules, 1999 is a completion certificate under Section 2(q) of the Act, so such a project was not an ongoing project. Buyers can still pursue promised amenities through their contractual remedies. See our [news report on the ruling](/knowledge/news/2026-12-24-kerala-hc-occupancy-certificate-completion-certificate/).
 
 ### Do you handle Kerala work from Dehradun?
 Yes. Filings are online, and we take up registrations, extensions, CA certificates and audits for projects in Kerala.

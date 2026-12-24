@@ -3,7 +3,7 @@ title: UP RERA Guide: Registration, QPR and Compliance in Uttar Pradesh
 seo_title: UP RERA Registration, QPR & Compliance Guide (Noida, Lucknow) | CA Mayank Tayal & Co.
 description: Practical UP RERA guide: consolidated General Regulations, QPR with digitally signed REG-1, REG-2 and REG-3 certificates, late fees, three project bank accounts, agent training and IFMS.
 summary: How RERA works in Uttar Pradesh after the 2026 consolidation of UP RERA's regulations: digitally signed quarterly certificates, late fees, the three-account structure, agent training and IFMS.
-last_checked: 2026-12-18
+last_checked: 2026-12-24
 facts:
   - Authority | Uttar Pradesh Real Estate Regulatory Authority (UP RERA)
   - Portal | <a href="https://up-rera.in" target="_blank" rel="noopener nofollow">up-rera.in</a>
@@ -21,6 +21,7 @@ sources:
   - Realty N More (19 Oct 2026): UP RERA extends QPR deadline to 31 October | https://realtynmore.com/up-rera-extends-deadline-for-filing-quarterly/
   - The Lucknow Tribune (30 Oct 2026): file QPRs by 31 October | https://thelucknowtribune.com/up-rera-issues-strict-directive-to-promoters-submit-qpr-by-october-31-failure-to-do-so-may-invite-action/
   - Outlook Money (26 Aug 2026): UP RERA grants four-month extension to eligible projects | https://www.outlookmoney.com/invest/up-rera-grants-four-month-extension-to-eligible-real-estate-projects
+  - LiveLaw (21 Dec 2026): UP RERA direction linking approvals to clearance of homebuyer dues | https://www.livelawbiz.com/rera/group-companies-must-clear-homebuyer-dues-of-other-companies-before-securing-new-project-registrations-up-rera-563510
 ---
 ## Overview
 
@@ -74,6 +75,9 @@ It does if its original or revised completion date falls between 28 February and
 
 ### Our project missed several QPRs. Is it too late?
 File all pending quarters with certificates as soon as possible. Late fees add up per QPR, and a long default invites stronger action.
+
+### Can a promoter with unpaid homebuyer dues get a new UP RERA registration?
+No, not since UP RERA's direction of 18 December 2026. A fresh registration, an extension or a plan edit is granted only after the promoter has cleared its liabilities to allottees under RERA orders, for example by paying recovery certificates, depositing the full principal, interest and compensation plus at least 30% of any penalty with the Appellate Tribunal in an appeal, or settling with the buyer. For extensions, payment of at least 90% may be accepted, and a parent company must clear the dues of all group companies. See our [news report on the direction](/knowledge/news/2026-12-24-up-rera-homebuyer-dues-before-new-registration/).
 
 ### How do I file a complaint with UP RERA?
 A complaint against a promoter, allottee or agent under Section 31 of the RERA Act is filed with UP RERA in Form M with a fee of ₹1,000 under Rule 33(1) of the UP Rules, 2016. A claim for compensation goes to the adjudicating officer in Form N, also with a fee of ₹1,000 under Rule 34(1). Attach the allotment letter or agreement for sale, payment receipts and correspondence, and state the relief you want. See our [guide to filing a RERA complaint](/knowledge/guides/how-to-file-rera-complaint-form-fees-status/).

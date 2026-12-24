@@ -3,7 +3,7 @@ title: Assam RERA Guide: Registration, Agent Fees and Compliance
 seo_title: Assam RERA Registration & Agent Fee Guide (Guwahati) | CA Mayank Tayal & Co.
 description: Assam RERA guide: the Assam Real Estate (Regulation and Development) Rules, 2017, the Authority's 2021 Regulations, how project registration works in Guwahati, agent fees recorded by the Authority, extensions, appeals and CA certificates.
 summary: How RERA works in Assam: a permanent Authority in Guwahati since 2020, project fees under Rule 3(3) of the 2017 Rules, agent registrations at ₹10,000 for individuals and ₹50,000 for firms for five years, and an online portal with a physical file still required.
-last_checked: 2026-12-11
+last_checked: 2026-12-24
 facts:
   - Authority | Real Estate Regulatory Authority, Assam (Khanapara, Guwahati)
   - Portal | <a href="https://rera.assam.gov.in" target="_blank" rel="noopener nofollow">rera.assam.gov.in</a>
@@ -12,6 +12,7 @@ facts:
   - Group housing fee | Set by Rule 3(3) of the 2017 Rules
   - Agent fee | ₹10,000 individual / ₹50,000 others (as recorded by the Authority)
   - Appeals | Assam Real Estate Appellate Tribunal
+  - Outside planning areas | Voluntary registration on affidavit (notification of 22 May 2026)
 sources:
   - RERA Assam official portal | https://rera.assam.gov.in
   - RERA Assam Annual Report 2023-24 (official PDF) | https://rera.assam.gov.in/images/annual_report_23-24.pdf
@@ -20,12 +21,24 @@ sources:
   - Assam Real Estate Appellate Tribunal Regulations, 2021 (DoHUA, official PDF) | https://dohua.assam.gov.in/sites/default/files/swf_utility_folder/departments/udd_medhassu_in_oid_3/menu/document/asam_real_estate_regulations_-2021.pdf
   - MoHUA RERA status tracker (8 April 2024) | https://mohua.gov.in/upload/uploadfiles/files/RERA-Status-Tracker-08-04-2024.pdf
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
+  - TeamLease RegTech: Assam RERA notification on projects outside planning areas (22 May 2026) | https://teamleaseregtech.com/updates/article/57251/arera-issued-a-notification-regarding-the-registration-of-projects-outside-planning-areas/
+  - LiveLaw: Assam RERA order on landowner as promoter (31 March 2026) | https://www.livelawbiz.com/amp/rera/landowner-who-completed-stalled-project-is-promoter-liable-to-homebuyers-assam-rera-529331
 ---
 ## Who registers with Assam RERA
 
 A real estate project in Assam on more than 500 sq m of land, or with more than eight apartments, must be registered with the **Real Estate Regulatory Authority, Assam** before it is advertised, booked or sold. Most projects are in Guwahati, with others in Dibrugarh, Jorhat, Silchar, Tezpur and Nagaon. Real estate agents who deal in registered projects need their own registration. The Authority sits at Jawahar Nagar, Khanapara, Guwahati, and its portal is [rera.assam.gov.in](https://rera.assam.gov.in).
 
-Assam ran with an interim authority (the senior-most Secretary of the Urban Development Department) from 9 May 2017 until February 2020. The regular Authority was established on 30 January 2020, and the web portal went live on 3 February 2022. In August 2025 the Authority also passed a resolution on how projects outside planning areas are to be treated for registration, so check that position for any project outside a notified planning area.
+Assam ran with an interim authority (the senior-most Secretary of the Urban Development Department) from 9 May 2017 until February 2020. The regular Authority was established on 30 January 2020, and the web portal went live on 3 February 2022.
+
+## Projects outside planning areas
+
+Following a resolution of August 2025, the Authority issued a notification on **22 May 2026** (No. RERA/Assam/Esstt/2024/150/70) on projects that fall outside notified planning areas. As summarised in published reports of the notification:
+
+- a promoter of such a project may apply for registration voluntarily, with an affidavit undertaking to comply with the Act, the Rules and the Authority's directions;
+- where an allottee complains, the Authority will issue registration notices for projects on 1 bigha or more of land or with 20 or more apartments; and
+- the Authority will take up the wider question with the State Government and the Department of Housing & Urban Affairs, so that town planning directions can follow.
+
+If your project is outside a planning area, check this position before advertising, and keep the affidavit route in mind if buyers or lenders expect a RERA number.
 
 ## The rules and regulations
 
@@ -68,6 +81,9 @@ The Authority's annual report records ₹10,000 for individuals and ₹50,000 fo
 
 ### Where do I appeal against an Assam RERA order?
 To the Assam Real Estate Appellate Tribunal, with an appeal fee of ₹1,000 under its 2021 Regulations.
+
+### Can a landowner be liable as a promoter in Assam?
+Yes, in some cases. In an order of 31 March 2026 in *Dinesh Chandra Deka & Anr. v. M/s Vivek Developers & Anr.*, Assam RERA treated a landowner who took over and completed a stalled project as a promoter, jointly liable with the original developer to the buyers, and directed handover of the flat with interest under Section 18. Landowners in joint development arrangements should plan their RERA obligations accordingly.
 
 ### Do you handle Assam work from Dehradun?
 Yes. Most of the work is online, and we coordinate the physical file with the promoter's local team for registrations, extensions, CA certificates and audits across Assam.
