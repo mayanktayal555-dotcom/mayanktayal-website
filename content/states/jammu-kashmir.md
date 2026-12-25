@@ -3,7 +3,7 @@ title: Jammu & Kashmir RERA Guide: Registration Fees, Agent Fees and Compliance
 seo_title: J&K RERA Guide: Registration Fee, Agent Fee & Compliance (Jammu, Srinagar) | CA Mayank Tayal & Co.
 description: Jammu and Kashmir RERA guide: the J&K Real Estate (Regulation and Development) Rules, 2020, the authority set up in December 2024, project fees by category as reported, agent registration, extension, quarterly updates and appeals to the J&K Special Tribunal.
 summary: How RERA works in Jammu and Kashmir: the UT Government notified its rules in July 2020 and set up the J&K Real Estate Regulatory Authority on 16 December 2024. Project fees are charged per sq m of land with caps, and appeals go to the J&K Special Tribunal acting as Appellate Tribunal.
-last_checked: 2026-12-11
+last_checked: 2026-12-25
 facts:
   - Authority | Jammu and Kashmir Real Estate Regulatory Authority (JKRERA)
   - Portal | <a href="https://rera.jk.gov.in" target="_blank" rel="noopener nofollow">rera.jk.gov.in</a>
@@ -21,10 +21,15 @@ sources:
   - TaxGuru (22 Aug 2020): RERA Rules notified by J&K – fee summary | https://taxguru.in/corporate-law/rera-rules-notified-jammu-kashmir-govt.html
   - Ministry of Housing & Urban Affairs: RERA status tracker (8 April 2024) | https://mohua.gov.in/upload/uploadfiles/files/RERA-Status-Tracker-08-04-2024.pdf
   - Roshan Kashmir (28 Jan 2022): Principal Secretary HUDD empowered pending constitution of RERA | https://roshankashmir.net/2022/01/28/delay-in-constitution-of-rera-govt-empowers-administrative-secretary-hudd-to-exercise-powers-of-body/
+  - The Kashmir Images (30 Apr 2026): JKRERA inspects residential projects in Jammu | https://thekashmirimages.com/2026/04/30/jkrera-inspects-residential-projects-in-jammu-pushes-for-strict-compliance/
+  - Kashmir.com (4 Jul 2026): JKRERA inspects illegal colonies, advises public against unregistered projects | https://kashmirdotcom.in/2026/07/04/jkrera-inspects-illegal-colonies-advises-public-against-unregistered-real-estate-projects/
+  - Kashmir Life (June 2025): J&K RERA ₹10 lakh penalty for unregistered project | https://kashmirlife.net/jammu-kashmir-rera-slaps-rs-10-lakh-penalty-on-developers-for-unregistered-project-392855/
 ---
 ## Who registers with J&K RERA
 
 A real estate project in the Union Territory of Jammu and Kashmir on more than 500 sq m of land, or with more than eight apartments, must be registered with the **Jammu and Kashmir Real Estate Regulatory Authority (JKRERA)** before it is advertised, booked or sold. Most activity is around Jammu, Srinagar and Katra. Public agencies that develop and sell housing are promoters too: in February 2024 the Housing and Urban Development Department issued an office memorandum on registering new and ongoing projects with JKRERA. Real estate agents need their own registration. The portal is [rera.jk.gov.in](https://rera.jk.gov.in).
+
+JKRERA has been inspecting sites in both divisions during 2026: apartment projects in Jammu in April, and colonies in Srinagar and Budgam in July. As reported, it has warned the public against unregistered projects and said that anyone promoting or facilitating sales, including social media influencers, must register as an agent. In June 2025 it was reported to have imposed a ₹10 lakh penalty under Section 3(1) for an unregistered project at Sang Talab, Raipur Domana.
 
 Projects in Ladakh are not covered by JKRERA. Ladakh became a separate Union Territory in 2019 and has its own rules; see our [Ladakh guide](/rera/ladakh/).
 
@@ -86,6 +91,9 @@ Yes. Agencies that develop and sell projects are promoters under the Act, and th
 
 ### Does a project in Leh or Kargil register with J&K RERA?
 No. Leh and Kargil are in the Union Territory of Ladakh, which has its own rules.
+
+### Can a social media influencer promote a project in Jammu or Srinagar?
+Only a project registered with JKRERA, and JKRERA has said that anyone promoting or facilitating sales must register as an agent first. Advertising an unregistered project breaches Section 3 of the Act, and Section 59 allows a penalty of up to 10% of the estimated project cost.
 
 ### Do you handle J&K work from Dehradun?
 Yes. Filings are made online, and we take up registrations, quarterly updates, CA certificates and audits for projects in Jammu and Kashmir.

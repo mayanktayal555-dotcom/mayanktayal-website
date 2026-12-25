@@ -3,7 +3,7 @@ title: Gujarat RERA Guide: GujRERA Registration Fees, Agent Fees and Compliance
 seo_title: Gujarat RERA (GujRERA) Registration Fee & Agent Fee Guide (Ahmedabad, Surat) | CA Mayank Tayal & Co.
 description: Gujarat RERA guide: GujRERA under the 2017 General Rules, project fees on carpet area after the 2019 amendment, agent fees of ₹10,000 or ₹50,000, extension at half the fee, refunds and the promoter track record.
 summary: How RERA works in Gujarat: GujRERA project fees charged on carpet area with minimums and caps, agent fees of ₹10,000 or ₹50,000 for five years, extension at half the registration fee, and the new promoter track record on the portal.
-last_checked: 2026-12-11
+last_checked: 2026-12-25
 facts:
   - Authority | Gujarat Real Estate Regulatory Authority (GujRERA)
   - Portal | <a href="https://gujrera.gujarat.gov.in" target="_blank" rel="noopener nofollow">gujrera.gujarat.gov.in</a>
@@ -17,6 +17,9 @@ sources:
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
   - Gujarat Real Estate (Regulation and Development) (General) Rules, 2017 – Notification No. GH/V/82 of 2017 (UD&UHD) | https://udd.gujarat.gov.in/pdf/RERA/RULES/GH-V-82-2017-MIS-102017-328145-L.pdf
   - Gujarat RERA (General) (Amendment) Rules, 2019 – Notification No. GH/V/116 of 2019 dated 31 Aug 2019, substituting Rule 3(3) (GujRERA portal copy, archived) | http://web.archive.org/web/20191020113655/https://gujrera.gujarat.gov.in/resources/staticpage/attachments/Change_in_Project_Registration_Free_Registration_Extension_Alteration.pdf
+  - LiveLaw (3 Dec 2025): Gujarat RERA orders builders to install project information boards | https://www.livelaw.in/amp/consumer-cases/gujarat-rera-orders-builders-to-install-comprehensive-project-information-boards-at-construction-sites-312066
+  - TeamLease RegTech: GujRERA (General) Amendment Regulations (Amdt-9) | https://teamleaseregtech.com/updates/article/49777/gujarat-real-estate-regulatory-authority-general-amendment-regulations
+  - DeshGujarat (10 Apr 2026): GujRERA penalties for designated-account breaches | https://deshgujarat.com/?p=278600
 ---
 ## Who registers with GujRERA
 
@@ -56,7 +59,9 @@ An extension is applied for in Form E. The fee is **half of the registration fee
 
 ## Quarterly progress reports and the separate account
 
-- Progress on every registered project is reported to GujRERA every quarter in the format prescribed by its regulations, covering bookings, construction progress and finances.
+- Progress on every registered project is reported to GujRERA every quarter in the format prescribed by its regulations, covering bookings, construction progress and finances. Under the GujRERA (General) Amendment Regulations (Amdt-9), in force from 1 December 2025, each QPR in Form 8 must also list approvals still pending after the commencement certificate.
+- Under Order No. GujRERA/112 of 28 November 2025, promoters must put up an information board at the site showing the registration number, the QR code, plans, specifications and the designated collection account, and upload geo-tagged photos of the board to the portal.
+- GujRERA treats breaches of the 70% account rule seriously: in April 2026 it was reported to have imposed about ₹3.5 crore in penalties across eight suo motu cases, the largest being ₹2 crore on a Surat promoter.
 - 70% of the amounts collected from allottees go into a separate account in a scheduled bank. Withdrawals are certified by an engineer, an architect and a Chartered Accountant in practice, and the accounts are audited by a CA within six months of the end of each financial year.
 
 ## Promoter track record
@@ -80,6 +85,9 @@ Half of the registration fee, which the Authority can waive for force majeure.
 
 ### Do I need RERA registration to build my own house in Ahmedabad or elsewhere in Gujarat?
 No. RERA registration applies to a real estate project developed for sale: under Section 3 of the RERA Act, a project on more than 500 sq m of land or with more than eight apartments must be registered before units are advertised or sold. A house you build on your own plot for your own use is not sold to buyers, so GujRERA registration is not needed. You still need building permission from the local development authority or municipal corporation. If you later build several units for sale, check the Section 3 limits again.
+
+### What must a project site board show in Gujarat?
+Under Order No. GujRERA/112 (28 November 2025), the board at the site must show the RERA registration number and QR code, the plans and specifications and the designated collection account, among other details. Geo-tagged photos of the board have to be uploaded to the GujRERA portal.
 
 ### Do you handle Gujarat work from Dehradun?
 Yes. We handle registrations, quarterly progress reports, CA certificates and annual audits for projects across India, including Gujarat, with filings made online on the GujRERA portal.

@@ -3,9 +3,10 @@ title: Goa RERA Guide: Registration Fees, Agent Fees and Compliance
 seo_title: Goa RERA Registration Fee & Agent Fee Guide (Panaji) | CA Mayank Tayal & Co.
 description: Goa RERA guide: a single project fee of ₹10 per sq m of land with a ₹50,000 minimum and ₹10 lakh cap, agent fees of ₹10,000 or ₹1 lakh, renewal 60 days before expiry, extension fees, interest at SBI MCLR + 2% and a 30-day refund rule.
 summary: How RERA works in Goa: one flat project fee of ₹10 per sq m of land (minimum ₹50,000, maximum ₹10 lakh) for every type of project, agent fees of ₹10,000 or ₹1 lakh for five years, and a 30-day refund rule that is stricter than most states.
-last_checked: 2026-12-11
+last_checked: 2026-12-25
 facts:
   - Authority | Goa Real Estate Regulatory Authority (Panaji)
+  - Chairperson | Shri Dharmendra Sharma, IAS (Retd.)
   - Portal | <a href="https://rera.goa.gov.in" target="_blank" rel="noopener nofollow">rera.goa.gov.in</a>
   - Rules | Goa Real Estate (Regulation and Development) (Registration of Real Estate Projects, Registration of Real Estate Agents, Rates of Interest and Disclosures on Website) Rules, 2017
   - Group housing fee | ₹10 per sq m of land (same for all types), min ₹50,000, max ₹10 lakh
@@ -20,6 +21,10 @@ sources:
   - Goa RERA: Appellate Tribunal page | https://rera.goa.gov.in/GoaReraAppellateTribunal
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
   - Ministry of Housing & Urban Affairs: RERA status tracker (8 April 2024) | https://mohua.gov.in/upload/uploadfiles/files/RERA-Status-Tracker-08-04-2024.pdf
+  - Goa RERA: About us (Authority members) | https://rera.goa.gov.in/aboutUs
+  - LiveLaw (Sept 2026): Bombay High Court leaves challenge to Goa RERA enforcement rule open, dismisses Sunstar Homes pleas | https://www.livelawbiz.com/rera/bombay-high-court-leaves-challenge-to-goa-rera-enforcement-rule-open-dismisses-sunstar-homes-pleas-549971
+  - Bombay High Court at Goa judgment, Sunstar Homes (PDF, as published by LiveLaw) | https://www.livelawbiz.com/pdf_upload/2026/09/14/ms-sunstar-homes-699973.pdf
+  - LiveLaw (July 2026): Goa RERA – penalty cannot be waived even if promoter and allottees settle | https://www.livelawbiz.com/rera/penalty-once-imposed-under-rera-act-cannot-be-waived-even-if-promoter-and-allottees-settle-dispute-543575
 ---
 ## Who registers with Goa RERA
 
@@ -68,7 +73,19 @@ Seventy per cent of the amounts realised from allottees goes into a separate acc
 
 Goa RERA's portal shows that the **Maharashtra Real Estate Appellate Tribunal** performs the functions of the Goa Real Estate Appellate Tribunal, so appeals against the Authority's orders are heard there. See our [complaints and appeals](/services/complaints-appeals/) service.
 
+## How Goa RERA orders are enforced
+
+An order is only useful if it can be collected. In Goa, orders for **possession** are executed through the Civil Court, while **interest, penalty and compensation** are recovered as arrears of land revenue through the Mamlatdar under the Goa Land Revenue Code, 1971. On 8 September 2026 the Bombay High Court at Goa (Justices Valmiki Menezes and Amit S. Jamsandekar) dismissed petitions by **M/s. Sunstar Homes** against this route, holding that recovery before the Mamlatdar was well within the revenue authorities' powers; its challenge to Rule 4 of the Goa recovery rules was left open as academic.
+
+Earlier, on 22 July 2026, Goa RERA held in **Filomena Fernandes & Anr. v. M/s Alfredo M. Cotta and Associates & Ors.** that a ₹1 lakh penalty under Section 61 still had to be paid even though the promoter and buyers had settled their dispute, because only the appellate authority can reduce or set aside a penalty. The Tiswadi Mamlatdar was directed to recover it.
+
 ## Frequently asked questions
+
+### If a buyer settles with the builder, does a Goa RERA penalty go away?
+No. In July 2026 Goa RERA held that a penalty imposed under the Act survives a private settlement between the promoter and the allottees. Only the appellate authority can reduce or set it aside, and the Authority sent the penalty to the Mamlatdar for recovery.
+
+### How is a Goa RERA refund or interest order recovered?
+Money due under an order is recovered as arrears of land revenue through the Mamlatdar, and possession orders go through the Civil Court. The Bombay High Court at Goa upheld this route in September 2026 in the Sunstar Homes case.
 
 ### What is the Goa RERA fee for a group housing project on 3,000 sq m?
 ₹10 × 3,000 = ₹30,000, but the minimum is ₹50,000, so ₹50,000 is payable.

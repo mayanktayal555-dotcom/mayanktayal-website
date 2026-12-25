@@ -3,7 +3,7 @@ title: Himachal Pradesh RERA Guide: Registration Fees, Agent Fees and Compliance
 seo_title: Himachal Pradesh RERA Registration Fee & Agent Fee Guide (Shimla) | CA Mayank Tayal & Co.
 description: Himachal Pradesh RERA guide: the 2017 Rules and their 2021 and 2025 amendments, the higher rural and urban project fees reported from January 2026, agent fees, renewal, extension at half the fee, interest at SBI MCLR + 2% and refunds.
 summary: How RERA works in Himachal Pradesh: project fees were raised by the Amendment Rules, 2025 with separate rural and urban rates, agents register for five years, extensions cost half the registration fee and interest is SBI MCLR plus 2%.
-last_checked: 2026-12-11
+last_checked: 2026-12-25
 facts:
   - Authority | Real Estate Regulatory Authority, Himachal Pradesh (Shimla)
   - Portal | <a href="https://hprera.nic.in" target="_blank" rel="noopener nofollow">hprera.nic.in</a>
@@ -21,6 +21,9 @@ sources:
   - The Newz Radar (7 Jan 2026): RERA registration fees raised | https://thenewzradar.com/?p=34205
   - The Tribune (2 Dec 2025): Bill to amend the RERA Act in Himachal | https://www.tribuneindia.com/news/himachal/bill-proposes-to-amend-rera-act-redefine-selection-panel-eligibility
   - MoHUA RERA Status Tracker (8 April 2024) | https://mohua.gov.in/upload/uploadfiles/files/RERA-Status-Tracker-08-04-2024.pdf
+  - ThePrint / PTI (16 Feb 2026): Himachal Assembly passes two Bills unchanged | https://theprint.in/india/himachal-assembly-passes-two-bills-unchanged-disregards-governors-objections/2856485
+  - Lokmat Times / ANI (19 Apr 2026): HP RERA imposes ₹70 lakh penalty on Chester Hills projects | https://www.lokmattimes.com/national/himachal-rera-imposes-rs70-lakh-penalty-on-chester-hills-projects-in-solan-for-financial-and-legal-violations/amp/
+  - The Tribune (1 Dec 2026): HP RERA seeks Solan MC records on Chester Hills | https://www.tribuneindia.com/news/himachal/himachal-rera-knocks-again-solan-mc-stays-mum-on-chester-hills-row
 ---
 ## Who registers with HP RERA
 
@@ -33,7 +36,7 @@ The MoHUA status tracker of April 2024 shows Himachal Pradesh with notified rule
 - The **Himachal Pradesh Real Estate (Regulation and Development) Rules, 2017** were notified on 28 September 2017 (No. TCP-A(3)-1/2016-loose).
 - The **Amendment Rules, 2021** (No. HSG-A(3)-6/2020, dated 4 December 2021) revised registration fees, compounding amounts and the Authority's procedures.
 - The **Amendment Rules, 2025** (No. HSG-A(3)-6/2020), effective 6 January 2026, substituted Rule 3(3)(a): the registration fee is paid by demand draft or online, and new rates apply.
-- In December 2025 a Bill was introduced in the Vidhan Sabha to change how the Chairperson and Members are selected. It does not touch fees.
+- The Real Estate (Regulation and Development) Himachal Pradesh Amendment Bill, 2025 changes how the Chairperson and Members are selected, replacing the Chief Justice on the selection committee with a panel chaired by the Chief Secretary. The Governor returned the Bill, and the Assembly passed it again unchanged on 16 February 2026. It does not touch fees.
 
 ## Project registration fee (Rule 3(3))
 
@@ -72,7 +75,14 @@ These are the amounts in the Rules as first notified. The 2021 amendment revised
 
 Registered promoters keep 70% of buyers' money in a separate account, withdraw it against certificates from the engineer, the architect and a practising **Chartered Accountant**, update the project page every quarter and have the accounts audited every year. Our [quarterly update](/services/quarterly-updates/), [withdrawal certificate](/services/withdrawal-ca-certificate/) and [annual audit](/services/annual-audit/) services cover these. For disputes, see our [complaints and appeals](/services/complaints-appeals/) service.
 
+## Enforcement in 2026
+
+HP RERA has shown it will act without waiting for a complaint. In April 2026 it was reported to have imposed an interim penalty of ₹70 lakh (₹35 lakh for each project) on **M/s Chester Hills** for its Chester Hills-2 and Chester Hills-4 projects in Solan, citing lapses in the project bank accounts, plan revisions without the consent of two-thirds of allottees and missing display boards, and to have frozen updates to the projects' records. The Tribune reported on 1 December 2026 that the Authority had again sought records from the Solan Municipal Corporation in the matter. For promoters the lesson is simple: keep one designated account per project, take written allottee consent before revising plans, and keep the site board up.
+
 ## Frequently asked questions
+
+### Can HP RERA act against a project without a buyer's complaint?
+Yes. The Act lets the Authority take up matters on its own (suo motu). In 2026 HP RERA did this in the Chester Hills projects in Solan, imposing a ₹70 lakh interim penalty for bank-account, plan-change and display-board lapses.
 
 ### Did HP RERA fees go up in 2026?
 Yes. The Amendment Rules, 2025, in force from 6 January 2026, were reported to raise rates to ₹30 to ₹60 per sq m in rural areas and ₹40 to ₹80 per sq m in urban areas, depending on the type of project.
