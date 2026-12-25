@@ -31,7 +31,7 @@ Seeds used so far: rera (2026-12-04), rera registration (2026-12-07), rera compl
 |---|---|---|---|---|
 | 2026-12-04 | rera approved means / what is rera approved | 3,600 / 1,900 | 0 | Done 2026-12-11: guide published /knowledge/guides/what-rera-approved-means-how-to-check-rera-number/ (short FAQ added to home page 2026-12-10) |
 | 2026-12-04 | rera number check | 4,400 | 48 | Done 2026-12-11 with the guide above |
-| 2026-12-04 | what is rera / what is rera act / rera full form | 3,600 / 3,600 / 40,500 | 13–24 | Queued: guide "What is RERA? The Act explained simply" |
+| 2026-12-04 | what is rera / what is rera act / rera full form | 3,600 / 3,600 / 40,500 | 13–24 | Done 2026-12-25: guide published /knowledge/guides/what-is-rera-act-full-form-explained/ |
 | 2026-12-04 | rera complaint | 1,600 | 0 | Done 2026-12-10: FAQ "How do I file a RERA complaint?" added to /services/complaints-appeals/ and the home page |
 | 2026-12-04 | rera appellate tribunal | 2,400 | 5 | Covered by guide rera-appeals-appellate-tribunal-pre-deposit |
 | 2026-12-07 | what is rera registration / is rera registration compulsory / documents required for rera registration | 390 / 70 / 90 | 0 / 48 / 27 | Queued: guide "What is RERA registration, when is it compulsory and what documents are needed" (check overlap with /services/project-registration/) |
@@ -85,3 +85,17 @@ Seeds used so far: rera (2026-12-04), rera registration (2026-12-07), rera compl
 | 2026-12-24 | other queries (local CA/lawyer searches, non-RERA) | – | – | Skipped |
 
 2026-12-24 (Thursday): no India-wide research (Monday only; the Monday 21 Dec run did not take place, so no seed was used this week). Queue for 25 Dec Friday guide unchanged: strongest queued topic is "What is RERA? The Act explained simply".
+
+### 2026-12-25 (Friday) – own Search Console, last 28 days (25 Nov–22 Dec), 190 queries
+
+| Date checked | Query | Impressions | Avg position | Action |
+|---|---|---|---|---|
+| 2026-12-25 | qpr in rera | 1 | 1.0 | FAQ "What is a QPR in RERA?" added to /services/quarterly-updates/ |
+| 2026-12-25 | hrera full form | 1 | 48.0 | FAQ "What is the full form of HRERA?" added to /rera/haryana/ |
+| 2026-12-25 | rera renewal fee | 1 | 1.0 | Noted: agent renewal fees vary by state (in state guides); candidate for India-wide agent fee table guide |
+| 2026-12-25 | rera certificate haryana / maha rera certificate / rera completion certificate | 6 / 1 / 1 | 28–58 | Noted; queue topic "RERA registration certificate vs completion certificate" (lower priority) |
+| 2026-12-25 | rera full form (via queue) | – | – | Friday topic guide published: what-is-rera-act-full-form-explained |
+| 2026-12-25 | rera fees / rera approval cost / rera registration fees for individuals (and variants) | 1–8 | 2–15 | Already answered (state fee tables, calculator, agent fee FAQ) |
+| 2026-12-25 | other queries (navigational state searches, local CA/lawyer searches, non-RERA) | – | – | Skipped |
+
+2026-12-25 (Friday): no India-wide research (Monday only). OpenSEO credits remaining: 285. Next queued Friday topics: India-wide RERA agent registration fee table; "What is RERA registration, when is it compulsory and what documents are needed".

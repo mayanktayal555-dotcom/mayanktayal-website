@@ -6,7 +6,7 @@ icon: fa-calendar-check
 seo_title: RERA Quarterly Update (QPR) Filing for Promoters | CA Mayank Tayal & Co.
 description: Quarterly RERA project updates for promoters in every state: bookings, construction progress, approvals and fund details filed on time with supporting certificates.
 summary: Quarterly updates of bookings, construction status, approvals and finances on the state RERA portal, with the professional certificates many states require.
-updated: 2026-12-01
+updated: 2026-12-25
 ---
 ## What the quarterly update is
 
@@ -33,6 +33,9 @@ Missed or late updates are one of the most common reasons for RERA notices and p
 | Finances | Amount collected, amount deposited in the separate account, amount withdrawn and used |
 
 ## Frequently asked questions
+
+### What is a QPR in RERA?
+QPR stands for Quarterly Progress Report. It is the form in which a promoter carries out the quarterly update required by Section 11(1) of the RERA Act, reporting units booked, approvals received and pending, construction status and, in most states, money collected, deposited in the separate account and withdrawn. The format, deadline and certificates differ by state: Haryana uses QPR-1, due within 15 days after the quarter ends, while Gujarat uses Form 8. A QPR is due for every registered project every quarter, even if nothing was sold.
 
 ### What happens if a QPR is filed late?
 Consequences depend on the state: late fees, penalties under Section 60 or 61, show cause notices, or a public "non-compliant" flag on the portal. Repeated defaults can lead to stricter action against the project.

@@ -3,7 +3,7 @@ title: Haryana RERA Guide: Gurugram and Panchkula Authorities, QPR and Complianc
 seo_title: Haryana RERA (Gurugram & Panchkula) Registration & QPR Guide | CA Mayank Tayal & Co.
 description: Practical Haryana RERA guide: the Gurugram and Panchkula authorities, quarterly progress report QPR-1 within 15 days, architect, engineer and CA certificates, and appeals.
 summary: How RERA works in Haryana: two authorities (Gurugram and Panchkula), the QPR-1 format with physical and financial progress, the 15-day deadline and the CA certificate on withdrawals.
-last_checked: 2026-12-14
+last_checked: 2026-12-25
 facts:
   - Authorities | HRERA Gurugram and HRERA Panchkula
   - Portal | <a href="https://haryanarera.gov.in" target="_blank" rel="noopener nofollow">haryanarera.gov.in</a>
@@ -56,6 +56,9 @@ A project that will miss its revised date still needs an individual extension un
 We prepare QPR-1 financial sections and CA certificates and reconcile the separate account. We also handle annual audits, extensions and agent registrations for projects under both the Gurugram and Panchkula authorities.
 
 ## Frequently asked questions
+
+### What is the full form of HRERA?
+HRERA stands for Haryana Real Estate Regulatory Authority. Haryana has two such authorities on one portal, HRERA Gurugram and HRERA Panchkula, each with its own jurisdiction and orders. Check which one covers your project before filing a registration, update or complaint, because appeals from both go to the Haryana Real Estate Appellate Tribunal in Chandigarh.
 
 ### Our project is in Faridabad. Which authority do we file with?
 Projects outside the Gurugram jurisdiction fall under HRERA Panchkula. Check your project's allocation on the portal, because the two authorities issue separate orders.
