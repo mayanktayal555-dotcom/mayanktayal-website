@@ -1,9 +1,9 @@
 ---
 title: Uttarakhand RERA Guide: Registration, Fees, Agents and Quarterly Updates
 seo_title: Uttarakhand RERA Registration, Fees & Compliance Guide | CA Mayank Tayal & Co.
-description: Uttarakhand RERA guide from Dehradun: registration fees under the 2017 Rules, agent fees and validity, the 15-day quarterly update, interest, refunds, forms A to N and the 2026 bank account disclosure decisions.
+description: Uttarakhand RERA (UK RERA) guide from Dehradun: step-by-step project and agent registration, documents, registration fees under the 2017 Rules, agent fees and validity, the 15-day quarterly update, interest, refunds, forms A to N and the 2026 bank account disclosure decisions.
 summary: How RERA works in Uttarakhand under the Uttarakhand Real Estate (Regulation and Development) (General) Rules, 2017: fees, agent registration, quarterly updates, interest and the prescribed forms.
-last_checked: 2026-12-16
+last_checked: 2026-12-28
 facts:
   - Authority | Uttarakhand Real Estate Regulatory Authority
   - Portal | <a href="https://rera.uk.gov.in" target="_blank" rel="noopener nofollow">rera.uk.gov.in</a>
@@ -26,6 +26,27 @@ Our head office is in Uttarakhand, at 6 Cross Road, Dehradun. We work with promo
 ## The rules
 
 RERA in Uttarakhand runs under the **Uttarakhand Real Estate (Regulation and Development) (General) Rules, 2017** (Notification No. 481, dated 28 April 2017). Fees below are as notified in those rules. Always confirm the current figures on the portal, because rules can be amended.
+
+## Project registration with UK RERA: step by step
+
+Uttarakhand RERA (often searched as "UK RERA") registers projects through its portal, [rera.uk.gov.in](https://rera.uk.gov.in). A project needs registration before it is advertised, booked or sold if the land exceeds 500 sq m or it has more than eight units (Section 3 of the Act).
+
+1. **Check eligibility and phases.** Decide whether the project, or each phase, crosses the Section 3 limits, and whether it is new or ongoing (no completion certificate yet).
+2. **Open the separate bank account.** 70% of buyers' money must go into a project account in a scheduled bank, and its details are disclosed in the application. Under the Authority's May 2026 decision (see below), the account details are also published in newspapers after registration.
+3. **Collect the documents** that Section 4 of the Act asks for: the promoter's PAN and entity documents, details of projects launched in the past five years, the sanctioned building or layout plan and approvals, title documents and any development agreement with the landowner, the encumbrance position, the proposed allotment letter, agreement for sale and conveyance deed, the carpet area and number of units, details of the engineers, architects and contractors, and the promoter's declaration in **Form B** that the land is free and the project will be completed on time.
+4. **Apply online in Form A** and pay the Rule 3(3) fee shown in the table below.
+5. **Answer queries.** The Authority must grant or reject the application within **30 days** (Section 5). On approval it issues the registration certificate in **Form C** with a registration number, which must appear on every advertisement and brochure.
+
+## Agent registration with UK RERA: step by step
+
+Every real estate agent, broker or channel partner who sells in a registered Uttarakhand project needs their own registration (Section 9).
+
+1. **Prepare documents:** PAN and Aadhaar of the individual (or of each partner or director), proof of the business address, registration papers of the firm, LLP or company, income tax returns where the portal asks for them, and photographs.
+2. **Apply online in Form G** and pay ₹25,000 (individual) or ₹2,50,000 (firm or company) under Rule 8(2).
+3. **Track the application** in your portal login. The Authority must decide within the period set by the Rules; once approved, you receive a registration number to quote in every deal.
+4. **Renew in Form J** at least three months before expiry (Rule 10(1)).
+
+Agents in Dehradun, Haridwar or Haldwani should also note the Section 10 duties: deal only in registered projects, keep books of account and records, and give buyers the documents they are entitled to.
 
 ## Project registration fees (Rule 3(3))
 
@@ -67,6 +88,9 @@ What to do now: promoters should budget for the newspaper notices and keep adver
 Form A (registration application), B (promoter's affidavit), C (registration certificate), E (extension application), G (agent application), J (agent renewal), L (appeal to the Appellate Tribunal), M (complaint to the Authority) and N (application to the adjudicating officer), among others.
 
 ## Frequently asked questions
+
+### How long does UK RERA project registration take?
+Section 5 of the Act gives the Authority 30 days from a complete application to grant or reject registration. Delays usually come from incomplete documents or queries, so a full set of approvals, title papers and the Form B affidavit at the start saves time.
 
 ### Do you take Uttarakhand work outside Dehradun?
 Yes, across all 13 districts, including Haridwar, Roorkee, Rishikesh, Haldwani, Rudrapur and Nainital.

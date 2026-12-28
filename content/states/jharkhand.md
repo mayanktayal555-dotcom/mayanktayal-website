@@ -3,7 +3,7 @@ title: Jharkhand RERA Guide: Registration Fees, Agent Fees and Compliance
 seo_title: Jharkhand RERA Registration Fee & Agent Fee Guide (Ranchi) | CA Mayank Tayal & Co.
 description: Jharkhand RERA guide: project fees by category with caps under Rule 3 of the 2017 Rules, agent fees of ₹25,000 or ₹2,50,000, renewal, extension at twice the fee, the 50% late fee under the JHARERA General Regulations, interest and refunds.
 summary: How RERA works in Jharkhand: project fees of ₹5 to ₹25 per sq m of land with caps, agent fees of ₹25,000 or ₹2,50,000, an extension fee of twice the registration fee and a 45-day refund rule.
-last_checked: 2026-12-11
+last_checked: 2026-12-28
 facts:
   - Authority | Real Estate Regulatory Authority, Jharkhand (JHARERA), Ranchi
   - Portal | <a href="https://jharera.jharkhand.gov.in" target="_blank" rel="noopener nofollow">jharera.jharkhand.gov.in</a>
@@ -19,6 +19,7 @@ sources:
   - Jharkhand Real Estate (Regulation and Development) Rules, 2017 – full text (CaseMine) | https://www.casemine.com/act/in/5f5f11159fca195c05ccdef3
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
   - MoHUA RERA Status Tracker (8 April 2024) | https://mohua.gov.in/upload/uploadfiles/files/RERA-Status-Tracker-08-04-2024.pdf
+  - JHARERA: Documents for Quarterly Update (certificate formats) | https://jharera.jharkhand.gov.in/Home/Quaterly_Update_Document
 ---
 ## Who registers with Jharkhand RERA
 
@@ -81,6 +82,9 @@ Rule 7 sets the extension fee at twice the Rule 3 registration fee, against half
 
 ### How much does Jharkhand RERA agent registration cost?
 ₹25,000 for an individual and ₹2,50,000 for a firm or company under Rule 10(2). Renewal costs ₹5,000 or ₹50,000.
+
+### Which documents does JHARERA want with a quarterly update?
+The Authority publishes the formats on its "Documents for Quarterly Update" page. For each quarter it gives formats for an architect's certificate, a structural engineer's certificate, a Chartered Accountant's certificate with Annexure A (Form 3), and an affidavit. Separate architect and CA certificate formats are used for the annual filing. Using the Authority's own formats avoids queries and helps you avoid notices for missed updates.
 
 ### Do you handle Jharkhand work from Dehradun?
 Yes. Filings are online, and we take up registrations, extensions, CA certificates and audits for projects across Jharkhand.

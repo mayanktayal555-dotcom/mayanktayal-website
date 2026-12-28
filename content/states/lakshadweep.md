@@ -3,7 +3,7 @@ title: Lakshadweep RERA Guide: Which Authority and Rules Apply
 seo_title: Lakshadweep RERA Guide: Authority, Rules and Fees | CA Mayank Tayal & Co.
 description: Lakshadweep RERA guide: the UT's 2016 General Rules made by the Centre and amended in July 2026, the Kerala RERA link shown by MoHUA, project fees of ₹5 to ₹25 per sq m with caps, agent fees of ₹10,000 or ₹50,000, interest and refunds.
 summary: How RERA works in Lakshadweep: rules made by the Central Government in 2016, a regulator reached through the Kerala RERA website according to the MoHUA list, project fees by category with caps, agent fees of ₹10,000 or ₹50,000 for five years and a 45-day refund rule.
-last_checked: 2026-12-11
+last_checked: 2026-12-28
 facts:
   - Authority | Real Estate Regulatory Authority for Lakshadweep (MoHUA lists the Kerala RERA website for this UT)
   - Portal | <a href="https://rera.kerala.gov.in" target="_blank" rel="noopener nofollow">rera.kerala.gov.in</a> (as linked by MoHUA)
@@ -18,6 +18,7 @@ sources:
   - MoHUA RERA Status Tracker (8 April 2024) | https://mohua.gov.in/upload/uploadfiles/files/RERA-Status-Tracker-08-04-2024.pdf
   - Lakshadweep (General) Rules, 2016 – Rule 3(3) in English (Indian Kanoon) | https://future.indiankanoon.org/doc/26357557/
   - Lakshadweep (General) Rules, 2016 – notification G.S.R. 1024(E) (TaxHeal) | https://www.taxheal.com/lakshadweep-real-estate-rules-2016.html
+  - Lakshadweep (General) Rules, 2016 – Rule 14 in English (Indian Kanoon) | https://future.indiankanoon.org/doc/39330367/
   - TeamLease RegTech: Lakshadweep (General) Amendment Rules, 2026 (G.S.R. 558(E)) | https://teamleaseregtech.com/updates/article/57523/lakshadweep-real-estate-regulation-and-development-general-amendment-r/
 ---
 ## Who registers under RERA in Lakshadweep
@@ -84,6 +85,9 @@ No. The fee is set by Rule 3(3) of the Lakshadweep General Rules, 2016, even tho
 
 ### What changed in July 2026?
 G.S.R. 558(E) amended the rules to remove the 10% compounding provision for Section 68 offences. Registration fees and timelines are unchanged.
+
+### When must a Lakshadweep promoter post quarterly updates?
+Rule 14(1)(d) of the 2016 Rules requires the update on the project's web page within fifteen days after each quarter ends. It lists the apartments or plots and garages booked, construction status of each building and the common areas with photographs, and the status of approvals applied for and received. With the filing route running through the Kerala RERA website, confirm the login with the office before the first quarter closes.
 
 ### Do you handle Lakshadweep work from Dehradun?
 Yes. Filings are made online or by post, and we take up registrations, CA certificates and audits for Lakshadweep projects.

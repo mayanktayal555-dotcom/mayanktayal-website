@@ -1,9 +1,9 @@
 ---
 title: Madhya Pradesh RERA Guide: Registration Fees, Agent Fees and Compliance
-seo_title: MP RERA Registration Fee & Agent Fee Guide (Bhopal, Indore) | CA Mayank Tayal & Co.
-description: Madhya Pradesh RERA guide: project fees of ₹10 and ₹20 per sq m on carpet area or FAR-based plot area, higher rates for ongoing projects, agent fees of ₹10,000 or ₹50,000, and compliance for Bhopal, Indore, Gwalior and Jabalpur.
+seo_title: MP RERA Registration Help: Project & Agent Fees, Documents, QPR | CA Mayank Tayal & Co.
+description: MP RERA explained in plain English – how to register a project or agent with Madhya Pradesh RERA, the fees (₹10/₹20 per sq m; agents ₹10,000 or ₹50,000), documents, quarterly updates and CA certificates, with a link to the official portal.
 summary: How RERA works in Madhya Pradesh: project fees worked out on carpet area (or plot area × FAR) rather than gross land area, separate rates for new and ongoing projects, agent fees of ₹10,000 or ₹50,000, and the CA certificates every registered project needs.
-last_checked: 2026-12-18
+last_checked: 2026-12-28
 facts:
   - Authority | Real Estate Regulatory Authority, Madhya Pradesh (Bhu-Sampada Viniyamak Pradhikaran)
   - Portal | <a href="https://www.rera.mp.gov.in" target="_blank" rel="noopener nofollow">rera.mp.gov.in</a>
@@ -22,6 +22,16 @@ sources:
   - LiveLaw (23 Jun 2026): MP High Court in Writ Appeal No. 2857 of 2024 (Shri Ji Builders and Developers) | https://www.livelawbiz.com/rera/rera-cannot-demand-25-year-old-cooperative-society-records-for-project-registration-mp-high-court-538672
   - PIB (7 Dec 2026): MP RERA Chairman discusses presence-less property registration with DoLR | https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346692&reg=1&lang=1
 ---
+## MP RERA at a glance
+
+This is an independent guide by a firm of Chartered Accountants, not the MP RERA website. The official portal for applications, project search and complaints is [rera.mp.gov.in](https://www.rera.mp.gov.in). In short:
+
+- **Project registration:** needed before any advertisement, booking or sale if the land exceeds 500 sq m or there are more than eight units. The fee is ₹10 per sq m (residential) or ₹20 per sq m (commercial) for a new project, on carpet area or plot area × FAR.
+- **Agent registration:** ₹10,000 for an individual and ₹50,000 for a firm or company, applied for online, with the signed hard copy sent to RERA Bhawan, Bhopal within seven days.
+- **After registration:** 70% of buyers' money in a separate account, withdrawals backed by engineer, architect and CA certificates, quarterly updates on the portal and a yearly CA audit.
+
+The sections below explain each step, and our [project registration](/services/project-registration/) and [agent registration](/services/agent-registration/) services can handle the filing for you.
+
 ## Who registers with MP RERA
 
 A real estate project in Madhya Pradesh on more than 500 sq m of land, or with more than eight apartments or plots, must be registered with the **Real Estate Regulatory Authority, Madhya Pradesh** before it is advertised, marketed, booked or sold. The state has also notified that the Act applies to projects outside planning areas, so a colony on the edge of Bhopal, Indore, Gwalior or Jabalpur is not outside RERA just because it lies beyond the city's development plan. Real estate agents who deal in registered projects need their own registration. Applications are made online on [rera.mp.gov.in](https://www.rera.mp.gov.in), and the Authority sits at RERA Bhawan, Arera Hills, Bhopal.

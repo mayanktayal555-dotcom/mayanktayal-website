@@ -3,7 +3,7 @@ title: Manipur RERA Guide: Which Authority and Rules Apply
 seo_title: Manipur RERA Guide: Rules, Interim Authority and Registration (Imphal) | CA Mayank Tayal & Co.
 description: Manipur RERA guide: the Manipur Real Estate (Regulation and Development) (General) Rules, 2019, the interim Authority and Appellate Tribunal shown by MoHUA, the missing online portal, and how promoters and agents in Imphal can still comply with the Act.
 summary: Manipur notified its RERA rules in February 2019 but, as of December 2026, has only interim arrangements for the Authority and Appellate Tribunal and no online portal listed by MoHUA. The Act still applies, so promoters and agents should register through the state's Housing and Urban Development department.
-last_checked: 2026-12-11
+last_checked: 2026-12-28
 facts:
   - Authority | Interim arrangement under the state government (no regular Authority listed by MoHUA)
   - Portal | None of its own (see below)
@@ -15,6 +15,7 @@ facts:
 sources:
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs (Manipur shown as Website Not Setup) | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
   - Manipur Gazette Extraordinary No. 494 (7 March 2019): Manipur Real Estate (Regulation and Development) (General) Rules, 2019 | https://www.manipurgovtpress.nic.in/media/gazzete/494-_EOG.pdf
+  - MoHUA: Minutes of the 5th Central Advisory Council meeting (4 September 2025) | https://mohua.gov.in/upload/whatsnew/690051fd238fbMinutes-of-5th-CAC-Meeting-English.pdf
   - MoHUA RERA Status Tracker (8 April 2024) | https://mohua.gov.in/upload/uploadfiles/files/RERA-Status-Tracker-08-04-2024.pdf
   - MoHUA: Records of discussion of the fourth regional RERA workshop, Ranchi (15 December 2018) | https://mohua.gov.in/upload/uploadfiles/files/new%20rera.pdf
   - Housing.com: Manipur RERA overview | https://housing.com/news/manipur-rera-all-about-the-real-estate-development-authority/
@@ -62,6 +63,9 @@ Yes. The Manipur Real Estate (Regulation and Development) (General) Rules, 2019 
 
 ### Can a promoter in Imphal sell flats without RERA registration because there is no portal?
 No. The registration requirement in Section 3 of the Act applies regardless. Selling without registration exposes the promoter to a penalty of up to 10% of the estimated project cost under Section 59.
+
+### Does MoHUA count Manipur as having a RERA authority?
+Yes. At the Central Advisory Council meeting on 4 September 2025, the Housing Secretary said all states and UTs except Nagaland had notified rules and established authorities, so Manipur's interim arrangement is counted. That does not give Manipur an online system: MoHUA's list still shows "Website Not Setup", and applications go on paper through the MAHUD department.
 
 ### Do you handle Manipur work from Dehradun?
 Yes. We prepare the application, CA certificates and audit reports, and coordinate the filing with the department in Imphal.

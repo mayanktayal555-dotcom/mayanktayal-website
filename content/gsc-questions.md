@@ -99,3 +99,36 @@ Seeds used so far: rera (2026-12-04), rera registration (2026-12-07), rera compl
 | 2026-12-25 | other queries (navigational state searches, local CA/lawyer searches, non-RERA) | – | – | Skipped |
 
 2026-12-25 (Friday): no India-wide research (Monday only). OpenSEO credits remaining: 285. Next queued Friday topics: India-wide RERA agent registration fee table; "What is RERA registration, when is it compulsory and what documents are needed".
+
+### 2026-12-28 (Monday) – own Search Console, last 28 days (28 Nov–25 Dec), 201 queries
+
+| Date checked | Query | Impressions | Avg position | Action |
+|---|---|---|---|---|
+| 2026-12-28 | (India-wide) how to get rera registration certificate for agent / rera agent registration status | 70 / 40 (monthly) | – | FAQ "How long does RERA agent registration take, and how do I get the certificate?" added to /services/agent-registration/ |
+| 2026-12-28 | (India-wide) rera agent registration exam | 40 (monthly) | – | FAQ "Is there an exam for RERA agent registration?" (MahaRERA certificate of competency) added to /services/agent-registration/ |
+| 2026-12-28 | rera certificate haryana | 6 | 45.7 | Still queued (topic "RERA registration certificate vs completion certificate"); HRERA certificate download not yet verified |
+| 2026-12-28 | rera designated account | 2 | 68 | Covered by guide rera-separate-account-70-percent-rule |
+| 2026-12-28 | punjab rera login / rera headquarters / rera office dehradun / delhi rera website | 1–6 | 6–9 | Navigational; portals linked in state guides |
+| 2026-12-28 | real estate broker license cost / real estate agent license price (variants) | 2–3 | 9–11 | Already answered (agent fee FAQ) |
+| 2026-12-28 | other queries (local CA/lawyer searches, non-RERA) | – | – | Skipped |
+
+2026-12-28 (Monday): India-wide research seed "rera agent registration" (India, en). OpenSEO credits 285 before, 244 after.
+
+| Date | Search (India) | Monthly searches | Difficulty | Status |
+|---|---|---|---|---|
+| 2026-12-28 | rera agent registration / rera agent registration fees | 1,300 / 210 | 0 / 0 | Covered by /services/agent-registration/; strengthens queued India-wide agent fee table guide |
+| 2026-12-28 | maha rera agent registration / rera agent registration fees maharashtra / documents required for rera agent registration in maharashtra | 480 / 210 / 50 | 27 / 0 / – | Queued: add to the India-wide agent guide (MahaRERA fee to be verified) |
+| 2026-12-28 | up rera agent registration / up rera agent registration fees / up rera agent registration process | 210 / 140 / 20 | 0 / – / – | Queued: FAQ on /rera/uttar-pradesh/ (agent steps) |
+| 2026-12-28 | karnataka / haryana / ts / rajasthan / delhi / gurgaon rera agent registration fees | 30–90 each | – | Queued: India-wide agent fee table guide (STRONG Friday topic: total ~600 searches a month, low difficulty) |
+| 2026-12-28 | how to get rera registration certificate for agent / rera agent registration status / rera agent registration exam | 70 / 40 / 40 | – | Done: 2 FAQs on /services/agent-registration/ |
+| 2026-12-28 | documents required for rera agent registration / rera agent registration process | 20–30 / 40 | 43 / 47 | Covered by documents list on /services/agent-registration/; add to agent guide |
+
+Seeds used so far (updated): rera (2026-12-04), rera registration (2026-12-07), rera complaint (2026-12-14), rera agent registration (2026-12-28)
+
+## Client-search pages
+
+| Date | Page | What changed | Positions now (GSC, 28 Nov–25 Dec) |
+|---|---|---|---|
+| 2026-12-28 | /rera/uttarakhand/ (item a) | Added "Project registration with UK RERA: step by step" (eligibility, bank account, Section 4 documents, Form A/B/C, 30-day decision) and "Agent registration with UK RERA: step by step" (documents, Form G, fees, Form J renewal); FAQ on UK RERA registration time; "UK RERA" added to description; internal links from /services/project-registration/ and /services/agent-registration/ | uk rera 41 (4 impr.); uttarakhand rera agent registration 64.5; rera uttarakhand project registration 66; rera office dehradun 8.3 |
+| 2026-12-28 | /rera/madhya-pradesh/ (item c) | New seo_title "MP RERA Registration Help: Project & Agent Fees, Documents, QPR" and new description; added "MP RERA at a glance" opening (states it is an independent guide, links official portal). TITLE/DESCRIPTION WAIT: do not change until 2027-01-18 at the earliest (3 weeks) | rera mp 8.9 (181 impr., 0 clicks); mp rera 8.6 (100 impr., 0 clicks); mprera 8.1 (7) |
+| – | Next due | (b) Dehradun guide (create rera-registration-dehradun-project-agent-guide.md) on the next run, then (d) rera consultant service pages | ca in dehradun 49.7; rera consultant india – not in top rows |

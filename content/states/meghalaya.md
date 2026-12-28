@@ -3,7 +3,7 @@ title: Meghalaya RERA Guide: Registration Fees, Agent Fees and Compliance
 seo_title: Meghalaya RERA Registration Fee & Agent Fee Guide (Shillong) | CA Mayank Tayal & Co.
 description: Meghalaya RERA guide: the 2020 General Rules, project fees of ₹5 to ₹25 per sq m of land with caps, agent fees of ₹10,000 or ₹50,000, extension at half the fee, interest at SBI MCLR + 2%, the 45-day refund rule and the Authority set up in 2024 and 2025.
 summary: How RERA works in Meghalaya: rules notified in February 2020, an Authority that became operational in 2025, project fees of ₹5 to ₹25 per sq m of land with caps, agent fees of ₹10,000 or ₹50,000 for five years and a 45-day refund rule.
-last_checked: 2026-12-11
+last_checked: 2026-12-28
 facts:
   - Authority | Real Estate Regulatory Authority, Meghalaya (Shillong)
   - Portal | <a href="https://meghrera.org.in/" target="_blank" rel="noopener nofollow">meghrera.org.in</a>
@@ -89,6 +89,9 @@ Yes, if it crosses the 500 sq m or eight-apartment threshold and has no completi
 
 ### How much does Meghalaya RERA agent registration cost?
 ₹10,000 for an individual and ₹50,000 for others, for five years. Renewal costs ₹5,000 or ₹25,000.
+
+### When are quarterly updates due in Meghalaya?
+Under Rule 14(1)(d) of the 2020 Rules, the promoter uploads the quarterly update on the project's web page within fifteen days after each quarter ends. The update covers units and garages booked, construction progress of each building and the common areas with photographs, and the status of approvals. Withdrawals from the separate account still need a Chartered Accountant's certificate under Section 4(2)(l)(D) of the Act.
 
 ### Do you handle Meghalaya work from Dehradun?
 Yes. Filings are online, and we take up registrations, CA certificates, quarterly updates and audits for projects across Meghalaya.
