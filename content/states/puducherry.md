@@ -3,7 +3,7 @@ title: Puducherry RERA Guide: Registration Fees, Agent Fees and Compliance
 seo_title: Puducherry RERA Registration Fee & Agent Fee Guide (Puducherry, Karaikal, Mahe, Yanam) | CA Mayank Tayal & Co.
 description: Puducherry RERA guide: the Puducherry Real Estate (General) Rules, 2017, project fees charged on plinth area with caps up to ₹12.5 lakh, agent fees of ₹10,000 or ₹50,000, renewal, extension at half the fee, interest and appeals to the Tamil Nadu Tribunal.
 summary: How RERA works in Puducherry: project fees of ₹5 to ₹25 per sq m of plinth area with caps of ₹2 lakh to ₹12.5 lakh, agent fees of ₹10,000 or ₹50,000 for five years, extension at half the fee and appeals heard by the Tamil Nadu Real Estate Appellate Tribunal.
-last_checked: 2026-12-11
+last_checked: 2026-12-30
 facts:
   - Authority | Real Estate Regulatory Authority, Puducherry
   - Portal | <a href="http://prera.py.gov.in" target="_blank" rel="noopener nofollow">prera.py.gov.in</a>
@@ -18,6 +18,7 @@ sources:
   - G.O. Ms. No. 01/2018-Hg. (earlier interim Appellate Tribunal) – Gazette of Puducherry, Part I, No. 17, 9 February 2018 | https://styandptg.py.gov.in/2018/FEBRUARY/EXTRAORDINARYPART-I/017-PART-I%20No%20017%20dated%209-2-2018.pdf
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
   - Ministry of Housing & Urban Affairs: RERA status tracker (8 April 2024) | https://mohua.gov.in/upload/uploadfiles/files/RERA-Status-Tracker-08-04-2024.pdf
+  - DD News: MoHUA advises State RERAs to grant four-month extension (31 July 2026) | https://ddnews.gov.in/en/govt-advises-state-reras-to-grant-4-month-extension-for-real-estate-projects-hit-by-west-asia-crisis/
 ---
 ## Who registers with Puducherry RERA
 
@@ -44,7 +45,9 @@ The fee is paid by demand draft, banker's cheque or online payment. Because the 
 
 ## Extension of registration (Rule 6)
 
-An extension is applied for in Form E within **three months before** the registration expires. The fee is **half the Rule 3(3) registration fee**, with an explanatory note on the reasons for delay. No fee is charged where the delay is due to force majeure, and an extension cannot go beyond the period allowed under local building laws. See our [registration extension](/services/registration-extension/) service.
+An extension is applied for in Form E within **three months before** the registration expires. The fee is **half the Rule 3(3) registration fee**, with an explanatory note on the reasons for delay. No fee is charged where the delay is due to force majeure, and an extension cannot go beyond the period allowed under local building laws.
+
+On 31 July 2026 the Ministry of Housing and Urban Affairs advised RERA authorities to grant a four-month force majeure extension, under Section 6 of the Act, to registered projects with completion dates on or after 28 February 2026, because of the West Asia conflict. Several authorities have issued orders on it; as of 30 December 2026 we have not found one from the Puducherry Authority, so promoters should not assume the relief applies until it is notified. See our [registration extension](/services/registration-extension/) service.
 
 ## Real estate agents (Rules 8 to 10)
 
@@ -81,6 +84,9 @@ Yes. All four regions form part of the Union Territory of Puducherry, even thoug
 
 ### Where do Puducherry RERA appeals go?
 To the Tamil Nadu Real Estate Appellate Tribunal, which was designated for Puducherry in September 2018.
+
+### What can a Puducherry homebuyer claim if possession is delayed?
+Under Section 18 of the RERA Act, a buyer who wants to stay in the project is entitled to interest for every month of delay until possession. A buyer who withdraws can claim a refund of the amount paid, with interest and compensation. Interest is at SBI's highest marginal cost of lending rate plus 2% under Rule 15, and a refund must be paid within 45 days of becoming due under Rule 16. A complaint can be filed with the Puducherry Authority under Section 31, while compensation is decided by its adjudicating officer.
 
 ### Do you handle Puducherry work from Dehradun?
 Yes. Filings are made online, and we take up registrations, quarterly updates, CA certificates and audits for Puducherry projects.

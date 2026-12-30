@@ -3,7 +3,7 @@ title: UP RERA Guide: Registration, QPR and Compliance in Uttar Pradesh
 seo_title: UP RERA Registration, QPR & Compliance Guide (Noida, Lucknow) | CA Mayank Tayal & Co.
 description: Practical UP RERA guide: consolidated General Regulations, QPR with digitally signed REG-1, REG-2 and REG-3 certificates, late fees, three project bank accounts, agent training and IFMS.
 summary: How RERA works in Uttar Pradesh after the 2026 consolidation of UP RERA's regulations: digitally signed quarterly certificates, late fees, the three-account structure, agent training and IFMS.
-last_checked: 2026-12-24
+last_checked: 2026-12-30
 facts:
   - Authority | Uttar Pradesh Real Estate Regulatory Authority (UP RERA)
   - Portal | <a href="https://up-rera.in" target="_blank" rel="noopener nofollow">up-rera.in</a>
@@ -12,6 +12,8 @@ facts:
   - QPR late fee | ₹15,000 per delayed QPR
   - Annual audit late fee | ₹25,000 per financial year
 sources:
+  - UP RERA: user manual for agent registration | https://www.up-rera.in/usermanual/usermanual/User%20Manual%20for%20Agent%20Registration.pdf
+  - LiveLaw: UP RERA makes training compulsory for real estate agents (2026) | https://www.livelawbiz.com/rera/up-rera-makes-training-mandatory-for-real-estate-agents-certificate-now-compulsory-for-registration-and-renewal-522589
   - UP RERA official portal | https://up-rera.in
   - Uttar Pradesh Real Estate (Regulation and Development) Rules, 2016 – Rules 33 and 34 (UP RERA website) | https://www.up-rera.in/pdf/rera.pdf
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
@@ -81,3 +83,6 @@ No, not since UP RERA's direction of 18 December 2026. A fresh registration, an 
 
 ### How do I file a complaint with UP RERA?
 A complaint against a promoter, allottee or agent under Section 31 of the RERA Act is filed with UP RERA in Form M with a fee of ₹1,000 under Rule 33(1) of the UP Rules, 2016. A claim for compensation goes to the adjudicating officer in Form N, also with a fee of ₹1,000 under Rule 34(1). Attach the allotment letter or agreement for sale, payment receipts and correspondence, and state the relief you want. See our [guide to filing a RERA complaint](/knowledge/guides/how-to-file-rera-complaint-form-fees-status/).
+
+### How does a real estate agent register with UP RERA?
+Create an agent profile on up-rera.in, complete UP RERA's training and examination, and then submit the application in Form G with PAN, address proof, photographs, firm documents and income-tax returns for three years (or a declaration of exemption). The fee under Rule 9(2) of the UP Rules, 2016 is ₹25,000 for an individual and ₹2,50,000 for others. Rule 10(3) gives the registration a validity of ten years, and renewal under Rule 11 is applied for at least three months before expiry. As reported, agents already registered were given until 31 December 2026 to obtain the training certificate, so check your status on the portal.

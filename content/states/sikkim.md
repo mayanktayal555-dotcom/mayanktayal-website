@@ -3,7 +3,7 @@ title: Sikkim RERA Guide: Authority Status, Rules and Registration
 seo_title: Sikkim RERA Guide: Authority Status and Rules | CA Mayank Tayal & Co.
 description: Sikkim RERA guide: rules notified but no Real Estate Regulatory Authority, appellate tribunal or web portal according to MoHUA, the 2023 Supreme Court notice to the state, and what promoters and agents in Gangtok should do meanwhile.
 summary: How RERA stands in Sikkim: the state has notified rules, but as of December 2026 MoHUA still shows no RERA website, and its trackers have shown no Authority or Appellate Tribunal, so promoters must still follow the Act and should check the position before launching a project.
-last_checked: 2026-12-11
+last_checked: 2026-12-30
 facts:
   - Authority | Not established (MoHUA tracker, April 2024)
   - Portal | None of its own (see below)
@@ -23,7 +23,7 @@ sources:
 
 Yes. The Real Estate (Regulation and Development) Act, 2016 is a central law that applies across India, including Sikkim. Under Section 3, a project on more than 500 sq m of land, or with more than eight apartments, has to be registered with the state's Real Estate Regulatory Authority before it is advertised, booked or sold, and agents who sell in registered projects need their own registration.
 
-The difficulty in Sikkim is that the institutions the Act relies on have not been set up. Real estate activity is concentrated in Gangtok, Namchi and a few other towns, and land transfers in the state are also governed by Sikkim's own land laws, which developers and buyers must check separately.
+The difficulty in Sikkim is that the institutions the Act relies on have not been set up. Land transfers are also governed by Sikkim's own land laws, which developers and buyers must check separately.
 
 ## Where things stand (December 2026)
 
@@ -35,11 +35,11 @@ The difficulty in Sikkim is that the institutions the Act relies on have not bee
 | Web portal | Not set up |
 | Adjudicating officer | Not appointed (November 2021 tracker) |
 
-The Ministry of Housing and Urban Affairs status tracker of November 2021 noted that Sikkim had "notified the rules while yet to establish Authority", and the April 2024 tracker showed the same position. As of December 2026, the Ministry's list of RERA authorities still records Sikkim as "Website Not Setup". We have not found a later notification setting up the Authority, but we check again before advising on any project. We have also not been able to obtain the official text of the Sikkim rules online, so we do not quote rule numbers or fees here.
+The Ministry of Housing and Urban Affairs status tracker of November 2021 noted that Sikkim had "notified the rules while yet to establish Authority", and the April 2024 tracker showed the same position. When we checked on 30 December 2026, the Ministry's list of RERA authorities still recorded Sikkim as "Website Not Setup", and we found no notification setting up an Authority or tribunal. We have not been able to obtain the official text of the Sikkim rules online, so we do not quote rule numbers or fees here.
 
 ## The Supreme Court's notice
 
-In *Pioneer Urban Land and Infrastructure Ltd v Union of India*, on 11 August 2023, the Supreme Court noted from the Union's chart that Meghalaya, Sikkim and Ladakh had notified rules but not set up an Authority. It issued notice to the Chief Secretary of Sikkim and directed an affidavit on progress in implementing the Act within 60 days. The matter remains a route by which the state can be pressed to complete the set-up.
+In *Pioneer Urban Land and Infrastructure Ltd v Union of India*, on 11 August 2023, the Supreme Court noted that Meghalaya, Sikkim and Ladakh had notified rules but not set up an Authority. It issued notice to the Chief Secretary of Sikkim and directed an affidavit on progress within 60 days.
 
 ## What the Act provides when there is no Authority
 
@@ -47,7 +47,7 @@ Section 20(1) of the Act required each state to set up its Authority within one 
 
 ## Project registration fee
 
-Fees are set by the state's rules. Most states, and the Central Government's rules for Union Territories, charge a rate per square metre of land by project type, with a cap. Because the official Sikkim text is not available online and no Authority is accepting filings, the [RERA fee calculator](/#calculators) does not include Sikkim. We confirm the figure from the official rules before any filing.
+Fees are set by the state's rules. Because the official Sikkim text is not available online and no Authority is accepting filings, the [RERA fee calculator](/#calculators) does not include Sikkim. We confirm the figure from the official rules before any filing.
 
 ## Real estate agents
 
@@ -67,6 +67,9 @@ We have not found any order assigning Sikkim projects to West Bengal or any othe
 
 ### Has Sikkim notified RERA rules?
 Yes, according to the MoHUA status trackers. The rules have not been published on a RERA website, because none exists yet.
+
+### Does a small project in Gangtok or Namchi need RERA registration?
+Not always. Section 3(2) of the Act exempts projects where the land is no more than 500 sq m or there are no more than eight apartments, projects that had a completion certificate before the Act began, and renovation or repair that does not involve marketing or selling new units. The state government can lower these thresholds, so check the Sikkim rules once their official text is available.
 
 ### Do you handle Sikkim work from Dehradun?
 Yes. We prepare CA certificates, audits and registration files remotely and track the state's notifications for clients.

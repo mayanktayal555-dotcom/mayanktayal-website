@@ -6,11 +6,11 @@ icon: fa-id-card
 seo_title: RERA Agent Registration & Renewal in Any State | CA Mayank Tayal & Co.
 description: RERA registration and renewal for real estate agents, brokers and channel partners in every Indian state: eligibility, documents, filing and ongoing agent compliance.
 summary: Registration and renewal for individual agents, firms and companies who facilitate the sale of RERA projects, including documents, filing and compliance after registration.
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 ## Who must register as a RERA agent
 
-Section 9 of the RERA Act requires every real estate agent who facilitates the sale or purchase of any plot, apartment or building in a registered project to register with the state's RERA authority. This covers individual brokers, proprietary firms, partnership firms, LLPs and companies working as channel partners. If you sell projects in more than one state, you need registration in each of those states. For a worked example of one state's process, fees and forms, see our [Uttarakhand (UK RERA) agent registration steps](/rera/uttarakhand/).
+Section 9 of the RERA Act requires every real estate agent who facilitates the sale or purchase of any plot, apartment or building in a registered project to register with the state's RERA authority. This covers individual brokers, proprietary firms, partnership firms, LLPs and companies working as channel partners. If you sell projects in more than one state, you need registration in each of those states. For a worked example of one state's process, fees and forms, see our [Uttarakhand (UK RERA) agent registration steps](/rera/uttarakhand/); agents in the capital can also read our [Dehradun registration guide](/knowledge/guides/rera-registration-dehradun-project-agent-guide/).
 
 An agent who does not register, or who breaks the conditions of registration, can be penalised up to ₹10,000 for every day of default, up to 5% of the cost of the plot, apartment or building sold (Section 62).
 

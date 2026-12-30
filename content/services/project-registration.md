@@ -6,7 +6,7 @@ icon: fa-building
 seo_title: RERA Project Registration in Any State | CA Mayank Tayal & Co.
 description: RERA project registration for builders and promoters in every Indian state: eligibility, documents, bank account, CA and engineer certificates, filing and follow-up.
 summary: Registration of residential and commercial projects with the state RERA authority, from document checklist and separate bank account to filing, queries and the registration certificate.
-updated: 2026-12-28
+updated: 2026-12-30
 ---
 ## Who needs RERA project registration
 
@@ -14,7 +14,7 @@ Under Section 3 of the Real Estate (Regulation and Development) Act, 2016, a pro
 
 Selling or advertising an unregistered project attracts a penalty of up to 10% of the estimated cost of the project (Section 59), so registration has to come before the first brochure, hoarding or booking.
 
-The Act is the same everywhere, but each state's rules set its own fees, forms and portal. Our [state RERA guides](/rera/) explain these state by state; for a step-by-step example from our home state, see [project registration with Uttarakhand RERA (UK RERA)](/rera/uttarakhand/).
+The Act is the same everywhere, but each state's rules set its own fees, forms and portal. Our [state RERA guides](/rera/) explain these state by state; for a step-by-step example from our home state, see [project registration with Uttarakhand RERA (UK RERA)](/rera/uttarakhand/) and our [guide for Dehradun promoters](/knowledge/guides/rera-registration-dehradun-project-agent-guide/).
 
 ## What we handle
 

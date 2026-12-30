@@ -132,3 +132,24 @@ Seeds used so far (updated): rera (2026-12-04), rera registration (2026-12-07), 
 | 2026-12-28 | /rera/uttarakhand/ (item a) | Added "Project registration with UK RERA: step by step" (eligibility, bank account, Section 4 documents, Form A/B/C, 30-day decision) and "Agent registration with UK RERA: step by step" (documents, Form G, fees, Form J renewal); FAQ on UK RERA registration time; "UK RERA" added to description; internal links from /services/project-registration/ and /services/agent-registration/ | uk rera 41 (4 impr.); uttarakhand rera agent registration 64.5; rera uttarakhand project registration 66; rera office dehradun 8.3 |
 | 2026-12-28 | /rera/madhya-pradesh/ (item c) | New seo_title "MP RERA Registration Help: Project & Agent Fees, Documents, QPR" and new description; added "MP RERA at a glance" opening (states it is an independent guide, links official portal). TITLE/DESCRIPTION WAIT: do not change until 2027-01-18 at the earliest (3 weeks) | rera mp 8.9 (181 impr., 0 clicks); mp rera 8.6 (100 impr., 0 clicks); mprera 8.1 (7) |
 | – | Next due | (b) Dehradun guide (create rera-registration-dehradun-project-agent-guide.md) on the next run, then (d) rera consultant service pages | ca in dehradun 49.7; rera consultant india – not in top rows |
+
+### 2026-12-30 (Wednesday) – own Search Console, last 28 days (30 Nov–27 Dec), 212 queries
+
+| Date checked | Query | Impressions | Avg position | Action |
+|---|---|---|---|---|
+| 2026-12-30 | rera project status uttarakhand | 2 | 87.5 | FAQ "How can I check the status of a RERA project in Uttarakhand?" added to /rera/uttarakhand/ |
+| 2026-12-30 | (queued 28 Dec) up rera agent registration / fees / process | 210 / 140 / 20 (monthly) | – | FAQ "How does a real estate agent register with UP RERA?" added to /rera/uttar-pradesh/ |
+| 2026-12-30 | late fees kitni lagti hai | 1 | 1.0 | Skipped (no state or filing named) |
+| 2026-12-30 | rera appeal / rera appellate tribunal | 11 / 4 | 7.5–10.8 | Covered by appeals guide |
+| 2026-12-30 | other queries (navigational, licence-cost variants already answered, local CA/lawyer searches, non-RERA) | – | – | Skipped |
+
+2026-12-30 (Wednesday): no India-wide research (Monday only). Next queued Friday topics: India-wide RERA agent registration fee table (STRONG); "What is RERA registration, when is it compulsory and what documents are needed".
+
+## Client-search pages (continued)
+
+| Date | Page | What changed | Positions now (GSC, 30 Nov–27 Dec) |
+|---|---|---|---|
+| 2026-12-30 | /knowledge/guides/rera-registration-dehradun-project-agent-guide/ (item b) | New Dehradun guide (approvals, documents, filing, quarterly routine, CA certificate, office); linked both ways with /rera/uttarakhand/ and from the project and agent registration service pages | ca in dehradun 49.9 (8 impr.); ca firm dehradun 60.8; rera dehradun 25; rera office dehradun 8.3; real estate consultant in dehradun 38; uk rera 32 (6); uttarakhand rera agent registration 64.5; rera uttarakhand project registration 66; rera consultant india 100 (1); rera mp 8.9 (187, 0 clicks); mp rera 8.6 (101, 0 clicks) |
+| – | Next due | (d) rera consultant service pages (project and agent registration), then (a) Uttarakhand again. MP title/description unchanged until 2027-01-18 | |
+
+Note: the High Court of Uttarakhand link to the 2017 Rules returned "not found" to one check on 30 Dec; recheck on the next Uttarakhand refresh.

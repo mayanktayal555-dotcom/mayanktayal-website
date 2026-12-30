@@ -3,7 +3,7 @@ title: Mizoram RERA Guide: Which Authority and Rules Apply
 seo_title: Mizoram RERA Guide: Rules, Authority and Registration (Aizawl) | CA Mayank Tayal & Co.
 description: Mizoram RERA guide: the Mizoram Real Estate (Regulation and Development) Rules, 2019, the interim Authority under the UD&PA Department, offline registration in Aizawl, appeals and what promoters and agents should do in December 2026.
 summary: How RERA works in Mizoram: rules notified in March 2019, an interim Authority working through the Urban Development & Poverty Alleviation Department, no online portal yet, and offline registration for projects and agents.
-last_checked: 2026-12-11
+last_checked: 2026-12-30
 facts:
   - Authority | Real Estate Regulatory Authority, Mizoram (interim, through the UD&PA Department, Aizawl)
   - Portal | None of its own (see below)
@@ -29,10 +29,10 @@ The **Mizoram Real Estate (Regulation and Development) Rules, 2019** were made b
 ## Who is the Authority?
 
 - The Ministry of Housing & Urban Affairs status tracker of 8 April 2024 shows Mizoram's rules as notified, its Regulatory Authority as **interim**, and an adjudicating officer appointed, but **no Appellate Tribunal established**. Mizoram was one of eight states and UTs without a tribunal at that date.
-- As of December 2026, the MoHUA list of RERA authorities still shows Mizoram as "Website Not Setup".
+- When we checked again on 30 December 2026, the MoHUA list of RERA authorities still showed Mizoram as "Website Not Setup".
 - A Vanglaini report of 14 April 2026 says RERA Mizoram does not yet use a website and that registration is done offline at the office of the UD&PA Department in Aizawl.
 
-So, in practice, promoters and agents in Mizoram apply on paper to the interim Authority through the UD&PA Department. We have not found a public notice of a permanent Authority or a tribunal being set up after April 2024. If one is notified, this guide will be updated.
+So, in practice, promoters and agents in Mizoram apply on paper to the interim Authority through the UD&PA Department. Our latest check, in late December 2026, found no public notice of a permanent Authority, a tribunal or an online portal for Mizoram, and no amendment to the 2019 Rules. If one is notified, this guide will be updated.
 
 ## Project registration fee
 
@@ -60,6 +60,9 @@ Not as of December 2026. The MoHUA list shows Mizoram's website as not set up, a
 
 ### Is there a RERA Appellate Tribunal in Mizoram?
 MoHUA's April 2024 tracker reported that none had been established. Check the current position before filing an appeal.
+
+### How long does the Authority have to decide a registration application?
+Section 5 of the Act gives the Authority 30 days from receipt of the application to grant or reject registration, and it must give the promoter a hearing before rejecting. If it does neither within that period, the project is treated as registered. With paper filing in Aizawl, keep a dated acknowledgement of the submission, because the 30 days run from that date.
 
 ### Do you handle Mizoram work from Dehradun?
 Yes. We prepare the application, CA certificates and supporting papers remotely and coordinate the paper filing in Aizawl with the promoter or agent.

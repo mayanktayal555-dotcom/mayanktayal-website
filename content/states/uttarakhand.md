@@ -3,7 +3,7 @@ title: Uttarakhand RERA Guide: Registration, Fees, Agents and Quarterly Updates
 seo_title: Uttarakhand RERA Registration, Fees & Compliance Guide | CA Mayank Tayal & Co.
 description: Uttarakhand RERA (UK RERA) guide from Dehradun: step-by-step project and agent registration, documents, registration fees under the 2017 Rules, agent fees and validity, the 15-day quarterly update, interest, refunds, forms A to N and the 2026 bank account disclosure decisions.
 summary: How RERA works in Uttarakhand under the Uttarakhand Real Estate (Regulation and Development) (General) Rules, 2017: fees, agent registration, quarterly updates, interest and the prescribed forms.
-last_checked: 2026-12-28
+last_checked: 2026-12-30
 facts:
   - Authority | Uttarakhand Real Estate Regulatory Authority
   - Portal | <a href="https://rera.uk.gov.in" target="_blank" rel="noopener nofollow">rera.uk.gov.in</a>
@@ -26,6 +26,8 @@ Our head office is in Uttarakhand, at 6 Cross Road, Dehradun. We work with promo
 ## The rules
 
 RERA in Uttarakhand runs under the **Uttarakhand Real Estate (Regulation and Development) (General) Rules, 2017** (Notification No. 481, dated 28 April 2017). Fees below are as notified in those rules. Always confirm the current figures on the portal, because rules can be amended.
+
+Based in the city? Our [guide to RERA registration in Dehradun](/knowledge/guides/rera-registration-dehradun-project-agent-guide/) covers plan approvals, documents and the quarterly routine for Dehradun projects and agents.
 
 ## Project registration with UK RERA: step by step
 
@@ -62,7 +64,7 @@ Extension of registration costs twice the registration fee (Rule 6(2)), with no 
 ## Real estate agents
 
 - Registration fee: ₹25,000 for an individual, ₹2,50,000 for others (Rule 8(2))
-- Validity of first registration: eight years (Rule 9(4))
+- Validity of first registration: eight years under Rule 9(4). The certificate format (Form H) in the same Rules mentions five years, so read the validity date on your own certificate
 - Renewal: apply at least three months before expiry (Rule 10(1)); fee ₹5,000 for an individual and ₹50,000 for others; renewal valid for five years
 
 ## Quarterly updates and the separate account
@@ -103,3 +105,6 @@ At SBI's highest MCLR plus 2% for each month of delay, under Rule 15. We prepare
 
 ### How do I file a RERA complaint in Uttarakhand?
 A complaint against a promoter, allottee or agent under Section 31 is made to the Authority in Form M of the 2017 Rules; a claim for compensation goes to the adjudicating officer in Form N. Attach the agreement for sale, payment receipts and correspondence, and set out clearly the relief you want, such as possession, refund or delay interest. Check the portal for the current filing method and fee before you apply.
+
+### How can I check the status of a RERA project in Uttarakhand?
+Search the project by its name or registration number on the Uttarakhand RERA portal. Check the registration validity date, the promoter's name, the sanctioned plans and the latest quarterly update on construction and bookings. If the project is not listed, or the validity has lapsed without an extension, ask the promoter for an explanation before paying anything.
