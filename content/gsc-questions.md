@@ -153,3 +153,5 @@ Seeds used so far (updated): rera (2026-12-04), rera registration (2026-12-07), 
 | – | Next due | (d) rera consultant service pages (project and agent registration), then (a) Uttarakhand again. MP title/description unchanged until 2027-01-18 | |
 
 Note: the High Court of Uttarakhand link to the 2017 Rules returned "not found" to one check on 30 Dec; recheck on the next Uttarakhand refresh.
+
+Confirmed by Mayank on 30 Dec 2026: the Uttarakhand RERA portal is ukrera.uk.gov.in (not rera.uk.gov.in, even though the MoHUA list shows the latter), and a first Uttarakhand agent registration is valid for 8 years, not 5 (renewal under Rule 10 is 5 years).

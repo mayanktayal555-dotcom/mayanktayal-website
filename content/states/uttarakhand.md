@@ -6,13 +6,13 @@ summary: How RERA works in Uttarakhand under the Uttarakhand Real Estate (Regula
 last_checked: 2026-12-30
 facts:
   - Authority | Uttarakhand Real Estate Regulatory Authority
-  - Portal | <a href="https://rera.uk.gov.in" target="_blank" rel="noopener nofollow">rera.uk.gov.in</a>
+  - Portal | <a href="https://ukrera.uk.gov.in" target="_blank" rel="noopener nofollow">ukrera.uk.gov.in</a>
   - Rules | Uttarakhand RERA (General) Rules, 2017
   - Quarterly update | Within 15 days of quarter end
   - Interest | SBI highest MCLR + 2%
   - Our office | 6 Cross Road, Dehradun
 sources:
-  - Uttarakhand RERA official portal | https://rera.uk.gov.in
+  - Uttarakhand RERA official portal | https://ukrera.uk.gov.in
   - Uttarakhand Real Estate (Regulation and Development) (General) Rules, 2017 | https://highcourtofuttarakhand.gov.in/files/uttarakhand_real_estate_(Regulation_and_Development)_(General)_Rules,_2017.pdf
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
   - Amar Ujala (8 May 2026): RERA decisions on publishing project bank account details | https://www.amarujala.com/dehradun/dehradun-rera-strict-on-builder-bank-details-must-be-published-in-newspapers-before-project-commencement-2026-05-08
@@ -31,7 +31,7 @@ Based in the city? Our [guide to RERA registration in Dehradun](/knowledge/guide
 
 ## Project registration with UK RERA: step by step
 
-Uttarakhand RERA (often searched as "UK RERA") registers projects through its portal, [rera.uk.gov.in](https://rera.uk.gov.in). A project needs registration before it is advertised, booked or sold if the land exceeds 500 sq m or it has more than eight units (Section 3 of the Act).
+Uttarakhand RERA (often searched as "UK RERA") registers projects through its portal, [ukrera.uk.gov.in](https://ukrera.uk.gov.in). A project needs registration before it is advertised, booked or sold if the land exceeds 500 sq m or it has more than eight units (Section 3 of the Act).
 
 1. **Check eligibility and phases.** Decide whether the project, or each phase, crosses the Section 3 limits, and whether it is new or ongoing (no completion certificate yet).
 2. **Open the separate bank account.** 70% of buyers' money must go into a project account in a scheduled bank, and its details are disclosed in the application. Under the Authority's May 2026 decision (see below), the account details are also published in newspapers after registration.
@@ -64,7 +64,7 @@ Extension of registration costs twice the registration fee (Rule 6(2)), with no 
 ## Real estate agents
 
 - Registration fee: ₹25,000 for an individual, ₹2,50,000 for others (Rule 8(2))
-- Validity of first registration: eight years under Rule 9(4). The certificate format (Form H) in the same Rules mentions five years, so read the validity date on your own certificate
+- Validity of first registration: eight years (Rule 9(4))
 - Renewal: apply at least three months before expiry (Rule 10(1)); fee ₹5,000 for an individual and ₹50,000 for others; renewal valid for five years
 
 ## Quarterly updates and the separate account

@@ -6,7 +6,7 @@ category: Guide
 description: RERA registration in Dehradun for builders, colonisers and property agents: plan approvals, documents, filing with Uttarakhand RERA, quarterly updates, CA certificates and local checks.
 summary: How a Dehradun project or property agent gets registered with Uttarakhand RERA, what to collect before filing, what has to be done every quarter and where a Chartered Accountant comes in.
 sources:
-  - Uttarakhand RERA official portal | https://rera.uk.gov.in
+  - Uttarakhand RERA official portal | https://ukrera.uk.gov.in
   - Uttarakhand RERA: contact information | https://ukrera.uk.gov.in/Home/ContactInfo
   - Uttarakhand Real Estate (Regulation and Development) (General) Rules, 2017 | https://highcourtofuttarakhand.gov.in/files/uttarakhand_real_estate_(Regulation_and_Development)_(General)_Rules,_2017.pdf
   - Mussoorie Dehradun Development Authority | https://mddaonline.in

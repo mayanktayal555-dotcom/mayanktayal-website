@@ -18,7 +18,7 @@ window.RERA_FEES = {
       commercial:    {mode:"flat", rate:20, rateAbove:25, cap:1000000},
       plotted:       {mode:"flat", rate:5,  cap:200000}
     },
-    agent: {registration:{individual:25000, other:250000}, renewal:{individual:5000, other:50000}, validity:"5 years (renewal)", window:"At least 3 months before expiry"},
+    agent: {registration:{individual:25000, other:250000}, renewal:{individual:5000, other:50000}, validity:"8 years (first registration); 5 years (renewal)", window:"At least 3 months before expiry"},
     interest: {margin:2, text:"SBI highest MCLR + 2% (Rule 15)"}
   },
   "uttar-pradesh": {
