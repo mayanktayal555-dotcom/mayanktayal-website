@@ -3,7 +3,7 @@ title: Tamil Nadu RERA Guide: TNRERA Registration Fees, Agent Fees and Complianc
 seo_title: Tamil Nadu RERA (TNRERA) Registration Fee & Agent Fee Guide (Chennai) | CA Mayank Tayal & Co.
 description: Tamil Nadu RERA guide: TNRERA project fees on FSI or plottable area, agent registration and renewal fees, and compliance for Chennai and the state.
 summary: How RERA works in Tamil Nadu: TNRERA fees per sq m of FSI area (₹10 to ₹50) or plottable area for layouts, agent fees of ₹25,000 or ₹50,000, and compliance.
-last_checked: 2026-12-14
+last_checked: 2027-01-01
 facts:
   - Authority | Tamil Nadu Real Estate Regulatory Authority (TNRERA)
   - Portal | <a href="https://rera.tn.gov.in" target="_blank" rel="noopener nofollow">rera.tn.gov.in</a>
@@ -14,6 +14,9 @@ sources:
   - Ministry of Housing & Urban Affairs: RERA authorities of States/UTs | https://rera.mohua.gov.in/real-estate-regulatory-authorities-of-states-uts.html
   - LiveLaw: TNRERA mandates three bank accounts per project (order of 12 December 2025) | https://www.livelaw.in/consumer-cases/tamil-nadu-rera-mandates-promoters-to-maintain-three-bank-accounts-for-registered-real-estate-projects-517017
   - K&S Partners newsletter: TNRERA four-month extension (circular of 10 August 2026) | https://ksandk.com/newsletter/tnrera-extension-real-estate-projects/
+  - Tamil Nadu Government Gazette Extraordinary No. 310 (14 July 2026): G.O. Ms No. 145 superseding TNRERA | https://www.stationeryprinting.tn.gov.in/extraordinary/2026/310_Ex_II_2_2026.pdf
+  - Constro Facilitator (22 October 2026): TNRERA gets new chairperson after six-month supersession | https://constrofacilitator.com/tnrera-gets-new-chairperson-after-six-month-supersession/
+  - Mondaq / IndiaLaw LLP (18 September 2025): TNRERA circular of 10 September 2025 on penalties for sales before registration | https://www.mondaq.com/india/real-estate/1679382/new-tnrera-penalties-sale-of-plotsflatsapartments-sold-before-registration
 ---
 ## Who registers with TNRERA
 
@@ -56,6 +59,12 @@ Buyers should pay only into the collection account shown for the project on the 
 
 Following an advisory from the Ministry of Housing and Urban Affairs dated 31 July 2026 on disruption linked to the situation in West Asia, TNRERA issued a circular on 10 August 2026 treating the period as force majeure under Section 6 of the Act. Registered projects whose completion date, revised completion date or already extended completion date falls on or after 28 February 2026 get four more months. The extension does not change obligations already owed to allottees for earlier delays, so check how the revised date appears on the project's portal page before relying on it.
 
+## 2026 change: the Authority was superseded and reconstituted
+
+By **G.O. Ms No. 145 dated 14 July 2026**, published in the Tamil Nadu Government Gazette, the state government superseded TNRERA under Section 82(1) of the RERA Act for six months or until the Authority was reconstituted, whichever came first. K. Phanindra Reddy, IAS (Retd.), was appointed to act as Chairperson, with A. Nazir Ahamed, District Judge (Retd.), and Reeta Harish Thakkar, IAS (Retd.), as Members.
+
+In October 2026 the Housing and Urban Development Department reconstituted the Authority, as reported. K. Phanindra Reddy became Chairperson, with Reeta Harish Thakkar, Mythili K. Rajendran, S. Kirubaharan Mathuram and K. P. Sathyamurthy as Members. The Act, Rules, fees and portal described in this guide did not change with these appointments, but watch the portal for fresh circulars from the reconstituted Authority.
+
 ## Frequently asked questions
 
 ### Why is our Chennai fee much higher than a similar project elsewhere?
@@ -66,3 +75,6 @@ Where every residential unit is under 60 sq m, the rate is ₹10 per sq m instea
 
 ### We are registering a new Chennai project. Is one RERA account enough?
 No. For applications received from 1 January 2026, TNRERA requires a collection account, a separate (70%) account and a transaction (30%) account for the project. Open them before filing, because the account details form part of the application.
+
+### What is the penalty for selling plots or flats before TNRERA registration?
+Under TNRERA Circular No. TNRERA/3867/2024 dated 10 September 2025, as summarised by IndiaLaw LLP, the penalty for a Section 3 violation is the highest of three figures: a fixed amount per unit that depends on location (₹15,000 per unit in Greater Chennai Corporation, down to ₹3,000 in other village panchayats), a percentage of the proportionate project cost (2% for plots, 1% for flats), or 2% of the sale value shown in the encumbrance certificate. The result is increased by 50% where 10 to 50 units were sold and by 100% where more than 50 were sold. Check the circular on the TNRERA portal for the exact figures, and register before any booking.

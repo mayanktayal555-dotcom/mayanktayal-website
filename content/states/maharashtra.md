@@ -3,12 +3,13 @@ title: MahaRERA Guide: RERA Registration and Compliance in Maharashtra
 seo_title: MahaRERA Registration, QPR & Compliance Guide (Maharashtra) | CA Mayank Tayal & Co.
 description: Practical MahaRERA guide for promoters and agents: project registration, quarterly progress reports with Forms 1, 2 and 3, the 70% account, agent competency certificate and penalties.
 summary: How RERA works in Maharashtra: the MahaRERA portal, quarterly progress reports with Forms 1, 2 and 3, the separate account, the agent competency certificate and what happens when filings are missed.
-last_checked: 2026-12-14
+last_checked: 2027-01-01
 facts:
   - Authority | Maharashtra Real Estate Regulatory Authority (MahaRERA)
   - Portal | <a href="https://maharera.maharashtra.gov.in" target="_blank" rel="noopener nofollow">maharera.maharashtra.gov.in</a>
+  - Filing system | MahaCRITI (MahaRERA Web Portal 2.0); old portal closed from 11 May 2026
   - Appeals | Maharashtra Real Estate Appellate Tribunal
-  - QPR | Quarterly, with Forms 1, 2 and 3
+  - QPR | Quarterly, with Forms 1, 2 and 3, due by the 20th of the month after the quarter
   - Agents | Certificate of competency required
 sources:
   - MahaRERA official portal | https://maharera.maharashtra.gov.in
@@ -17,6 +18,9 @@ sources:
   - Housing.com: MahaRERA order of 10 January 2023 on agent certificate of competency | https://housing.com/news/maharera-makes-it-mandatory-for-agents-to-get-certificate-of-competency
   - Moneylife (7 August 2026): MahaRERA grants four-month extension to eligible projects | https://www.moneylife.in/article/west-asia-conflict-maharera-grants-4month-extension-to-eligible-housing-projects/81292.html
   - Free Press Journal (7 August 2026): MahaRERA automatic four-month extension | https://freepressjournal.in/mumbai/maharera-grants-automatic-4-month-extension-to-eligible-housing-projects-citing-force-majeure-amid-west-asia-conflict
+  - MahaRERA Orders and Circulars (Order No. 65A/2026 and Order No. 66/2026) | https://maharera.maharashtra.gov.in/order
+  - IndiaLaw LLP: MahaRERA Order No. 65A/2026 and migration to MahaCRITI | https://www.indialaw.in/blog/real-estate/maharera-order-65a2026/
+  - Free Press Journal (17 February 2025): MahaRERA QPR compliance and quarterly due dates | https://www.freepressjournal.in/amp/mumbai/maharashtra-62-of-developers-update-project-details-to-improve-maharera-compliance
 ---
 ## Overview
 
@@ -26,6 +30,8 @@ Maharashtra has the largest RERA register in India. MahaRERA reported around 33,
 
 Promoters register projects online on the MahaRERA portal before any advertising, marketing or booking, as required by Section 3 of the RERA Act. The application includes title and approvals, the project schedule, the separate bank account and the promoter's declarations. The [general registration checklist](/services/project-registration/) applies, with MahaRERA's own formats on the portal.
 
+**Filing now happens only on MahaCRITI.** MahaRERA's **Order No. 65A/2026 (8 May 2026)** closed the old MahaRERA 1.0 portal. It stopped accepting submissions, resubmissions and processing from 11:59 pm on 10 May 2026, and from 11 May 2026 all applications must be made on **MahaCRITI**, which the order calls MahaRERA Web Portal 2.0. Long-pending incomplete applications on the old portal were closed administratively; the order says this is not a rejection, and a fresh application can be filed on MahaCRITI. If you had a registration, correction or extension application stuck on the old system, check its status and refile if needed.
+
 ## Quarterly progress reports (QPR)
 
 MahaRERA's **Order No. 33/2022 (5 July 2022)** requires promoters to update project information in a prescribed, time-bound format every quarter and every year. The quarterly update includes:
@@ -34,7 +40,7 @@ MahaRERA's **Order No. 33/2022 (5 July 2022)** requires promoters to update proj
 - details of flats and garages booked, money received and expenditure
 - any changes to the sanctioned plan
 
-For example, the January–March 2026 quarterly reports were due by 20 April 2026.
+Quarterly reports are due by **20 January, 20 April, 20 July and 20 October**, each covering the quarter just ended. So the January–March 2026 reports were due by 20 April 2026, and the **October–December 2026** reports are due by **20 January 2027**.
 
 > In May 2026 MahaRERA issued show cause notices to **8,212 projects** that missed the QPR deadline, about a quarter of all ongoing projects. Promoters were given 60 days to respond and update. The actions MahaRERA said it could take include keeping registration in abeyance or cancelling it, freezing project bank accounts, stopping advertising and marketing, and asking the registrar not to register sales in the project.
 
@@ -69,4 +75,7 @@ Reply within the time given and file all pending quarters with the required form
 MahaRERA's quarterly update includes Forms 1, 2 and 3, and a withdrawal from the separate account also needs them. Check the current format on the portal before filing, or ask us.
 
 ### Does Order No. 66/2026 extend our QPR deadlines?
-Not as reported. The order adds four months to the completion and registration timelines of eligible projects and does not mention filing dates. Keep filing quarterly and annual updates on time, and check MahaRERA's portal for any separate notice before assuming otherwise.
+Not as reported. The order adds four months to the completion and registration timelines of eligible projects and does not mention filing dates. Keep filing quarterly and annual updates on time. As of 1 January 2027, MahaRERA's orders and circulars page lists no later order changing QPR dates.
+
+### Can we still file anything on the old MahaRERA portal?
+No. Since 11 May 2026 every application, including registration, correction and extension, goes through MahaCRITI. If an old application was closed as incomplete, file it afresh on MahaCRITI rather than waiting for it to be processed.
