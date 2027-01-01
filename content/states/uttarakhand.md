@@ -3,7 +3,7 @@ title: Uttarakhand RERA Guide: Registration, Fees, Agents and Quarterly Updates
 seo_title: Uttarakhand RERA Registration, Fees & Compliance Guide | CA Mayank Tayal & Co.
 description: Uttarakhand RERA (UK RERA) guide from Dehradun: step-by-step project and agent registration, documents, registration fees under the 2017 Rules, agent fees and validity, the 15-day quarterly update, interest, refunds, forms A to N and the 2026 bank account disclosure decisions.
 summary: How RERA works in Uttarakhand under the Uttarakhand Real Estate (Regulation and Development) (General) Rules, 2017: fees, agent registration, quarterly updates, interest and the prescribed forms.
-last_checked: 2026-12-30
+last_checked: 2027-01-01
 facts:
   - Authority | Uttarakhand Real Estate Regulatory Authority
   - Portal | <a href="https://ukrera.uk.gov.in" target="_blank" rel="noopener nofollow">ukrera.uk.gov.in</a>
@@ -105,6 +105,9 @@ At SBI's highest MCLR plus 2% for each month of delay, under Rule 15. We prepare
 
 ### How do I file a RERA complaint in Uttarakhand?
 A complaint against a promoter, allottee or agent under Section 31 is made to the Authority in Form M of the 2017 Rules; a claim for compensation goes to the adjudicating officer in Form N. Attach the agreement for sale, payment receipts and correspondence, and set out clearly the relief you want, such as possession, refund or delay interest. Check the portal for the current filing method and fee before you apply.
+
+### What is the official UK RERA website?
+The Uttarakhand Real Estate Regulatory Authority's portal is [ukrera.uk.gov.in](https://ukrera.uk.gov.in). Project and agent registrations, quarterly updates, complaints and project searches are done there. Some older lists, including the Housing Ministry's list of authorities, still show a different address, so check that you are on ukrera.uk.gov.in before entering details or paying any fee. This page is an independent guide by a CA firm and is not the official portal.
 
 ### How can I check the status of a RERA project in Uttarakhand?
 Search the project by its name or registration number on the Uttarakhand RERA portal. Check the registration validity date, the promoter's name, the sanctioned plans and the latest quarterly update on construction and bookings. If the project is not listed, or the validity has lapsed without an extension, ask the promoter for an explanation before paying anything.

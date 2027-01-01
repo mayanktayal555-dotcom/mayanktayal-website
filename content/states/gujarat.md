@@ -3,7 +3,7 @@ title: Gujarat RERA Guide: GujRERA Registration Fees, Agent Fees and Compliance
 seo_title: Gujarat RERA (GujRERA) Registration Fee & Agent Fee Guide (Ahmedabad, Surat) | CA Mayank Tayal & Co.
 description: Gujarat RERA guide: GujRERA under the 2017 General Rules, project fees on carpet area after the 2019 amendment, agent fees of ₹10,000 or ₹50,000, extension at half the fee, refunds and the promoter track record.
 summary: How RERA works in Gujarat: GujRERA project fees charged on carpet area with minimums and caps, agent fees of ₹10,000 or ₹50,000 for five years, extension at half the registration fee, and the new promoter track record on the portal.
-last_checked: 2026-12-25
+last_checked: 2027-01-01
 facts:
   - Authority | Gujarat Real Estate Regulatory Authority (GujRERA)
   - Portal | <a href="https://gujrera.gujarat.gov.in" target="_blank" rel="noopener nofollow">gujrera.gujarat.gov.in</a>
@@ -79,6 +79,9 @@ For group housing, mixed and commercial projects, on the carpet area proposed to
 
 ### How much does Gujarat RERA agent registration cost?
 ₹10,000 for an individual and ₹50,000 for a company, firm or other entity, valid for five years. Renewal costs ₹5,000 or ₹25,000.
+
+### How does a real estate agent register with GujRERA?
+Apply online on the GujRERA portal in Form G with the fee under Rule 10(2): ₹10,000 for an individual or ₹50,000 for a firm, company or other entity. Keep ready the PAN, identity and address proof, photographs, and for an entity its registration documents and details of partners or directors, as the portal asks. Once approved, the Authority issues the registration in Form H, valid for five years. Quote that number in every advertisement and deal, and apply for renewal in Form J at least three months before it expires.
 
 ### What does an extension of registration cost in Gujarat?
 Half of the registration fee, which the Authority can waive for force majeure.

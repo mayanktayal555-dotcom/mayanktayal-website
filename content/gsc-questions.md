@@ -155,3 +155,22 @@ Seeds used so far (updated): rera (2026-12-04), rera registration (2026-12-07), 
 Note: the High Court of Uttarakhand link to the 2017 Rules returned "not found" to one check on 30 Dec; recheck on the next Uttarakhand refresh.
 
 Confirmed by Mayank on 30 Dec 2026: the Uttarakhand RERA portal is ukrera.uk.gov.in (not rera.uk.gov.in, even though the MoHUA list shows the latter), and a first Uttarakhand agent registration is valid for 8 years, not 5 (renewal under Rule 10 is 5 years).
+
+### 2027-01-01 (Friday) – own Search Console, last 28 days (2–29 Dec), 225 queries, 0 clicks
+
+| Date checked | Query | Impressions | Avg position | Action |
+|---|---|---|---|---|
+| 2027-01-01 | gujarat rera agent registration | 2 | 80.5 | FAQ "How does a real estate agent register with GujRERA?" added to /rera/gujarat/ |
+| 2027-01-01 | uttarakhand rera official website / uk rera official website / uttarakhand rera website / uttarakhand rera portal | 2 / 1 / 2 / 2 | 10–53.5 | FAQ "What is the official UK RERA website?" added to /rera/uttarakhand/ |
+| 2027-01-01 | rera registration agent fees / real estate agent license cost / price (variants) / tg rera agent registration | 1–4 | 8.5–79 | Friday topic guide published: /knowledge/guides/rera-agent-registration-fees-state-wise/ (queued India-wide agent fee table) |
+| 2027-01-01 | rera completion certificate / rera certificate haryana / maha rera certificate | 2 / 6 / 1 | 28–56 | Still queued: topic "RERA registration certificate vs completion certificate" |
+| 2027-01-01 | other queries (navigational state searches, local CA/lawyer searches, non-RERA) | – | – | Skipped |
+
+2027-01-01 (Friday): no India-wide research (Monday only). Friday topic guide: India-wide agent fee table – DONE. Next queued Friday topics: "What is RERA registration, when is it compulsory and what documents are needed"; "RERA registration certificate vs completion certificate"; MahaRERA agent/complaint items.
+
+## Client-search pages (continued, 2027-01-01)
+
+| Date | Page | What changed | Positions now (GSC, 2–29 Dec) |
+|---|---|---|---|
+| 2027-01-01 | /services/project-registration/ and /services/agent-registration/ (item d) | Project page: new sections "How the work runs with a RERA consultant" (5 steps, what stays with the promoter) and "After registration: what comes next" (links to QPR, withdrawal, audit, extension, agent services); FAQs "Do we need a RERA consultant, or can we file ourselves?" and "Can you register a project in a state other than Uttarakhand?". Agent page: link to new state-wise agent fee guide; FAQ on multi-state registrations | rera consultant india 100 (1 impr.); project registration 38.5 (2); uk rera 32 (6); uttarakhand rera agent registration 64.5 (2); rera uttarakhand project registration 66 (1); ca in dehradun 49.9 (8); rera mp 8.9 (187, 0 clicks); mp rera 8.6 (101, 0 clicks) |
+| – | Next due | (a) Uttarakhand again (recheck the High Court link to the 2017 Rules), then (b) Dehradun guide, then (c) MP (title/description unchanged until 2027-01-18), then (d) | |
